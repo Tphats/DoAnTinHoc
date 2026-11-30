@@ -28,8 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.panel_Top = new System.Windows.Forms.Panel();
             this.panel_Info = new System.Windows.Forms.Panel();
             this.label5 = new System.Windows.Forms.Label();
             this.txtEmail = new System.Windows.Forms.TextBox();
@@ -56,7 +54,6 @@
             this.rNam = new System.Windows.Forms.RadioButton();
             this.label7 = new System.Windows.Forms.Label();
             this.dgvDsUser = new System.Windows.Forms.DataGridView();
-            this.panel_Top.SuspendLayout();
             this.panel_Info.SuspendLayout();
             this.pnl_Button.SuspendLayout();
             this.panel_search.SuspendLayout();
@@ -64,29 +61,6 @@
             this.groupBoxLoaiTK.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvDsUser)).BeginInit();
             this.SuspendLayout();
-            // 
-            // label1
-            // 
-            this.label1.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 24.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.label1.Location = new System.Drawing.Point(260, 12);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(406, 48);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "QUẢN LÝ ĐỘC GIẢ";
-            // 
-            // panel_Top
-            // 
-            this.panel_Top.Controls.Add(this.label1);
-            this.panel_Top.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel_Top.Location = new System.Drawing.Point(0, 0);
-            this.panel_Top.Margin = new System.Windows.Forms.Padding(4);
-            this.panel_Top.Name = "panel_Top";
-            this.panel_Top.Size = new System.Drawing.Size(1025, 74);
-            this.panel_Top.TabIndex = 32;
             // 
             // panel_Info
             // 
@@ -100,7 +74,7 @@
             this.panel_Info.Controls.Add(this.txtSDT);
             this.panel_Info.Controls.Add(this.txtTenUser);
             this.panel_Info.Cursor = System.Windows.Forms.Cursors.Default;
-            this.panel_Info.Location = new System.Drawing.Point(4, 82);
+            this.panel_Info.Location = new System.Drawing.Point(4, 17);
             this.panel_Info.Margin = new System.Windows.Forms.Padding(4);
             this.panel_Info.Name = "panel_Info";
             this.panel_Info.Size = new System.Drawing.Size(569, 174);
@@ -214,7 +188,7 @@
             this.pnl_Button.Controls.Add(this.btnChiTiet);
             this.pnl_Button.Controls.Add(this.btnSua);
             this.pnl_Button.Controls.Add(this.btnXoa);
-            this.pnl_Button.Location = new System.Drawing.Point(780, 347);
+            this.pnl_Button.Location = new System.Drawing.Point(780, 322);
             this.pnl_Button.Margin = new System.Windows.Forms.Padding(4);
             this.pnl_Button.Name = "pnl_Button";
             this.pnl_Button.Size = new System.Drawing.Size(160, 232);
@@ -266,7 +240,7 @@
             this.panel_search.Controls.Add(this.label6);
             this.panel_search.Controls.Add(this.txtTimKiem);
             this.panel_search.Cursor = System.Windows.Forms.Cursors.Default;
-            this.panel_search.Location = new System.Drawing.Point(780, 277);
+            this.panel_search.Location = new System.Drawing.Point(780, 218);
             this.panel_search.Margin = new System.Windows.Forms.Padding(4);
             this.panel_search.Name = "panel_search";
             this.panel_search.Size = new System.Drawing.Size(241, 63);
@@ -321,7 +295,7 @@
             this.panel1.Controls.Add(this.label8);
             this.panel1.Controls.Add(this.groupBoxLoaiTK);
             this.panel1.Controls.Add(this.label7);
-            this.panel1.Location = new System.Drawing.Point(581, 81);
+            this.panel1.Location = new System.Drawing.Point(581, 17);
             this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(452, 174);
@@ -414,12 +388,12 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvDsUser.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvDsUser.Location = new System.Drawing.Point(4, 274);
+            this.dgvDsUser.Location = new System.Drawing.Point(4, 218);
             this.dgvDsUser.Margin = new System.Windows.Forms.Padding(4);
             this.dgvDsUser.Name = "dgvDsUser";
             this.dgvDsUser.ReadOnly = true;
             this.dgvDsUser.RowHeadersWidth = 51;
-            this.dgvDsUser.Size = new System.Drawing.Size(768, 331);
+            this.dgvDsUser.Size = new System.Drawing.Size(768, 387);
             this.dgvDsUser.TabIndex = 28;
             this.dgvDsUser.RowEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvDsUser_RowEnter);
             // 
@@ -428,7 +402,6 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.panel_Top);
             this.Controls.Add(this.panel_Info);
             this.Controls.Add(this.pnl_Button);
             this.Controls.Add(this.panel_search);
@@ -437,8 +410,6 @@
             this.Name = "ucQLUser";
             this.Size = new System.Drawing.Size(1025, 622);
             this.Load += new System.EventHandler(this.ucQLUser_Load);
-            this.panel_Top.ResumeLayout(false);
-            this.panel_Top.PerformLayout();
             this.panel_Info.ResumeLayout(false);
             this.panel_Info.PerformLayout();
             this.pnl_Button.ResumeLayout(false);
@@ -454,9 +425,6 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Panel panel_Top;
         private System.Windows.Forms.Panel panel_Info;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;

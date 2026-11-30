@@ -29,46 +29,57 @@ namespace QuanLyThuVien
             }
             using (SqlConnection conn = connect.GetConnection())
             {
-                try
+                conn.Open();
+                if (txtMK.Text.Trim() != txtNhaplaiMK.Text.Trim())
                 {
-                    conn.Open();
-                    string sql = @"INSERT INTO TaiKhoan (TenDangNhap, MatKhau, VaiTro)
-                                   VALUES 
-                                   (@TenDangNhap, @MatKhau, @VaiTro)
-                                   
-                                    INSERT INTO DocGia (HoTen, NgaySinh, GioiTinh, DiaChi, SDT, Email)
-                                    VALUES
-                                    (@HoTen, @NgaySinh, @GioiTinh, @DiaChi, @SDT, @Email)";
-                    using(SqlCommand cmd = new SqlCommand(sql, conn))
-                    {
-                        //Account
-                        cmd.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDN.Text.Trim();
-                        cmd.Parameters.Add("@MatKhau", SqlDbType.VarChar, 100).Value = txtMK.Text.Trim();
-                        do
-                        {
-                            if (txtNhaplaiMK.Text.Trim() == txtMK.Text.Trim())
-                                break;
-                            throw new Exception("Nhập lại mật khẩu chưa khớp!");
-                        } while (txtNhaplaiMK.Text.Trim() != txtMK.Text.Trim());
-                            cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "User";
-                        //Info
-                        cmd.Parameters.Add("@HoTen", SqlDbType.NVarChar, 100).Value = txtTen.Text.Trim();
-                        cmd.Parameters.Add("@NgaySinh", SqlDbType.Date).Value = dtNgaySinh.Value;
-                        if (rbtnNam.Checked)
-                            cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nam";
-                        else
-                            cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nu";
-                        cmd.Parameters.Add("@DiaChi", SqlDbType.NVarChar, 200).Value = txtDC.Text;
-                        cmd.Parameters.Add("@SDT", SqlDbType.VarChar, 15).Value = txtSDT.Text;
-                        cmd.Parameters.Add("@Email", SqlDbType.VarChar, 100).Value = txtEmail.Text;
-                        //Kiểm tra số dòng thực hiện thành công
-                        if (cmd.ExecuteNonQuery() > 0)
-                            MessageBox.Show("Đăng ký thành công");
-                    }
+                    MessageBox.Show("Nhập lại mật khẩu chưa khớp!");
+                    return;
                 }
-                catch (Exception ex)
+                using (SqlTransaction tran = conn.BeginTransaction())
                 {
-                    MessageBox.Show("Lỗi: " + ex.Message);
+                    try
+                    {
+                        
+                        //Info
+                        int maDG;
+                        string sql_Info = @"INSERT INTO DocGia (HoTen, NgaySinh, GioiTinh, DiaChi, SDT, Email)
+                                        VALUES
+                                        (@HoTen, @NgaySinh, @GioiTinh, @DiaChi, @SDT, @Email)
+                                        SELECT CAST(SCOPE_IDENTITY() AS INT);";
+                        using (SqlCommand cmd = new SqlCommand(sql_Info, conn, tran))
+                        {
+                            cmd.Parameters.Add("@HoTen", SqlDbType.NVarChar, 100).Value = txtTen.Text.Trim();
+                            cmd.Parameters.Add("@NgaySinh", SqlDbType.Date).Value = dtNgaySinh.Value;
+                            if (rbtnNam.Checked)
+                                cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nam";
+                            else
+                                cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nu";
+                            cmd.Parameters.Add("@DiaChi", SqlDbType.NVarChar, 200).Value = txtDC.Text;
+                            cmd.Parameters.Add("@SDT", SqlDbType.VarChar, 15).Value = txtSDT.Text;
+                            cmd.Parameters.Add("@Email", SqlDbType.VarChar, 100).Value = txtEmail.Text;
+                            maDG = Convert.ToInt32(cmd.ExecuteScalar());
+
+                        }
+                        //Account
+                        string sql_Acc = @"INSERT INTO TaiKhoan (TenDangNhap, MatKhau, VaiTro, MaDocGia)
+                                           VALUES 
+                                           (@TenDangNhap, @MatKhau, @VaiTro, @MaDocGia)";
+                        using (SqlCommand cmd = new SqlCommand(sql_Acc, conn, tran))
+                        {
+                            cmd.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDN.Text.Trim();
+                            cmd.Parameters.Add("@MatKhau", SqlDbType.VarChar, 100).Value = txtMK.Text.Trim();
+                            cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "User";
+                            cmd.Parameters.AddWithValue("@MaDocGia", maDG);
+                            cmd.ExecuteNonQuery();
+                            tran.Commit();
+                            MessageBox.Show("Đăng ký thành công");
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        tran.Rollback();
+                        MessageBox.Show("Lỗi: " + ex.Message);
+                    }
                 }
             }
         }

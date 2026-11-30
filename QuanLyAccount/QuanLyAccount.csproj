@@ -247,6 +247,12 @@
     <Compile Include="ucQLUser.Designer.cs">
       <DependentUpon>ucQLUser.cs</DependentUpon>
     </Compile>
+    <Compile Include="ucQuaHan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQuaHan.Designer.cs">
+      <DependentUpon>ucQuaHan.cs</DependentUpon>
+    </Compile>
     <Compile Include="XuLyDuLieu.cs" />
     <EmbeddedResource Include="FrmChiTietDocGia.resx">
       <DependentUpon>FrmChiTietDocGia.cs</DependentUpon>
@@ -297,6 +303,9 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="ucQuaHan.resx">
+      <DependentUpon>ucQuaHan.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>

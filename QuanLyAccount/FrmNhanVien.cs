@@ -71,15 +71,15 @@ namespace QuanLyThuVien
             
         }
 
-        private void btnQuaHan_Click(object sender, EventArgs e)
-        {
-            DoiTrangThaiButton(btnQuaHan);
-            HienthiUserControl(new ucLapPhieuMuon());
-        }
         private void btnLapPhieu_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnLapPhieu);
             HienthiUserControl(new ucLapPhieu_Chung());
+        }
+        private void btnQuaHan_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnQuaHan);
+            HienthiUserControl(new ucQuaHan());
         }
     }
 }
