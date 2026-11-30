@@ -151,7 +151,7 @@
             this.colSoLuongCon});
             this.dgvDanhSachSach.EnableHeadersVisualStyles = false;
             this.dgvDanhSachSach.GridColor = System.Drawing.Color.Black;
-            this.dgvDanhSachSach.Location = new System.Drawing.Point(0, 89);
+            this.dgvDanhSachSach.Location = new System.Drawing.Point(16, 102);
             this.dgvDanhSachSach.MultiSelect = false;
             this.dgvDanhSachSach.Name = "dgvDanhSachSach";
             this.dgvDanhSachSach.ReadOnly = true;
@@ -159,7 +159,7 @@
             this.dgvDanhSachSach.RowHeadersWidth = 51;
             this.dgvDanhSachSach.RowTemplate.Height = 24;
             this.dgvDanhSachSach.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvDanhSachSach.Size = new System.Drawing.Size(792, 357);
+            this.dgvDanhSachSach.Size = new System.Drawing.Size(761, 318);
             this.dgvDanhSachSach.TabIndex = 8;
             // 
             // colMaSach
@@ -242,9 +242,11 @@
             // 
             // pictureBox2
             // 
+            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
             this.pictureBox2.Location = new System.Drawing.Point(3, 45);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(38, 38);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 13;
             this.pictureBox2.TabStop = false;
             // 

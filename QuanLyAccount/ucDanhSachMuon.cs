@@ -16,17 +16,5 @@ namespace QuanLyThuVien
         {
             InitializeComponent();
         }
-
-        public string MaDocGia { get; internal set; }
-
-        private void dgvDangMuon_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
-        }
-
-        private void lblTieuDe_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }

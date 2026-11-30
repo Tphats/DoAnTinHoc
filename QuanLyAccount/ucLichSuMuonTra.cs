@@ -33,5 +33,25 @@ namespace QuanLyThuVien
         {
 
         }
+
+        private void lblTongLuotMuon_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblDangMuon_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblDangMuon_Click_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }

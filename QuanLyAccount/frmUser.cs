@@ -38,6 +38,30 @@ namespace QuanLyThuVien
         {
             DoiTrangThaiButton(btnDanhSachSach);
             HienthiUserControl(new ucDanhSachSach());
+            LoadUC(new ucDanhSachSach());
         }
+
+        private void btnDanhSachMuon_Click(object sender, EventArgs e)
+        {
+            LoadUC(new ucDanhSachMuon());
+        }
+
+        private void btnLichSuMuonTra_Click(object sender, EventArgs e)
+        {
+            LoadUC(new ucLichSuMuonTra());
+        }
+
+        private void btnThongTinCaNhan_Click(object sender, EventArgs e)
+        {
+            LoadUC(new ucThongTinCaNhan());
+        }
+        private void LoadUC(UserControl uc)
+        {
+           panelMain.Controls.Clear();
+            uc.Dock = DockStyle.Fill;
+            panelMain.Controls.Add(uc);
+        }
+
+        
     }
 }

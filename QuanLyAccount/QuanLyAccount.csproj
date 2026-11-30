@@ -47,24 +47,6 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="DBConnection.cs" />
-    <Compile Include="FrmNhanVien.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmNhanVien.Designer.cs">
-      <DependentUpon>FrmNhanVien.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FrmDangNhap.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmDangNhap.Designer.cs">
-      <DependentUpon>FrmDangNhap.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FrmTest.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmTest.Designer.cs">
-      <DependentUpon>FrmTest.cs</DependentUpon>
-    </Compile>
     <Compile Include="frmUser.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -77,12 +59,6 @@
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
-    <Compile Include="ucDangkyTK.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucDangkyTK.Designer.cs">
-      <DependentUpon>ucDangkyTK.cs</DependentUpon>
     </Compile>
     <Compile Include="ucDanhSachMuon.cs">
       <SubType>UserControl</SubType>
@@ -102,57 +78,18 @@
     <Compile Include="ucLichSuMuonTra.Designer.cs">
       <DependentUpon>ucLichSuMuonTra.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucQLAccount.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLAccount.Designer.cs">
-      <DependentUpon>ucQLAccount.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQLSach.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLSach.Designer.cs">
-      <DependentUpon>ucQLSach.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQLSach_Chung.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLSach_Chung.Designer.cs">
-      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQLTheLoai.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLTheLoai.Designer.cs">
-      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQLUser.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLUser.Designer.cs">
-      <DependentUpon>ucQLUser.cs</DependentUpon>
-    </Compile>
     <Compile Include="ucThongTinCaNhan.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="ucThongTinCaNhan.Designer.cs">
       <DependentUpon>ucThongTinCaNhan.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="FrmNhanVien.resx">
-      <DependentUpon>FrmNhanVien.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FrmDangNhap.resx">
-      <DependentUpon>FrmDangNhap.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="frmUser.resx">
       <DependentUpon>frmUser.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucDangkyTK.resx">
-      <DependentUpon>ucDangkyTK.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucDanhSachMuon.resx">
       <DependentUpon>ucDanhSachMuon.cs</DependentUpon>
@@ -162,22 +99,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucLichSuMuonTra.resx">
       <DependentUpon>ucLichSuMuonTra.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLAccount.resx">
-      <DependentUpon>ucQLAccount.cs</DependentUpon>
-      <SubType>Designer</SubType>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLSach.resx">
-      <DependentUpon>ucQLSach.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLSach_Chung.resx">
-      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLTheLoai.resx">
-      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLUser.resx">
-      <DependentUpon>ucQLUser.cs</DependentUpon>
     </EmbeddedResource>
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
