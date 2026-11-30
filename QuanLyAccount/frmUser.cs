@@ -65,5 +65,11 @@ namespace QuanLyThuVien
             DoiTrangThaiButton(btnThoat);
             
         }
+
+        private void btnDoiMauKhau_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnDoiMatKhau);
+            HienthiUserControl(new ucDoiMatKhau());
+        }
     }
 }

@@ -32,22 +32,21 @@
             this.panelMain = new System.Windows.Forms.Panel();
             this.panelContent = new System.Windows.Forms.Panel();
             this.panelSideBar = new System.Windows.Forms.Panel();
-            this.panelTop = new System.Windows.Forms.Panel();
-            this.dtpTime2 = new System.Windows.Forms.DateTimePicker();
-            this.dtpTime = new System.Windows.Forms.DateTimePicker();
-            this.lblSlogan = new System.Windows.Forms.Label();
-            this.lblThuVien = new System.Windows.Forms.Label();
             this.btnThoat = new System.Windows.Forms.Button();
             this.btnThongTinCaNhan = new System.Windows.Forms.Button();
             this.btnLichSuMuonTra = new System.Windows.Forms.Button();
             this.btnDanhSachMuon = new System.Windows.Forms.Button();
             this.btnDanhSachSach = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.panelTop = new System.Windows.Forms.Panel();
+            this.dtpTime2 = new System.Windows.Forms.DateTimePicker();
+            this.dtpTime = new System.Windows.Forms.DateTimePicker();
+            this.lblSlogan = new System.Windows.Forms.Label();
+            this.lblThuVien = new System.Windows.Forms.Label();
             this.picLOGO = new System.Windows.Forms.PictureBox();
+            this.btnDoiMatKhau = new System.Windows.Forms.Button();
             this.panelMain.SuspendLayout();
             this.panelSideBar.SuspendLayout();
             this.panelTop.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picLOGO)).BeginInit();
             this.SuspendLayout();
             // 
@@ -74,17 +73,92 @@
             // panelSideBar
             // 
             this.panelSideBar.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.panelSideBar.Controls.Add(this.btnDoiMatKhau);
             this.panelSideBar.Controls.Add(this.btnThoat);
             this.panelSideBar.Controls.Add(this.btnThongTinCaNhan);
             this.panelSideBar.Controls.Add(this.btnLichSuMuonTra);
             this.panelSideBar.Controls.Add(this.btnDanhSachMuon);
             this.panelSideBar.Controls.Add(this.btnDanhSachSach);
-            this.panelSideBar.Controls.Add(this.pictureBox1);
             this.panelSideBar.Dock = System.Windows.Forms.DockStyle.Left;
             this.panelSideBar.Location = new System.Drawing.Point(0, 117);
             this.panelSideBar.Name = "panelSideBar";
             this.panelSideBar.Size = new System.Drawing.Size(322, 465);
             this.panelSideBar.TabIndex = 4;
+            // 
+            // btnThoat
+            // 
+            this.btnThoat.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnThoat.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnThoat.ForeColor = System.Drawing.Color.Black;
+            this.btnThoat.Image = ((System.Drawing.Image)(resources.GetObject("btnThoat.Image")));
+            this.btnThoat.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnThoat.Location = new System.Drawing.Point(0, 408);
+            this.btnThoat.Name = "btnThoat";
+            this.btnThoat.Size = new System.Drawing.Size(322, 59);
+            this.btnThoat.TabIndex = 5;
+            this.btnThoat.Text = "Đăng Xuất";
+            this.btnThoat.UseVisualStyleBackColor = false;
+            this.btnThoat.Click += new System.EventHandler(this.btnThoat_Click);
+            // 
+            // btnThongTinCaNhan
+            // 
+            this.btnThongTinCaNhan.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnThongTinCaNhan.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnThongTinCaNhan.ForeColor = System.Drawing.Color.Black;
+            this.btnThongTinCaNhan.Image = ((System.Drawing.Image)(resources.GetObject("btnThongTinCaNhan.Image")));
+            this.btnThongTinCaNhan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnThongTinCaNhan.Location = new System.Drawing.Point(0, 198);
+            this.btnThongTinCaNhan.Name = "btnThongTinCaNhan";
+            this.btnThongTinCaNhan.Size = new System.Drawing.Size(322, 59);
+            this.btnThongTinCaNhan.TabIndex = 4;
+            this.btnThongTinCaNhan.Text = "Thông Tin Cá Nhân";
+            this.btnThongTinCaNhan.UseVisualStyleBackColor = false;
+            this.btnThongTinCaNhan.Click += new System.EventHandler(this.btnThongTinCaNhan_Click);
+            // 
+            // btnLichSuMuonTra
+            // 
+            this.btnLichSuMuonTra.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnLichSuMuonTra.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLichSuMuonTra.ForeColor = System.Drawing.Color.Black;
+            this.btnLichSuMuonTra.Image = ((System.Drawing.Image)(resources.GetObject("btnLichSuMuonTra.Image")));
+            this.btnLichSuMuonTra.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnLichSuMuonTra.Location = new System.Drawing.Point(0, 133);
+            this.btnLichSuMuonTra.Name = "btnLichSuMuonTra";
+            this.btnLichSuMuonTra.Size = new System.Drawing.Size(322, 59);
+            this.btnLichSuMuonTra.TabIndex = 3;
+            this.btnLichSuMuonTra.Text = "Lịch Sử Mượn Trả";
+            this.btnLichSuMuonTra.UseVisualStyleBackColor = false;
+            this.btnLichSuMuonTra.Click += new System.EventHandler(this.btnLichSuMuonTra_Click);
+            // 
+            // btnDanhSachMuon
+            // 
+            this.btnDanhSachMuon.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnDanhSachMuon.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDanhSachMuon.ForeColor = System.Drawing.Color.Black;
+            this.btnDanhSachMuon.Image = ((System.Drawing.Image)(resources.GetObject("btnDanhSachMuon.Image")));
+            this.btnDanhSachMuon.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDanhSachMuon.Location = new System.Drawing.Point(0, 68);
+            this.btnDanhSachMuon.Name = "btnDanhSachMuon";
+            this.btnDanhSachMuon.Size = new System.Drawing.Size(322, 59);
+            this.btnDanhSachMuon.TabIndex = 2;
+            this.btnDanhSachMuon.Text = "Danh Sách Mượn";
+            this.btnDanhSachMuon.UseVisualStyleBackColor = false;
+            this.btnDanhSachMuon.Click += new System.EventHandler(this.btnDanhSachMuon_Click);
+            // 
+            // btnDanhSachSach
+            // 
+            this.btnDanhSachSach.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnDanhSachSach.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDanhSachSach.ForeColor = System.Drawing.Color.Black;
+            this.btnDanhSachSach.Image = ((System.Drawing.Image)(resources.GetObject("btnDanhSachSach.Image")));
+            this.btnDanhSachSach.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDanhSachSach.Location = new System.Drawing.Point(0, 3);
+            this.btnDanhSachSach.Name = "btnDanhSachSach";
+            this.btnDanhSachSach.Size = new System.Drawing.Size(322, 59);
+            this.btnDanhSachSach.TabIndex = 1;
+            this.btnDanhSachSach.Text = "Danh Sách Sách";
+            this.btnDanhSachSach.UseVisualStyleBackColor = false;
+            this.btnDanhSachSach.Click += new System.EventHandler(this.btnDanhSachSach_Click);
             // 
             // panelTop
             // 
@@ -143,91 +217,6 @@
             this.lblThuVien.TabIndex = 1;
             this.lblThuVien.Text = "THƯ VIỆN STU";
             // 
-            // btnThoat
-            // 
-            this.btnThoat.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.btnThoat.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnThoat.ForeColor = System.Drawing.Color.Black;
-            this.btnThoat.Image = ((System.Drawing.Image)(resources.GetObject("btnThoat.Image")));
-            this.btnThoat.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnThoat.Location = new System.Drawing.Point(6, 403);
-            this.btnThoat.Name = "btnThoat";
-            this.btnThoat.Size = new System.Drawing.Size(313, 59);
-            this.btnThoat.TabIndex = 5;
-            this.btnThoat.Text = "Đăng Xuất";
-            this.btnThoat.UseVisualStyleBackColor = false;
-            this.btnThoat.Click += new System.EventHandler(this.btnThoat_Click);
-            // 
-            // btnThongTinCaNhan
-            // 
-            this.btnThongTinCaNhan.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.btnThongTinCaNhan.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnThongTinCaNhan.ForeColor = System.Drawing.Color.Black;
-            this.btnThongTinCaNhan.Image = ((System.Drawing.Image)(resources.GetObject("btnThongTinCaNhan.Image")));
-            this.btnThongTinCaNhan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnThongTinCaNhan.Location = new System.Drawing.Point(6, 278);
-            this.btnThongTinCaNhan.Name = "btnThongTinCaNhan";
-            this.btnThongTinCaNhan.Size = new System.Drawing.Size(313, 59);
-            this.btnThongTinCaNhan.TabIndex = 4;
-            this.btnThongTinCaNhan.Text = "Thông Tin Cá Nhân";
-            this.btnThongTinCaNhan.UseVisualStyleBackColor = false;
-            this.btnThongTinCaNhan.Click += new System.EventHandler(this.btnThongTinCaNhan_Click);
-            // 
-            // btnLichSuMuonTra
-            // 
-            this.btnLichSuMuonTra.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.btnLichSuMuonTra.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLichSuMuonTra.ForeColor = System.Drawing.Color.Black;
-            this.btnLichSuMuonTra.Image = ((System.Drawing.Image)(resources.GetObject("btnLichSuMuonTra.Image")));
-            this.btnLichSuMuonTra.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnLichSuMuonTra.Location = new System.Drawing.Point(6, 213);
-            this.btnLichSuMuonTra.Name = "btnLichSuMuonTra";
-            this.btnLichSuMuonTra.Size = new System.Drawing.Size(313, 59);
-            this.btnLichSuMuonTra.TabIndex = 3;
-            this.btnLichSuMuonTra.Text = "Lịch Sử Mượn Trả";
-            this.btnLichSuMuonTra.UseVisualStyleBackColor = false;
-            this.btnLichSuMuonTra.Click += new System.EventHandler(this.btnLichSuMuonTra_Click);
-            // 
-            // btnDanhSachMuon
-            // 
-            this.btnDanhSachMuon.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.btnDanhSachMuon.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDanhSachMuon.ForeColor = System.Drawing.Color.Black;
-            this.btnDanhSachMuon.Image = ((System.Drawing.Image)(resources.GetObject("btnDanhSachMuon.Image")));
-            this.btnDanhSachMuon.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDanhSachMuon.Location = new System.Drawing.Point(5, 148);
-            this.btnDanhSachMuon.Name = "btnDanhSachMuon";
-            this.btnDanhSachMuon.Size = new System.Drawing.Size(313, 59);
-            this.btnDanhSachMuon.TabIndex = 2;
-            this.btnDanhSachMuon.Text = "Danh Sách Mượn";
-            this.btnDanhSachMuon.UseVisualStyleBackColor = false;
-            this.btnDanhSachMuon.Click += new System.EventHandler(this.btnDanhSachMuon_Click);
-            // 
-            // btnDanhSachSach
-            // 
-            this.btnDanhSachSach.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.btnDanhSachSach.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDanhSachSach.ForeColor = System.Drawing.Color.Black;
-            this.btnDanhSachSach.Image = ((System.Drawing.Image)(resources.GetObject("btnDanhSachSach.Image")));
-            this.btnDanhSachSach.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDanhSachSach.Location = new System.Drawing.Point(5, 83);
-            this.btnDanhSachSach.Name = "btnDanhSachSach";
-            this.btnDanhSachSach.Size = new System.Drawing.Size(313, 59);
-            this.btnDanhSachSach.TabIndex = 1;
-            this.btnDanhSachSach.Text = "Danh Sách Sách";
-            this.btnDanhSachSach.UseVisualStyleBackColor = false;
-            this.btnDanhSachSach.Click += new System.EventHandler(this.btnDanhSachSach_Click);
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(5, 9);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(314, 68);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
-            // 
             // picLOGO
             // 
             this.picLOGO.Image = ((System.Drawing.Image)(resources.GetObject("picLOGO.Image")));
@@ -237,6 +226,21 @@
             this.picLOGO.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.picLOGO.TabIndex = 0;
             this.picLOGO.TabStop = false;
+            // 
+            // btnDoiMatKhau
+            // 
+            this.btnDoiMatKhau.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnDoiMatKhau.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDoiMatKhau.ForeColor = System.Drawing.Color.Black;
+            this.btnDoiMatKhau.Image = ((System.Drawing.Image)(resources.GetObject("btnDoiMatKhau.Image")));
+            this.btnDoiMatKhau.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDoiMatKhau.Location = new System.Drawing.Point(0, 263);
+            this.btnDoiMatKhau.Name = "btnDoiMatKhau";
+            this.btnDoiMatKhau.Size = new System.Drawing.Size(322, 59);
+            this.btnDoiMatKhau.TabIndex = 5;
+            this.btnDoiMatKhau.Text = "Đổi Mật Khẩu";
+            this.btnDoiMatKhau.UseVisualStyleBackColor = false;
+            this.btnDoiMatKhau.Click += new System.EventHandler(this.btnDoiMauKhau_Click);
             // 
             // frmUser
             // 
@@ -249,7 +253,6 @@
             this.panelSideBar.ResumeLayout(false);
             this.panelTop.ResumeLayout(false);
             this.panelTop.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picLOGO)).EndInit();
             this.ResumeLayout(false);
 
@@ -270,7 +273,7 @@
         private System.Windows.Forms.Button btnLichSuMuonTra;
         private System.Windows.Forms.Button btnDanhSachMuon;
         private System.Windows.Forms.Button btnDanhSachSach;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Panel panelContent;
+        private System.Windows.Forms.Button btnDoiMatKhau;
     }
 }
