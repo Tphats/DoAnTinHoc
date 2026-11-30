@@ -97,9 +97,11 @@ namespace QuanLyThuVien
             Close();
         }
 
-        private void rbtnAnMK_Click(object sender, EventArgs e)
+        
+
+        private void checkMK_CheckedChanged(object sender, EventArgs e)
         {
-            
+            txtMK.UseSystemPasswordChar = !checkMK.Checked;
         }
     }
 }

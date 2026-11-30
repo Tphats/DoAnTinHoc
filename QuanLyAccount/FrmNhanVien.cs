@@ -81,5 +81,42 @@ namespace QuanLyThuVien
             DoiTrangThaiButton(btnQuaHan);
             HienthiUserControl(new ucQuaHan());
         }
+
+        private void contextMenuStripInfo_Opening(object sender, CancelEventArgs e)
+        {
+
+        }
+
+        private void btn_TaiKhoan_Click(object sender, EventArgs e)
+        {
+            cmsTaiKhoan.Show(btn_TaiKhoan, new Point(0, btn_TaiKhoan.Height));
+        }
+
+        private void itemInfo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void itemDoiMK_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void itemDangXuat_Click(object sender, EventArgs e)
+        {
+            DialogResult kq = MessageBox.Show(
+                                                "Bạn có chắc chắn muốn đăng xuất?",
+                                                "Xác nhận",
+                                                MessageBoxButtons.YesNo,
+                                                MessageBoxIcon.Question
+                                               );
+
+            if (kq == DialogResult.Yes)
+            {
+                this.Close();
+                FrmDangNhap frm = new FrmDangNhap();
+                frm.Show();
+            }
+        }
     }
 }
