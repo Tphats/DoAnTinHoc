@@ -55,34 +55,21 @@ namespace QuanLyThuVien
                 try
                 {
                     conn.Open();
-                    string sql_TongPM = @"select count(*) from PhieuMuon";
-                    using (SqlCommand cmd = new SqlCommand(sql_TongPM, conn))
+                    string sql_TongPT = @"SELECT COUNT(*)
+                                        FROM PhieuTra";
+                    using (SqlCommand cmd = new SqlCommand(sql_TongPT, conn))
                     {
-                        //int tongPhieuMuon = (int)cmd.ExecuteScalar();
                         txtSoLuongPM.Text = cmd.ExecuteScalar().ToString();
                     }
-                    string sql_DM_QH = @"
-                                         SELECT
-                                         COUNT(CASE
-                                         WHEN TrangThai = N'Đang mượn'
-                                         THEN 1 END) AS TongDangMuon,
+                    string sql_QH = @"SELECT COUNT(*)
+                                    FROM PhieuMuon
+                                    where TrangThai = N'Quá hạn'";
 
-                                         COUNT(CASE
-                                         WHEN TrangThai = N'Đang mượn'
-                                         AND HanTra < CAST(GETDATE() AS DATE)
-                                         THEN 1 END) AS TongQuaHan
-
-                                         FROM PhieuMuon";
-
-                    using (SqlCommand cmd = new SqlCommand(sql_DM_QH, conn))
-                    using (SqlDataReader rd = cmd.ExecuteReader())
+                    using (SqlCommand cmd = new SqlCommand(sql_QH, conn))
                     {
-                        if (rd.Read())
-                        {
-                            txtDangMuon.Text = rd["TongDangMuon"].ToString();
-                            txtQuaHan.Text = rd["TongQuaHan"].ToString();
-                        }
-                    }
+                        txtQuaHan.Text = cmd.ExecuteScalar().ToString();
+                    }    
+                    
                 }
                 catch (Exception ex)
                 {
@@ -90,20 +77,10 @@ namespace QuanLyThuVien
                 }
             }
         }
-        private void txtMa_Enter(object sender, EventArgs e)
-        {
-            
-        }
-
-        private void txtMa_Leave(object sender, EventArgs e)
-        {
-            
-        }
-
         private void btnThem_Click(object sender, EventArgs e)
         {
-            //uc frm = new FrmLapPhieuTra();
-            //frm.Show();
+            FrmChiTietPhieu frm = new FrmChiTietPhieu(txtMaPT.Text,cboMaPM.Text, "PT");
+            frm.Show();
         }
 
         private void btnChiTiet_Click(object sender, EventArgs e)
