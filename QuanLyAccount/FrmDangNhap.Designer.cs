@@ -34,12 +34,12 @@
             this.btnDangNhap = new System.Windows.Forms.Button();
             this.Thoat = new System.Windows.Forms.Button();
             this.txtTenDN = new System.Windows.Forms.TextBox();
-            this.rbtnAnMK = new System.Windows.Forms.RadioButton();
             this.txtMK = new System.Windows.Forms.TextBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.checkMK = new System.Windows.Forms.CheckBox();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
@@ -93,18 +93,6 @@
             this.txtTenDN.Size = new System.Drawing.Size(317, 20);
             this.txtTenDN.TabIndex = 4;
             // 
-            // rbtnAnMK
-            // 
-            this.rbtnAnMK.AutoSize = true;
-            this.rbtnAnMK.Location = new System.Drawing.Point(395, 180);
-            this.rbtnAnMK.Name = "rbtnAnMK";
-            this.rbtnAnMK.Size = new System.Drawing.Size(43, 17);
-            this.rbtnAnMK.TabIndex = 8;
-            this.rbtnAnMK.TabStop = true;
-            this.rbtnAnMK.Text = "<o>";
-            this.rbtnAnMK.UseVisualStyleBackColor = true;
-            this.rbtnAnMK.Click += new System.EventHandler(this.rbtnAnMK_Click);
-            // 
             // txtMK
             // 
             this.txtMK.Location = new System.Drawing.Point(72, 181);
@@ -154,16 +142,27 @@
             this.panel1.Size = new System.Drawing.Size(299, 97);
             this.panel1.TabIndex = 13;
             // 
+            // checkMK
+            // 
+            this.checkMK.AutoSize = true;
+            this.checkMK.Location = new System.Drawing.Point(395, 183);
+            this.checkMK.Name = "checkMK";
+            this.checkMK.Size = new System.Drawing.Size(44, 17);
+            this.checkMK.TabIndex = 14;
+            this.checkMK.Text = "<o>";
+            this.checkMK.UseVisualStyleBackColor = true;
+            this.checkMK.CheckedChanged += new System.EventHandler(this.checkMK_CheckedChanged);
+            // 
             // FrmDangNhap
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(496, 284);
+            this.Controls.Add(this.checkMK);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.txtMK);
-            this.Controls.Add(this.rbtnAnMK);
             this.Controls.Add(this.txtTenDN);
             this.Controls.Add(this.Thoat);
             this.Controls.Add(this.btnDangNhap);
@@ -188,11 +187,11 @@
         private System.Windows.Forms.Button btnDangNhap;
         private System.Windows.Forms.Button Thoat;
         private System.Windows.Forms.TextBox txtTenDN;
-        private System.Windows.Forms.RadioButton rbtnAnMK;
         private System.Windows.Forms.TextBox txtMK;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.CheckBox checkMK;
     }
 }
