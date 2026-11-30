@@ -53,5 +53,10 @@ namespace QuanLyThuVien
         {
 
         }
+
+        private void ucLichSuMuonTra_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

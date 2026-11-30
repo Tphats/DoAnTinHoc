@@ -30,13 +30,13 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmUser));
             this.panelMain = new System.Windows.Forms.Panel();
+            this.panelContent = new System.Windows.Forms.Panel();
             this.panelSideBar = new System.Windows.Forms.Panel();
             this.panelTop = new System.Windows.Forms.Panel();
             this.dtpTime2 = new System.Windows.Forms.DateTimePicker();
             this.dtpTime = new System.Windows.Forms.DateTimePicker();
             this.lblSlogan = new System.Windows.Forms.Label();
             this.lblThuVien = new System.Windows.Forms.Label();
-            this.panelContent = new System.Windows.Forms.FlowLayoutPanel();
             this.btnThoat = new System.Windows.Forms.Button();
             this.btnThongTinCaNhan = new System.Windows.Forms.Button();
             this.btnLichSuMuonTra = new System.Windows.Forms.Button();
@@ -53,13 +53,23 @@
             // 
             // panelMain
             // 
+            this.panelMain.Controls.Add(this.panelContent);
             this.panelMain.Controls.Add(this.panelSideBar);
             this.panelMain.Controls.Add(this.panelTop);
-            this.panelMain.Controls.Add(this.panelContent);
-            this.panelMain.Location = new System.Drawing.Point(2, 1);
+            this.panelMain.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelMain.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.panelMain.Location = new System.Drawing.Point(0, 0);
             this.panelMain.Name = "panelMain";
-            this.panelMain.Size = new System.Drawing.Size(1129, 580);
+            this.panelMain.Size = new System.Drawing.Size(1133, 582);
             this.panelMain.TabIndex = 1;
+            // 
+            // panelContent
+            // 
+            this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelContent.Location = new System.Drawing.Point(322, 117);
+            this.panelContent.Name = "panelContent";
+            this.panelContent.Size = new System.Drawing.Size(811, 465);
+            this.panelContent.TabIndex = 5;
             // 
             // panelSideBar
             // 
@@ -70,10 +80,11 @@
             this.panelSideBar.Controls.Add(this.btnDanhSachMuon);
             this.panelSideBar.Controls.Add(this.btnDanhSachSach);
             this.panelSideBar.Controls.Add(this.pictureBox1);
-            this.panelSideBar.Location = new System.Drawing.Point(3, 119);
+            this.panelSideBar.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panelSideBar.Location = new System.Drawing.Point(0, 117);
             this.panelSideBar.Name = "panelSideBar";
-            this.panelSideBar.Size = new System.Drawing.Size(322, 446);
-            this.panelSideBar.TabIndex = 2;
+            this.panelSideBar.Size = new System.Drawing.Size(322, 465);
+            this.panelSideBar.TabIndex = 4;
             // 
             // panelTop
             // 
@@ -83,13 +94,15 @@
             this.panelTop.Controls.Add(this.lblSlogan);
             this.panelTop.Controls.Add(this.lblThuVien);
             this.panelTop.Controls.Add(this.picLOGO);
-            this.panelTop.Location = new System.Drawing.Point(5, 5);
+            this.panelTop.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelTop.Location = new System.Drawing.Point(0, 0);
             this.panelTop.Name = "panelTop";
-            this.panelTop.Size = new System.Drawing.Size(1111, 117);
-            this.panelTop.TabIndex = 1;
+            this.panelTop.Size = new System.Drawing.Size(1133, 117);
+            this.panelTop.TabIndex = 3;
             // 
             // dtpTime2
             // 
+            this.dtpTime2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.dtpTime2.CalendarMonthBackground = System.Drawing.SystemColors.GradientActiveCaption;
             this.dtpTime2.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtpTime2.Format = System.Windows.Forms.DateTimePickerFormat.Short;
@@ -100,6 +113,7 @@
             // 
             // dtpTime
             // 
+            this.dtpTime.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.dtpTime.CalendarMonthBackground = System.Drawing.SystemColors.GradientActiveCaption;
             this.dtpTime.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtpTime.Format = System.Windows.Forms.DateTimePickerFormat.Time;
@@ -129,13 +143,6 @@
             this.lblThuVien.TabIndex = 1;
             this.lblThuVien.Text = "THƯ VIỆN STU";
             // 
-            // panelContent
-            // 
-            this.panelContent.Location = new System.Drawing.Point(331, 123);
-            this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(792, 446);
-            this.panelContent.TabIndex = 0;
-            // 
             // btnThoat
             // 
             this.btnThoat.BackColor = System.Drawing.SystemColors.ScrollBar;
@@ -143,12 +150,13 @@
             this.btnThoat.ForeColor = System.Drawing.Color.Black;
             this.btnThoat.Image = ((System.Drawing.Image)(resources.GetObject("btnThoat.Image")));
             this.btnThoat.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnThoat.Location = new System.Drawing.Point(4, 374);
+            this.btnThoat.Location = new System.Drawing.Point(6, 403);
             this.btnThoat.Name = "btnThoat";
             this.btnThoat.Size = new System.Drawing.Size(313, 59);
             this.btnThoat.TabIndex = 5;
             this.btnThoat.Text = "Đăng Xuất";
             this.btnThoat.UseVisualStyleBackColor = false;
+            this.btnThoat.Click += new System.EventHandler(this.btnThoat_Click);
             // 
             // btnThongTinCaNhan
             // 
@@ -232,8 +240,7 @@
             // 
             // frmUser
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.ClientSize = new System.Drawing.Size(1133, 582);
             this.Controls.Add(this.panelMain);
             this.Name = "frmUser";
@@ -251,6 +258,12 @@
         #endregion
 
         private System.Windows.Forms.Panel panelMain;
+        private System.Windows.Forms.Panel panelTop;
+        private System.Windows.Forms.DateTimePicker dtpTime2;
+        private System.Windows.Forms.DateTimePicker dtpTime;
+        private System.Windows.Forms.Label lblSlogan;
+        private System.Windows.Forms.Label lblThuVien;
+        private System.Windows.Forms.PictureBox picLOGO;
         private System.Windows.Forms.Panel panelSideBar;
         private System.Windows.Forms.Button btnThoat;
         private System.Windows.Forms.Button btnThongTinCaNhan;
@@ -258,12 +271,6 @@
         private System.Windows.Forms.Button btnDanhSachMuon;
         private System.Windows.Forms.Button btnDanhSachSach;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Panel panelTop;
-        private System.Windows.Forms.DateTimePicker dtpTime2;
-        private System.Windows.Forms.DateTimePicker dtpTime;
-        private System.Windows.Forms.Label lblSlogan;
-        private System.Windows.Forms.Label lblThuVien;
-        private System.Windows.Forms.PictureBox picLOGO;
-        private System.Windows.Forms.FlowLayoutPanel panelContent;
+        private System.Windows.Forms.Panel panelContent;
     }
 }

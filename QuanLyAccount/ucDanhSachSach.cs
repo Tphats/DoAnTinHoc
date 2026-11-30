@@ -26,5 +26,20 @@ namespace QuanLyThuVien
         {
 
         }
+
+        private void ucDanhSachSach_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
