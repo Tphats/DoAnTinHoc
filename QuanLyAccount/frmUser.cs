@@ -19,12 +19,12 @@ namespace QuanLyThuVien
         private void HienthiUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
-            pnl_Content.Controls.Clear();
-            pnl_Content.Controls.Add(uc);
+            panelContent.Controls.Clear();
+            panelContent.Controls.Add(uc);
         }
         private void DoiTrangThaiButton(Button btn)
         {
-            foreach (Control ctrl in Pnl_Sidebar.Controls)
+            foreach (Control ctrl in panelSideBar.Controls)
             {
                 ctrl.Font = new Font(ctrl.Font, FontStyle.Regular);
                 ctrl.BackColor = Color.White;
@@ -36,7 +36,8 @@ namespace QuanLyThuVien
         }
         private void btnDanhSachSach_Click(object sender, EventArgs e)
         {
-
+            DoiTrangThaiButton(btnDanhSachSach);
+            HienthiUserControl(new ucDanhSachSach());
         }
     }
 }

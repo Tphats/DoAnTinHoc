@@ -222,7 +222,7 @@
             // 
             // panelContent
             // 
-            this.panelContent.Location = new System.Drawing.Point(324, 119);
+            this.panelContent.Location = new System.Drawing.Point(331, 123);
             this.panelContent.Name = "panelContent";
             this.panelContent.Size = new System.Drawing.Size(792, 446);
             this.panelContent.TabIndex = 0;
