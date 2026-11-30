@@ -28,13 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucQLTheLoai));
             this.dgv_dstheloai = new System.Windows.Forms.DataGridView();
-            this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panel1 = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
@@ -49,63 +47,48 @@
             this.btn_sua = new System.Windows.Forms.Button();
             this.btn_xoa = new System.Windows.Forms.Button();
             this.btn_them = new System.Windows.Forms.Button();
+            this.panel2 = new System.Windows.Forms.Panel();
             ((System.ComponentModel.ISupportInitialize)(this.dgv_dstheloai)).BeginInit();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox3.SuspendLayout();
             this.groupBox1.SuspendLayout();
+            this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // dgv_dstheloai
             // 
             this.dgv_dstheloai.AllowUserToAddRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            this.dgv_dstheloai.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            this.dgv_dstheloai.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
             this.dgv_dstheloai.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgv_dstheloai.BackgroundColor = System.Drawing.Color.White;
             this.dgv_dstheloai.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgv_dstheloai.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgv_dstheloai.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             this.dgv_dstheloai.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgv_dstheloai.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.Column1,
-            this.Column2});
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgv_dstheloai.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgv_dstheloai.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgv_dstheloai.EnableHeadersVisualStyles = false;
             this.dgv_dstheloai.Location = new System.Drawing.Point(0, 26);
             this.dgv_dstheloai.Name = "dgv_dstheloai";
             this.dgv_dstheloai.ReadOnly = true;
             this.dgv_dstheloai.RowHeadersVisible = false;
             this.dgv_dstheloai.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgv_dstheloai.Size = new System.Drawing.Size(762, 202);
+            this.dgv_dstheloai.Size = new System.Drawing.Size(792, 202);
             this.dgv_dstheloai.TabIndex = 7;
-            // 
-            // Column1
-            // 
-            this.Column1.DataPropertyName = "Matheloai";
-            this.Column1.HeaderText = "MÃ THỂ LOẠI";
-            this.Column1.Name = "Column1";
-            this.Column1.ReadOnly = true;
-            // 
-            // Column2
-            // 
-            this.Column2.DataPropertyName = "Tentheloai";
-            this.Column2.HeaderText = "TÊN THỂ LOẠI";
-            this.Column2.Name = "Column2";
-            this.Column2.ReadOnly = true;
             // 
             // panel1
             // 
@@ -157,9 +140,9 @@
             this.groupBox3.BackColor = System.Drawing.Color.White;
             this.groupBox3.Controls.Add(this.dgv_dstheloai);
             this.groupBox3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            this.groupBox3.Location = new System.Drawing.Point(13, 206);
+            this.groupBox3.Location = new System.Drawing.Point(0, 218);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(762, 228);
+            this.groupBox3.Size = new System.Drawing.Size(792, 228);
             this.groupBox3.TabIndex = 37;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "DANH SÁCH THỂ LOẠI";
@@ -171,7 +154,7 @@
             this.groupBox1.Controls.Add(this.label4);
             this.groupBox1.Controls.Add(this.label3);
             this.groupBox1.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
-            this.groupBox1.Location = new System.Drawing.Point(3, 95);
+            this.groupBox1.Location = new System.Drawing.Point(0, 11);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(424, 105);
             this.groupBox1.TabIndex = 32;
@@ -180,14 +163,14 @@
             // 
             // txt_tentheloai
             // 
-            this.txt_tentheloai.Location = new System.Drawing.Point(150, 64);
+            this.txt_tentheloai.Location = new System.Drawing.Point(142, 64);
             this.txt_tentheloai.Name = "txt_tentheloai";
             this.txt_tentheloai.Size = new System.Drawing.Size(127, 25);
             this.txt_tentheloai.TabIndex = 3;
             // 
             // txt_matheloai
             // 
-            this.txt_matheloai.Location = new System.Drawing.Point(150, 23);
+            this.txt_matheloai.Location = new System.Drawing.Point(142, 23);
             this.txt_matheloai.Name = "txt_matheloai";
             this.txt_matheloai.Size = new System.Drawing.Size(127, 25);
             this.txt_matheloai.TabIndex = 2;
@@ -195,7 +178,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(15, 72);
+            this.label4.Location = new System.Drawing.Point(7, 72);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(88, 19);
             this.label4.TabIndex = 1;
@@ -204,7 +187,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(15, 29);
+            this.label3.Location = new System.Drawing.Point(7, 29);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(86, 19);
             this.label3.TabIndex = 0;
@@ -217,7 +200,7 @@
             this.btn_thoat.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.btn_thoat.ForeColor = System.Drawing.Color.Black;
             this.btn_thoat.Image = ((System.Drawing.Image)(resources.GetObject("btn_thoat.Image")));
-            this.btn_thoat.Location = new System.Drawing.Point(625, 155);
+            this.btn_thoat.Location = new System.Drawing.Point(665, 71);
             this.btn_thoat.Name = "btn_thoat";
             this.btn_thoat.Size = new System.Drawing.Size(87, 32);
             this.btn_thoat.TabIndex = 36;
@@ -233,7 +216,7 @@
             this.btn_sua.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.btn_sua.ForeColor = System.Drawing.Color.White;
             this.btn_sua.Image = ((System.Drawing.Image)(resources.GetObject("btn_sua.Image")));
-            this.btn_sua.Location = new System.Drawing.Point(622, 111);
+            this.btn_sua.Location = new System.Drawing.Point(662, 27);
             this.btn_sua.Name = "btn_sua";
             this.btn_sua.Size = new System.Drawing.Size(90, 32);
             this.btn_sua.TabIndex = 35;
@@ -249,7 +232,7 @@
             this.btn_xoa.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.btn_xoa.ForeColor = System.Drawing.Color.White;
             this.btn_xoa.Image = ((System.Drawing.Image)(resources.GetObject("btn_xoa.Image")));
-            this.btn_xoa.Location = new System.Drawing.Point(504, 155);
+            this.btn_xoa.Location = new System.Drawing.Point(544, 71);
             this.btn_xoa.Name = "btn_xoa";
             this.btn_xoa.Size = new System.Drawing.Size(87, 32);
             this.btn_xoa.TabIndex = 34;
@@ -265,7 +248,7 @@
             this.btn_them.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.btn_them.ForeColor = System.Drawing.Color.White;
             this.btn_them.Image = ((System.Drawing.Image)(resources.GetObject("btn_them.Image")));
-            this.btn_them.Location = new System.Drawing.Point(504, 111);
+            this.btn_them.Location = new System.Drawing.Point(544, 27);
             this.btn_them.Name = "btn_them";
             this.btn_them.Size = new System.Drawing.Size(83, 32);
             this.btn_them.TabIndex = 33;
@@ -274,18 +257,28 @@
             this.btn_them.UseVisualStyleBackColor = false;
             this.btn_them.Click += new System.EventHandler(this.btn_them_Click);
             // 
-            // ucTheLoai
+            // panel2
+            // 
+            this.panel2.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.panel2.Controls.Add(this.groupBox1);
+            this.panel2.Controls.Add(this.btn_them);
+            this.panel2.Controls.Add(this.btn_xoa);
+            this.panel2.Controls.Add(this.btn_thoat);
+            this.panel2.Controls.Add(this.btn_sua);
+            this.panel2.Location = new System.Drawing.Point(0, 83);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(792, 129);
+            this.panel2.TabIndex = 38;
+            // 
+            // ucQLTheLoai
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.groupBox3);
-            this.Controls.Add(this.groupBox1);
-            this.Controls.Add(this.btn_thoat);
-            this.Controls.Add(this.btn_sua);
-            this.Controls.Add(this.btn_xoa);
-            this.Controls.Add(this.btn_them);
-            this.Name = "ucTheLoai";
+            this.Name = "ucQLTheLoai";
             this.Size = new System.Drawing.Size(792, 446);
             this.Load += new System.EventHandler(this.ucTheLoai_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgv_dstheloai)).EndInit();
@@ -295,6 +288,7 @@
             this.groupBox3.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
+            this.panel2.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -302,8 +296,6 @@
         #endregion
 
         private System.Windows.Forms.DataGridView dgv_dstheloai;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column1;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label1;
@@ -318,5 +310,6 @@
         private System.Windows.Forms.Button btn_xoa;
         private System.Windows.Forms.Button btn_them;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Panel panel2;
     }
 }
