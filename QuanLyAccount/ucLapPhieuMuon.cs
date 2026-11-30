@@ -1,28 +1,32 @@
 ﻿using System;
-using System.CodeDom;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.Remoting.Contexts;
+using System.Security.Cryptography;
 using System.Text;
-using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace QuanLyThuVien
 {
-    public partial class FrmLapPhieuMuon : Form
+    public partial class ucLapPhieuMuon : UserControl
     {
-        private int maPM;
+ 
         DBConnection Connect = new DBConnection();
-        public FrmLapPhieuMuon()
+        private DataTable dtSachMuon = new DataTable();
+        public ucLapPhieuMuon()
         {
             InitializeComponent();
             LoadTenSach();
-
+            dtSachMuon.Columns.Add("MaSach", typeof(int));
+            dtSachMuon.Columns.Add("TenSach", typeof(string));
+            dtSachMuon.Columns.Add("SoLuong", typeof(int));
         }
+
         private void hienthids()
         {
             LoadDgv();
@@ -34,19 +38,20 @@ namespace QuanLyThuVien
                 return;
             using (SqlConnection conn = Connect.GetConnection())
             {
-                SqlTransaction tran = null;
+                
                 try
                 {
                     conn.Open();
-                    tran = conn.BeginTransaction(); //Kiểm tra giao dịch thành công hết hoặc hủy tất cả
+                    
                     if (txtSoCuon.Text == "")
                         throw new Exception("Hãy nhập số sách cần mượn");
-                    int maSach = Convert.ToInt32(cboMaSach.Text);
+                    int maSach = Convert.ToInt32(txtMaSach.Text);
+                    string tenSach = cboTenSach.Text;
                     int slMuon = Convert.ToInt32(txtSoCuon.Text);
+                    int slCon;
                     //Kiểm tra SL sách còn lại
                     string sql_SLCon = @"select SoLuongCon from Sach where MaSach = @MaSach";
-                    int slCon;
-                    using(SqlCommand cmd = new SqlCommand(sql_SLCon, conn, tran))
+                    using (SqlCommand cmd = new SqlCommand(sql_SLCon, conn))
                     {
                         cmd.Parameters.Add("@MaSach", SqlDbType.Int).Value = maSach;
                         object kq = cmd.ExecuteScalar();
@@ -55,68 +60,33 @@ namespace QuanLyThuVien
                         slCon = Convert.ToInt32(kq);
                     }
                     //Kiểm tra SL mượn
-                    if (slMuon <= 0)
-                        throw new Exception("Số lượng mượn phải lớn hơn 0!");
-                    if(slCon < slMuon)
+                    if(slCon == 0)
+                        throw new Exception("Số mượn phải lớn hơn 0");
+                    if (slCon < slMuon)
                         throw new Exception("Số lượng sách không đủ");
-                    // Kiểm tra sách đã tồn tại trong phiếu chưa
-                    string sql_KiemTra = @"SELECT COUNT(*)
-                                   FROM ChiTietPhieuMuon
-                                   WHERE MaPM = @MaPM
-                                   AND MaSach = @MaSach";
-
-                    int tonTai;
-
-                    using (SqlCommand cmd = new SqlCommand(sql_KiemTra, conn, tran))
+                    DataRow[] rows = dtSachMuon.Select("MaSach =" + maSach); //lấy những dòng đk thỏa mã MaSach =" + maSach
+                    int sLDachon = 0;
+                    if(rows.Length > 0) // MaSach tồn tại
                     {
-                        cmd.Parameters.Add("@MaPM", SqlDbType.Int).Value = maPM;
-                        cmd.Parameters.Add("@MaSach", SqlDbType.Int).Value = maSach;
-
-                        tonTai = Convert.ToInt32(cmd.ExecuteScalar());
+                        sLDachon = Convert.ToInt32(rows[0]["SoLuong"]);
                     }
-
-                    // Nếu tồn tại thì UPDATE, chưa tồn tại thì INSERT
-                    string sql;
-
-                    if (tonTai > 0)
+                    if (slCon < slMuon + sLDachon)
+                        throw new Exception("Sách không còn đủ để mượn!");
+                    if(rows.Length > 0) //MaSach tồn tại cộng thêm sách
                     {
-                        sql = @"UPDATE ChiTietPhieuMuon
-                        SET SoLuong = SoLuong + @SoLuong
-                        WHERE MaPM = @MaPM AND MaSach = @MaSach";
-                    }
-                    else
+                        rows[0]["SoLuong"] = slMuon + sLDachon;
+                    }    
+                    else // thêm dòng Mã Sách mới
                     {
-                        sql = @"INSERT INTO ChiTietPhieuMuon
-                        (MaPM, MaSach, SoLuong)
-                        VALUES (@MaPM, @MaSach, @SoLuong)";
-                    }
-                    using (SqlCommand cmd = new SqlCommand(sql, conn, tran))
-                    {
-                        cmd.Parameters.Add("@MaPM", SqlDbType.Int).Value = maPM;
-                        cmd.Parameters.Add("@MaSach", SqlDbType.Int).Value = maSach;
-                        cmd.Parameters.Add("@SoLuong", SqlDbType.Int).Value = slMuon;
-
-                        cmd.ExecuteNonQuery();
-                    }
-                    //Cập nhật số lượng sách còn
-                    string sql_UpdateSLCon = @"UPDATE Sach
-                                       SET SoLuongCon = SoLuongCon - @SLMuon
-                                       WHERE MaSach = @MaSach";
-                    using (SqlCommand cmd = new SqlCommand(sql_UpdateSLCon, conn, tran))
-                    {
-                        cmd.Parameters.Add("@SLMuon", SqlDbType.Int).Value = slMuon;
-                        cmd.Parameters.Add("@MaSach", SqlDbType.Int).Value = maSach;
-
-                        cmd.ExecuteNonQuery();
-                    }
-                    tran.Commit();
-                    hienthids();
+                        dtSachMuon.Rows.Add(maSach, tenSach, slMuon);
+                    }    
                     MessageBox.Show("Thêm sách vào phiếu mượn thành công!");
+                    //Hiện chức năng thêm phiếu
+                    btnLapPM.Enabled = true;
                 }
                 catch (Exception ex)
                 {
-                    if (tran != null)
-                        tran.Rollback();
+                    
                     MessageBox.Show("Lỗi: " + ex.Message);
                 }
             }
@@ -128,13 +98,21 @@ namespace QuanLyThuVien
                 return;
             using (SqlConnection conn = Connect.GetConnection())
             {
+                //Kiểm tra dữ liệu
+                if (dtSachMuon.Rows.Count == 0)
+                {
+                    MessageBox.Show("Vui lòng thêm sách trước khi lập phiếu!");
+                    return;
+                }
+                conn.Open();
+                SqlTransaction tran = conn.BeginTransaction(); //Kiểm tra giao dịch thành công hết hoặc hủy tất cả
                 try
                 {
-                    conn.Open();
+                    int maPM;
                     string sql = @"INSERT INTO PhieuMuon (MaDocGia, NgayMuon, HanTra, TrangThai)
                                     VALUES (@MaDocGia, @NgayMuon, @HanTra, @TrangThai);
                                     SELECT CAST(SCOPE_IDENTITY() AS INT);";//ép kiểu MãPM thành int
-                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    using (SqlCommand cmd = new SqlCommand(sql, conn, tran))
                     {
                         cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = Convert.ToInt32(cboMaDG.SelectedValue);
                         cmd.Parameters.Add("@NgayMuon", SqlDbType.Date).Value = dtNgayMuon.Value;
@@ -142,27 +120,60 @@ namespace QuanLyThuVien
                         cmd.Parameters.Add("@TrangThai", SqlDbType.NVarChar, 30).Value = "Đang Mượn";
                         maPM = Convert.ToInt32(cmd.ExecuteScalar());
                     }
+                    foreach (DataRow row in dtSachMuon.Rows)
+                    {
+                        int maSach = Convert.ToInt32(row["MaSach"]);
+                        int SoLuong = Convert.ToInt32(row["SoLuong"]);
+                        string sqlSach = @"
+                                            UPDATE Sach
+                                            SET SoLuongCon = SoLuongCon - @SoLuong
+                                            WHERE MaSach = @MaSach
+                                            AND SoLuongCon >= @SoLuong";
+                        using (SqlCommand cmd = new SqlCommand(sqlSach, conn, tran)) 
+                        {
+                            cmd.Parameters.AddWithValue("@MaSach", maSach);
+                            cmd.Parameters.AddWithValue("@SoLuong", SoLuong);
+                            if (cmd.ExecuteNonQuery() == 0)
+                                throw new Exception(
+                                    "Sách mã " + maSach +
+                                    " không đủ số lượng hoặc không tồn tại!"
+                                );
+                        }
+                        //Thêm chi tiết phiếu mượn
+                        string sqlCT = @"
+                                            INSERT INTO ChiTietPhieuMuon
+                                            (MaPM, MaSach, SoLuong)
+                                            VALUES
+                                            (@MaPM, @MaSach, @SoLuong);";
+
+                        using (SqlCommand cmd = new SqlCommand(sqlCT, conn, tran))
+                        {
+                            cmd.Parameters.Add("@MaPM", SqlDbType.Int).Value = maPM;
+                            cmd.Parameters.Add("@MaSach", SqlDbType.Int).Value = maSach;
+                            cmd.Parameters.Add("@SoLuong", SqlDbType.Int).Value = SoLuong;
+
+                            cmd.ExecuteNonQuery();
+                        }
+                    }
+                    tran.Commit();
+                    MessageBox.Show("Lập phiếu mượn thành công!\nMã phiếu: " + maPM);
+                    dtSachMuon.Clear();
+                    hienthids();
+                    maPM = 0;
                 }
                 catch (Exception ex)
                 {
+                    if (tran != null)
+                        tran.Rollback();
                     MessageBox.Show("Lỗi: " + ex.Message);
                 }
                 //Hiện chức năng thêm sách
-                labelMaSach.Visible = true;
-                labelSoCuon.Visible = true;
-                cboMaSach.Visible = true;
-                txtSoCuon.Visible = true;
-                btnThemSach.Visible = true;
-                label_SL.Visible = true;
-                txtSLSachCon.Visible = true;
                 btnLapPM.Enabled = false;
+                btnThemSach.Enabled = true;
             }
         }
 
-        private void btnHoanThanh_Click(object sender, EventArgs e)
-        {
-            Close();
-        }
+        
         private void LoadMaDG()
         {
             using (SqlConnection conn = Connect.GetConnection())
@@ -194,21 +205,16 @@ namespace QuanLyThuVien
         private void FrmLapPhieuMuon_Load(object sender, EventArgs e)
         {
             dtHanTra.Value = dtNgayMuon.Value.AddDays(120);
-            //Ẩn mục chọn sách trước khi tạo Phiếu
-            labelMaSach.Visible = false;
-            labelSoCuon.Visible = false;
-            cboMaSach.Visible = false;
-            txtSoCuon.Visible = false;
-            btnThemSach.Visible = false;
-            label_SL.Visible = false;
-            txtSLSachCon.Visible = false;
+            btnLapPM.Enabled = false;
+            btnThemSach.Enabled = true;
             LoadMaDG();
             LoadDgv();
         }
 
         private void cboMaDG_SelectionChangeCommitted(object sender, EventArgs e) //Sau khi chọn mãDG thì sẽ hiện tênDG
         {
-            
+            btnLapPM.Enabled = false;
+            btnThemSach.Enabled = true;
         }
 
         private void dgvDSSach_RowEnter(object sender, DataGridViewCellEventArgs e)
@@ -216,8 +222,9 @@ namespace QuanLyThuVien
             if (e.RowIndex < 0)
                 return;
             DataGridViewRow row = dgvDSSach.Rows[e.RowIndex];
-            cboMaSach.Text = row.Cells["MaSach"].Value?.ToString();
+            txtMaSach.Text = row.Cells["MaSach"].Value?.ToString();
             txtSLSachCon.Text = row.Cells["SoLuongCon"].Value?.ToString();
+            cboTenSach.Text = row.Cells["TenSach"].Value?.ToString();
         }
         private void LoadTenSach()
         {
@@ -234,10 +241,10 @@ namespace QuanLyThuVien
                         DataTable dt = new DataTable();
                         da.Fill(dt);
 
-                        cboMaSach.DataSource = dt;
-                        cboMaSach.DisplayMember = "TenSach";
-                        cboMaSach.ValueMember = "MaSach";
-                        cboMaSach.SelectedIndex = -1;
+                        cboTenSach.DataSource = dt;
+                        cboTenSach.DisplayMember = "TenSach";
+                        cboTenSach.ValueMember = "MaSach";
+                        cboTenSach.SelectedIndex = -1;
                     }
                 }
                 catch (Exception ex)
@@ -248,7 +255,7 @@ namespace QuanLyThuVien
         }
         private void LoadDgv()
         {
-            using(SqlConnection conn = Connect.GetConnection())
+            using (SqlConnection conn = Connect.GetConnection())
             {
                 try
                 {

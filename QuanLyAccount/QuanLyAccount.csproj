@@ -168,18 +168,6 @@
     <Compile Include="FrmChiTietPhieu.Designer.cs">
       <DependentUpon>FrmChiTietPhieu.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmLapPhieuMuon.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmLapPhieuMuon.Designer.cs">
-      <DependentUpon>FrmLapPhieuMuon.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FrmLapPhieuTra.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmLapPhieuTra.Designer.cs">
-      <DependentUpon>FrmLapPhieuTra.cs</DependentUpon>
-    </Compile>
     <Compile Include="FrmNhanVien.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -210,6 +198,24 @@
     </Compile>
     <Compile Include="ucDangkyTK.Designer.cs">
       <DependentUpon>ucDangkyTK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucLapPhieuMuon.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucLapPhieuMuon.Designer.cs">
+      <DependentUpon>ucLapPhieuMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucLapPhieuTra.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucLapPhieuTra.Designer.cs">
+      <DependentUpon>ucLapPhieuTra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucLapPhieu_Chung.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucLapPhieu_Chung.Designer.cs">
+      <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
     </Compile>
     <Compile Include="ucQLPhieuTra.cs">
       <SubType>UserControl</SubType>
@@ -248,12 +254,6 @@
     <EmbeddedResource Include="FrmChiTietPhieu.resx">
       <DependentUpon>FrmChiTietPhieu.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmLapPhieuMuon.resx">
-      <DependentUpon>FrmLapPhieuMuon.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FrmLapPhieuTra.resx">
-      <DependentUpon>FrmLapPhieuTra.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="FrmNhanVien.resx">
       <DependentUpon>FrmNhanVien.cs</DependentUpon>
     </EmbeddedResource>
@@ -266,6 +266,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucDangkyTK.resx">
       <DependentUpon>ucDangkyTK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucLapPhieuMuon.resx">
+      <DependentUpon>ucLapPhieuMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucLapPhieuTra.resx">
+      <DependentUpon>ucLapPhieuTra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucLapPhieu_Chung.resx">
+      <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLPhieuTra.resx">
       <DependentUpon>ucQLPhieuTra.cs</DependentUpon>

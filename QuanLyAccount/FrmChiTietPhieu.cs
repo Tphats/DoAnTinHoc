@@ -48,7 +48,30 @@ namespace QuanLyThuVien
             }
             else
             {
-                
+                using (SqlConnection conn = Connect.GetConnection())
+                {
+                    try
+                    {
+                        conn.Open();
+                        string sql = @"select * from PhieuTra PT
+                                        where PT.MaPM = @MaPM and PT.MaPT = @MaPT";
+                        using (SqlCommand cmd = new SqlCommand(sql, conn))
+                        {
+                            cmd.Parameters.Add("@MaPM", SqlDbType.Int).Value = maDG;
+                            cmd.Parameters.Add("@MaPT", SqlDbType.Int).Value = maPh;
+                            SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+                            DataTable dt = new DataTable();
+                            adapter.Fill(dt);
+                            dgvChiTietP.DataSource = dt;
+                        }
+
+
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show(ex.Message);
+                    }
+                }
             }
         }
 

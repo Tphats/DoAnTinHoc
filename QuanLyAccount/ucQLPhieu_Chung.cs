@@ -17,7 +17,7 @@ namespace QuanLyThuVien
             InitializeComponent();
             btnPM.PerformClick();
         }
-        private void HienthiUserControl(UserControl uc)
+        public void HienthiUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
             pnl_Content.Controls.Clear();

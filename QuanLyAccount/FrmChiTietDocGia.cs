@@ -12,9 +12,16 @@ namespace QuanLyThuVien
 {
     public partial class FrmChiTietDocGia : Form
     {
-        public FrmChiTietDocGia()
+        int maDG;
+        public FrmChiTietDocGia(string maDocGia)
         {
             InitializeComponent();
+            maDG = Convert.ToInt32(maDocGia);
+            txtMaUser.Text = maDocGia;
+            txtTenUser.Text = XuLyDuLieu.LayTenTheoMa("DocGia", "MaDocGia", "HoTen", maDG);
+            txtSDT.Text = XuLyDuLieu.LaySDTTheoMaDG(maDG);
+            txtEmail.Text = XuLyDuLieu.LayEmailTheoMaDG(maDG);
         }
+
     }
 }

@@ -138,5 +138,11 @@ namespace QuanLyThuVien
                 }
             }
         }
+
+        private void btnChiTiet_Click(object sender, EventArgs e)
+        {
+            FrmChiTietDocGia frm = new FrmChiTietDocGia(txtMaUser.Text);
+            frm.Show();
+        }
     }
 }

@@ -23,10 +23,14 @@ namespace QuanLyThuVien
             LoadTen_Search();
             XuLyDuLieu.CapNhatTrangThaiQuaHan();
         }
+
         private void btnThem_Click(object sender, EventArgs e)
         {
-                FrmLapPhieuMuon frm = new FrmLapPhieuMuon();
-                frm.Show();
+            ucQLPhieu_Chung uc = this.Parent as ucQLPhieu_Chung;//tìm uc chứa ucQLPM
+            if (uc != null)
+            {
+                uc.HienthiUserControl(new ucLapPhieuMuon());
+            }    
         }
 
         private void btnChiTiet_Click(object sender, EventArgs e)

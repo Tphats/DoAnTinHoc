@@ -18,7 +18,7 @@ namespace QuanLyThuVien
         {
             InitializeComponent();
         }
-        private void HienthiUserControl(UserControl uc)
+        public void HienthiUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
             pnl_Content.Controls.Clear();
@@ -68,20 +68,18 @@ namespace QuanLyThuVien
 
         private void btnSetting_Click(object sender, EventArgs e)
         {
-            DBConnection db = new DBConnection();
+            
+        }
 
-            using (SqlConnection conn = db.GetConnection())
-            {
-                try
-                {
-                    conn.Open();
-                    MessageBox.Show("Kết nối SQL Server thành công!");
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("Lỗi kết nối: " + ex.Message);
-                }
-            }
+        private void btnQuaHan_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnQuaHan);
+            HienthiUserControl(new ucLapPhieuMuon());
+        }
+        private void btnLapPhieu_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnLapPhieu);
+            HienthiUserControl(new ucLapPhieu_Chung());
         }
     }
 }

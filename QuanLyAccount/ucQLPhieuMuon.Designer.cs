@@ -42,8 +42,6 @@
             this.panel2 = new System.Windows.Forms.Panel();
             this.txtMaSach = new System.Windows.Forms.TextBox();
             this.label9 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
             this.btnXemDS = new System.Windows.Forms.Button();
             this.txtMaDG = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
@@ -52,7 +50,6 @@
             this.cboMaPM = new System.Windows.Forms.ComboBox();
             this.btnChiTiet = new System.Windows.Forms.Button();
             this.btnXoa = new System.Windows.Forms.Button();
-            this.btnThem = new System.Windows.Forms.Button();
             this.cboTrangThai = new System.Windows.Forms.ComboBox();
             this.dgvPM = new System.Windows.Forms.DataGridView();
             this.timerLoadTQ = new System.Windows.Forms.Timer(this.components);
@@ -74,7 +71,7 @@
             this.panel1.Controls.Add(this.label1);
             this.panel1.Controls.Add(this.txtSoLuongPM);
             this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1056, 76);
             this.panel1.TabIndex = 0;
@@ -114,7 +111,7 @@
             // 
             this.txtQuaHan.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
             this.txtQuaHan.Location = new System.Drawing.Point(284, 34);
-            this.txtQuaHan.Margin = new System.Windows.Forms.Padding(4);
+            this.txtQuaHan.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtQuaHan.Multiline = true;
             this.txtQuaHan.Name = "txtQuaHan";
             this.txtQuaHan.ReadOnly = true;
@@ -125,7 +122,7 @@
             // 
             this.btnTim.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.btnTim.Location = new System.Drawing.Point(659, 22);
-            this.btnTim.Margin = new System.Windows.Forms.Padding(4);
+            this.btnTim.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnTim.Name = "btnTim";
             this.btnTim.Size = new System.Drawing.Size(148, 44);
             this.btnTim.TabIndex = 16;
@@ -148,7 +145,7 @@
             // 
             this.txtDangMuon.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
             this.txtDangMuon.Location = new System.Drawing.Point(168, 34);
-            this.txtDangMuon.Margin = new System.Windows.Forms.Padding(4);
+            this.txtDangMuon.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtDangMuon.Multiline = true;
             this.txtDangMuon.Name = "txtDangMuon";
             this.txtDangMuon.ReadOnly = true;
@@ -170,7 +167,7 @@
             // 
             this.txtSoLuongPM.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
             this.txtSoLuongPM.Location = new System.Drawing.Point(53, 34);
-            this.txtSoLuongPM.Margin = new System.Windows.Forms.Padding(4);
+            this.txtSoLuongPM.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtSoLuongPM.Multiline = true;
             this.txtSoLuongPM.Name = "txtSoLuongPM";
             this.txtSoLuongPM.ReadOnly = true;
@@ -182,8 +179,6 @@
             this.panel2.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.panel2.Controls.Add(this.txtMaSach);
             this.panel2.Controls.Add(this.label9);
-            this.panel2.Controls.Add(this.label8);
-            this.panel2.Controls.Add(this.label7);
             this.panel2.Controls.Add(this.btnXemDS);
             this.panel2.Controls.Add(this.txtMaDG);
             this.panel2.Controls.Add(this.label4);
@@ -192,10 +187,9 @@
             this.panel2.Controls.Add(this.cboMaPM);
             this.panel2.Controls.Add(this.btnChiTiet);
             this.panel2.Controls.Add(this.btnXoa);
-            this.panel2.Controls.Add(this.btnThem);
             this.panel2.Controls.Add(this.cboTrangThai);
             this.panel2.Location = new System.Drawing.Point(0, 84);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4);
+            this.panel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1056, 149);
             this.panel2.TabIndex = 1;
@@ -203,7 +197,7 @@
             // txtMaSach
             // 
             this.txtMaSach.Location = new System.Drawing.Point(163, 107);
-            this.txtMaSach.Margin = new System.Windows.Forms.Padding(4);
+            this.txtMaSach.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtMaSach.Name = "txtMaSach";
             this.txtMaSach.ReadOnly = true;
             this.txtMaSach.Size = new System.Drawing.Size(200, 22);
@@ -220,34 +214,13 @@
             this.label9.TabIndex = 22;
             this.label9.Text = "Mã Sách";
             // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label8.Location = new System.Drawing.Point(789, 39);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(130, 20);
-            this.label8.TabIndex = 21;
-            this.label8.Text = "Lập Phiếu mượn";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label7.Location = new System.Drawing.Point(883, 4);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(0, 20);
-            this.label7.TabIndex = 20;
-            // 
             // btnXemDS
             // 
             this.btnXemDS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnXemDS.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.btnXemDS.ForeColor = System.Drawing.Color.Black;
             this.btnXemDS.Location = new System.Drawing.Point(385, 30);
-            this.btnXemDS.Margin = new System.Windows.Forms.Padding(4);
+            this.btnXemDS.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnXemDS.Name = "btnXemDS";
             this.btnXemDS.Size = new System.Drawing.Size(348, 39);
             this.btnXemDS.TabIndex = 19;
@@ -258,7 +231,7 @@
             // txtMaDG
             // 
             this.txtMaDG.Location = new System.Drawing.Point(163, 37);
-            this.txtMaDG.Margin = new System.Windows.Forms.Padding(4);
+            this.txtMaDG.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtMaDG.Name = "txtMaDG";
             this.txtMaDG.ReadOnly = true;
             this.txtMaDG.Size = new System.Drawing.Size(200, 22);
@@ -302,7 +275,7 @@
             this.cboMaPM.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboMaPM.FormattingEnabled = true;
             this.cboMaPM.Location = new System.Drawing.Point(163, 4);
-            this.cboMaPM.Margin = new System.Windows.Forms.Padding(4);
+            this.cboMaPM.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cboMaPM.Name = "cboMaPM";
             this.cboMaPM.Size = new System.Drawing.Size(200, 24);
             this.cboMaPM.TabIndex = 13;
@@ -314,9 +287,9 @@
             this.btnChiTiet.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.btnChiTiet.ForeColor = System.Drawing.Color.Black;
             this.btnChiTiet.Location = new System.Drawing.Point(563, 75);
-            this.btnChiTiet.Margin = new System.Windows.Forms.Padding(4);
+            this.btnChiTiet.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnChiTiet.Name = "btnChiTiet";
-            this.btnChiTiet.Size = new System.Drawing.Size(170, 39);
+            this.btnChiTiet.Size = new System.Drawing.Size(171, 39);
             this.btnChiTiet.TabIndex = 12;
             this.btnChiTiet.Text = "Chi tiết Phiếu";
             this.btnChiTiet.UseVisualStyleBackColor = true;
@@ -327,28 +300,13 @@
             this.btnXoa.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnXoa.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.btnXoa.Location = new System.Drawing.Point(385, 75);
-            this.btnXoa.Margin = new System.Windows.Forms.Padding(4);
+            this.btnXoa.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnXoa.Name = "btnXoa";
             this.btnXoa.Size = new System.Drawing.Size(177, 39);
             this.btnXoa.TabIndex = 11;
             this.btnXoa.Text = "Xóa";
             this.btnXoa.UseVisualStyleBackColor = true;
             this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
-            // 
-            // btnThem
-            // 
-            this.btnThem.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnThem.BackColor = System.Drawing.SystemColors.Highlight;
-            this.btnThem.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
-            this.btnThem.ForeColor = System.Drawing.SystemColors.HighlightText;
-            this.btnThem.Location = new System.Drawing.Point(820, 69);
-            this.btnThem.Margin = new System.Windows.Forms.Padding(4);
-            this.btnThem.Name = "btnThem";
-            this.btnThem.Size = new System.Drawing.Size(51, 45);
-            this.btnThem.TabIndex = 9;
-            this.btnThem.Text = "+";
-            this.btnThem.UseVisualStyleBackColor = false;
-            this.btnThem.Click += new System.EventHandler(this.btnThem_Click);
             // 
             // cboTrangThai
             // 
@@ -361,7 +319,7 @@
             "Đã Trả",
             "Quá Hạn"});
             this.cboTrangThai.Location = new System.Drawing.Point(163, 69);
-            this.cboTrangThai.Margin = new System.Windows.Forms.Padding(4);
+            this.cboTrangThai.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cboTrangThai.Name = "cboTrangThai";
             this.cboTrangThai.Size = new System.Drawing.Size(200, 28);
             this.cboTrangThai.TabIndex = 8;
@@ -373,7 +331,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvPM.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvPM.Location = new System.Drawing.Point(4, 236);
-            this.dgvPM.Margin = new System.Windows.Forms.Padding(4);
+            this.dgvPM.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.dgvPM.Name = "dgvPM";
             this.dgvPM.ReadOnly = true;
             this.dgvPM.RowHeadersWidth = 51;
@@ -390,10 +348,11 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.HighlightText;
             this.Controls.Add(this.dgvPM);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "ucQLPhieuMuon";
             this.Size = new System.Drawing.Size(1056, 490);
             this.Load += new System.EventHandler(this.ucQLPhieuMuon_Load);
@@ -420,7 +379,6 @@
         private System.Windows.Forms.DataGridView dgvPM;
         private System.Windows.Forms.Button btnChiTiet;
         private System.Windows.Forms.Button btnXoa;
-        private System.Windows.Forms.Button btnThem;
         private System.Windows.Forms.ComboBox cboMaPM;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label5;
@@ -430,8 +388,6 @@
         private System.Windows.Forms.ComboBox cboMaDG_Search;
         private System.Windows.Forms.Label lab_MaDG_Search;
         private System.Windows.Forms.Button btnXemDS;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label7;
         private System.Windows.Forms.TextBox txtMaSach;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Timer timerLoadTQ;

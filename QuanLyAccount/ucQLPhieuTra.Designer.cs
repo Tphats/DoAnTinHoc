@@ -29,16 +29,15 @@
         private void InitializeComponent()
         {
             this.panel2 = new System.Windows.Forms.Panel();
-            this.label8 = new System.Windows.Forms.Label();
+            this.btnXemDS = new System.Windows.Forms.Button();
             this.label7 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.cboMaPM = new System.Windows.Forms.ComboBox();
             this.btnChiTiet = new System.Windows.Forms.Button();
             this.btnXoa = new System.Windows.Forms.Button();
-            this.btnThem = new System.Windows.Forms.Button();
             this.conboBoxTrangThai = new System.Windows.Forms.ComboBox();
-            this.txtMa = new System.Windows.Forms.TextBox();
+            this.txtMaPT = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.btnTimKiem = new System.Windows.Forms.Button();
@@ -50,7 +49,6 @@
             this.label1 = new System.Windows.Forms.Label();
             this.txtSoLuongPM = new System.Windows.Forms.TextBox();
             this.dgvPT = new System.Windows.Forms.DataGridView();
-            this.button1 = new System.Windows.Forms.Button();
             this.panel2.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPT)).BeginInit();
@@ -59,34 +57,34 @@
             // panel2
             // 
             this.panel2.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.panel2.Controls.Add(this.button1);
-            this.panel2.Controls.Add(this.label8);
+            this.panel2.Controls.Add(this.btnXemDS);
             this.panel2.Controls.Add(this.label7);
             this.panel2.Controls.Add(this.label6);
             this.panel2.Controls.Add(this.label5);
             this.panel2.Controls.Add(this.cboMaPM);
             this.panel2.Controls.Add(this.btnChiTiet);
             this.panel2.Controls.Add(this.btnXoa);
-            this.panel2.Controls.Add(this.btnThem);
             this.panel2.Controls.Add(this.conboBoxTrangThai);
-            this.panel2.Controls.Add(this.txtMa);
+            this.panel2.Controls.Add(this.txtMaPT);
             this.panel2.Location = new System.Drawing.Point(0, 82);
             this.panel2.Margin = new System.Windows.Forms.Padding(4);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1056, 138);
             this.panel2.TabIndex = 2;
             // 
-            // label8
+            // btnXemDS
             // 
-            this.label8.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label8.Location = new System.Drawing.Point(752, 37);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(109, 20);
-            this.label8.TabIndex = 16;
-            this.label8.Text = "Lập Phiếu trả";
+            this.btnXemDS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnXemDS.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.btnXemDS.ForeColor = System.Drawing.Color.Black;
+            this.btnXemDS.Location = new System.Drawing.Point(538, 24);
+            this.btnXemDS.Margin = new System.Windows.Forms.Padding(4);
+            this.btnXemDS.Name = "btnXemDS";
+            this.btnXemDS.Size = new System.Drawing.Size(268, 46);
+            this.btnXemDS.TabIndex = 17;
+            this.btnXemDS.Text = "Xem danh sách";
+            this.btnXemDS.UseVisualStyleBackColor = true;
+            this.btnXemDS.Click += new System.EventHandler(this.btnXemDS_Click);
             // 
             // label7
             // 
@@ -141,7 +139,7 @@
             this.btnChiTiet.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnChiTiet.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.btnChiTiet.ForeColor = System.Drawing.Color.Black;
-            this.btnChiTiet.Location = new System.Drawing.Point(589, 75);
+            this.btnChiTiet.Location = new System.Drawing.Point(670, 75);
             this.btnChiTiet.Margin = new System.Windows.Forms.Padding(4);
             this.btnChiTiet.Name = "btnChiTiet";
             this.btnChiTiet.Size = new System.Drawing.Size(136, 46);
@@ -154,26 +152,13 @@
             // 
             this.btnXoa.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnXoa.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.btnXoa.Location = new System.Drawing.Point(457, 75);
+            this.btnXoa.Location = new System.Drawing.Point(538, 75);
             this.btnXoa.Margin = new System.Windows.Forms.Padding(4);
             this.btnXoa.Name = "btnXoa";
             this.btnXoa.Size = new System.Drawing.Size(124, 46);
             this.btnXoa.TabIndex = 11;
             this.btnXoa.Text = "Xóa";
             this.btnXoa.UseVisualStyleBackColor = true;
-            // 
-            // btnThem
-            // 
-            this.btnThem.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnThem.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
-            this.btnThem.Location = new System.Drawing.Point(771, 61);
-            this.btnThem.Margin = new System.Windows.Forms.Padding(4);
-            this.btnThem.Name = "btnThem";
-            this.btnThem.Size = new System.Drawing.Size(63, 52);
-            this.btnThem.TabIndex = 9;
-            this.btnThem.Text = "+";
-            this.btnThem.UseVisualStyleBackColor = true;
-            this.btnThem.Click += new System.EventHandler(this.btnThem_Click);
             // 
             // conboBoxTrangThai
             // 
@@ -190,17 +175,17 @@
             this.conboBoxTrangThai.Size = new System.Drawing.Size(234, 28);
             this.conboBoxTrangThai.TabIndex = 8;
             // 
-            // txtMa
+            // txtMaPT
             // 
-            this.txtMa.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.txtMa.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.txtMa.Location = new System.Drawing.Point(173, 57);
-            this.txtMa.Margin = new System.Windows.Forms.Padding(4);
-            this.txtMa.Multiline = true;
-            this.txtMa.Name = "txtMa";
-            this.txtMa.ReadOnly = true;
-            this.txtMa.Size = new System.Drawing.Size(234, 31);
-            this.txtMa.TabIndex = 7;
+            this.txtMaPT.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.txtMaPT.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.txtMaPT.Location = new System.Drawing.Point(173, 57);
+            this.txtMaPT.Margin = new System.Windows.Forms.Padding(4);
+            this.txtMaPT.Multiline = true;
+            this.txtMaPT.Name = "txtMaPT";
+            this.txtMaPT.ReadOnly = true;
+            this.txtMaPT.Size = new System.Drawing.Size(234, 31);
+            this.txtMaPT.TabIndex = 7;
             // 
             // label4
             // 
@@ -339,19 +324,7 @@
             this.dgvPT.RowHeadersWidth = 51;
             this.dgvPT.Size = new System.Drawing.Size(1048, 185);
             this.dgvPT.TabIndex = 4;
-            // 
-            // button1
-            // 
-            this.button1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.button1.ForeColor = System.Drawing.Color.Black;
-            this.button1.Location = new System.Drawing.Point(457, 24);
-            this.button1.Margin = new System.Windows.Forms.Padding(4);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(268, 46);
-            this.button1.TabIndex = 17;
-            this.button1.Text = "Xem danh sách";
-            this.button1.UseVisualStyleBackColor = true;
+            this.dgvPT.RowEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvPT_RowEnter);
             // 
             // ucQLPhieuTra
             // 
@@ -377,9 +350,8 @@
         private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.Button btnChiTiet;
         private System.Windows.Forms.Button btnXoa;
-        private System.Windows.Forms.Button btnThem;
         private System.Windows.Forms.ComboBox conboBoxTrangThai;
-        private System.Windows.Forms.TextBox txtMa;
+        private System.Windows.Forms.TextBox txtMaPT;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label3;
@@ -395,7 +367,6 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Button btnTimKiem;
         private System.Windows.Forms.ComboBox cboTenDG;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnXemDS;
     }
 }

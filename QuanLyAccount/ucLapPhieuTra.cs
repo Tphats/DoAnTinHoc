@@ -4,7 +4,6 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
-using System.Runtime.Remoting.Contexts;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -12,11 +11,11 @@ using System.Data.SqlClient;
 
 namespace QuanLyThuVien
 {
-    public partial class FrmLapPhieuTra : Form
+    public partial class ucLapPhieuTra : UserControl
     {
         DBConnection Connect = new DBConnection();
         private decimal TP;
-        public FrmLapPhieuTra()
+        public ucLapPhieuTra()
         {
             InitializeComponent();
             XuLyDuLieu.CapNhatTrangThaiQuaHan();
@@ -25,9 +24,9 @@ namespace QuanLyThuVien
         private Decimal TienPhat(DateTime NgayTra, DateTime HanTra)
         {
             decimal tienphat = 0;
-            if(NgayTra > HanTra)
+            if (NgayTra > HanTra)
             {
-               int songay = (NgayTra.Date - HanTra.Date).Days;
+                int songay = (NgayTra.Date - HanTra.Date).Days;
                 tienphat = 2000 * songay;
             }
             return tienphat;
@@ -69,7 +68,7 @@ namespace QuanLyThuVien
                     conn.Open();
                     string sql = @"insert into PhieuTra (MaPM, NgayTra, TienPhat)
                                     values (@MaPM, @NgayTra, @TienPhat)";
-                    using (SqlCommand cmd = new SqlCommand(sql,conn))
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
                     {
                         cmd.Parameters.AddWithValue("@MaPM", Convert.ToInt32(txtMaPM.Text));
                         cmd.Parameters.AddWithValue("@NgayTra", dtNgayTra.Value);
@@ -93,7 +92,7 @@ namespace QuanLyThuVien
                 {
                     MessageBox.Show(ex.Message);
                 }
-            }    
+            }
         }
 
         private void btnXemTP_Click(object sender, EventArgs e)
@@ -115,7 +114,7 @@ namespace QuanLyThuVien
                                     join ChiTietPhieuMuon CT on PM.MaPM=CT.MaPM
                                     join DocGia DG on PM.MaDocGia=DG.MaDocGia
                                     where PM.MaDocGia = @MaDG";
-                    using(SqlCommand cmd = new SqlCommand(sql, conn))
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
                     {
                         cmd.Parameters.AddWithValue("@MaDG", Convert.ToInt32(cboDG.SelectedValue));
                         SqlDataAdapter adapter = new SqlDataAdapter(cmd);
@@ -132,7 +131,7 @@ namespace QuanLyThuVien
         }
         private void LoadTenDG()
         {
-            using(SqlConnection conn = Connect.GetConnection())
+            using (SqlConnection conn = Connect.GetConnection())
             {
                 try
                 {

@@ -59,6 +59,52 @@ namespace QuanLyThuVien
                 }
             }
         }
+        public static string LaySDTTheoMaDG(int maDG)
+        {
+            DBConnection Connect = new DBConnection();
+
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                conn.Open();
+
+                string sql = "SELECT SDT FROM DocGia WHERE MaDocGia = @MaDG";
+
+                using (SqlCommand cmd = new SqlCommand(sql, conn))
+                {
+                    cmd.Parameters.Add("@MaDG", SqlDbType.Int).Value = maDG;
+
+                    object ketQua = cmd.ExecuteScalar();
+
+                    if (ketQua != null && ketQua != DBNull.Value)
+                        return ketQua.ToString();
+
+                    return "";
+                }
+            }
+        }
+        public static string LayEmailTheoMaDG(int maDG)
+        {
+            DBConnection Connect = new DBConnection();
+
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                conn.Open();
+
+                string sql = "SELECT Email FROM DocGia WHERE MaDocGia = @MaDG";
+
+                using (SqlCommand cmd = new SqlCommand(sql, conn))
+                {
+                    cmd.Parameters.Add("@MaDG", SqlDbType.Int).Value = maDG;
+
+                    object ketQua = cmd.ExecuteScalar();
+
+                    if (ketQua != null && ketQua != DBNull.Value)
+                        return ketQua.ToString();
+
+                    return "";
+                }
+            }
+        }
         public static void CapNhatTrangThaiQuaHan()
         {
             DBConnection Connect = new DBConnection();

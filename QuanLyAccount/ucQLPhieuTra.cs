@@ -102,19 +102,19 @@ namespace QuanLyThuVien
 
         private void btnThem_Click(object sender, EventArgs e)
         {
-            FrmLapPhieuTra frm = new FrmLapPhieuTra();
-            frm.Show();
+            //uc frm = new FrmLapPhieuTra();
+            //frm.Show();
         }
 
         private void btnChiTiet_Click(object sender, EventArgs e)
         {
-            //if (txtMa.Text == "Nhập mã phiếu trả hoặc mã độc giả" || txtMa.Text == "")
-            //{
-            //    MessageBox.Show("Vui lòng nhập mã phiếu trả hoặc mã độc giả", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-            //    return;
-            //}
-            //FrmChiTietPhieu frm = new FrmChiTietPhieu(Convert.ToInt32(txtMa.Text), "PT");
-            //    //frm.Show();
+            if (txtMaPT.Text == "")
+            {
+                MessageBox.Show("Vui lòng nhập mã phiếu trả hoặc mã độc giả", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            FrmChiTietPhieu frm = new FrmChiTietPhieu(txtMaPT.Text, cboMaPM.Text , "PT");
+            frm.Show();
         }
         private void LoadDgv()
         {
@@ -135,6 +135,22 @@ namespace QuanLyThuVien
                     MessageBox.Show("Lỗi: " + ex.Message);
                 }
             }
+        }
+
+        private void btnXemDS_Click(object sender, EventArgs e)
+        {
+            LoadDgv();
+        }
+
+        private void dgvPT_RowEnter(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0)
+                return;
+
+            DataGridViewRow row = dgvPT.Rows[e.RowIndex];
+
+            cboMaPM.Text = row.Cells["MaPM"].Value?.ToString();
+            txtMaPT.Text = row.Cells["MaPT"].Value?.ToString();
         }
     }
 }
