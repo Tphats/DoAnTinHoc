@@ -307,7 +307,7 @@
             this.toolStripSeparator1,
             this.itemDangXuat});
             this.cmsTaiKhoan.Name = "cmsTaiKhoan";
-            this.cmsTaiKhoan.Size = new System.Drawing.Size(188, 146);
+            this.cmsTaiKhoan.Size = new System.Drawing.Size(188, 124);
             // 
             // itemInfo
             // 
@@ -331,7 +331,7 @@
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(168, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(184, 6);
             // 
             // itemDangXuat
             // 

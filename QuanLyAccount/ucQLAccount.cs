@@ -60,6 +60,7 @@ namespace QuanLyThuVien
                     MessageBox.Show("Vui lòng chọn tài khoản cần xóa!");
                     return;
                 }
+
                 conn.Open();
                 using (SqlTransaction tran = conn.BeginTransaction())
                 {
@@ -81,6 +82,24 @@ namespace QuanLyThuVien
                             if (resultMa != DBNull.Value && resultMa != null)
                             {
                                 maDG = Convert.ToInt32(resultMa);
+                            }
+                        }
+                        //Kiểm tra xem độc giả có lịch sử mượn sách hay không
+                        string sql_KiemTra = @"
+                                                SELECT COUNT(*)
+                                                FROM PhieuMuon
+                                                WHERE MaDocGia = @MaDocGia";
+
+                        using (SqlCommand cmd = new SqlCommand(sql_KiemTra, conn, tran))
+                        {
+                            cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = maDG.Value;
+
+                            int soPhieuMuon = Convert.ToInt32(cmd.ExecuteScalar());
+
+                            if (soPhieuMuon > 0)
+                            {
+                                throw new Exception(
+                                    "Độc giả đã có lịch sử mượn sách, không thể xóa!");
                             }
                         }
                         // Xóa tài khoản
@@ -182,7 +201,15 @@ namespace QuanLyThuVien
                     string sql = "select * from TaiKhoan where MaTK = @MaUser";
                     using (SqlCommand cmd = new SqlCommand(sql, conn))
                     {
-                        cmd.Parameters.Add("@MaUser", SqlDbType.Int).Value = txtTimKiem.Text.Trim();
+                        int maTK;
+
+                        if (!int.TryParse(txtTimKiem.Text.Trim(), out maTK))
+                        {
+                            MessageBox.Show("Mã tài khoản phải là số nguyên!");
+                            return;
+                        }
+
+                        cmd.Parameters.Add("@MaUser", SqlDbType.Int).Value = maTK;
                         using(SqlDataReader reader = cmd.ExecuteReader())
                         {
                             if(reader.Read())
@@ -223,6 +250,11 @@ namespace QuanLyThuVien
                     {
                         cmd.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDangNhap.Text.Trim();
                         cmd.Parameters.Add("@MatKhau", SqlDbType.VarChar, 100).Value = txtMatKhau.Text.Trim();
+                        if (!rBtnAdmin.Checked && !rBtnThuThu.Checked)
+                        {
+                            MessageBox.Show("Vui lòng chọn vai trò!");
+                            return;
+                        }
                         if (rBtnAdmin.Checked)
                             cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "Admin";
                         else

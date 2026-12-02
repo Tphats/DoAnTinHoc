@@ -17,6 +17,7 @@ namespace QuanLyThuVien
         public FrmNhanVien()
         {
             InitializeComponent();
+            btnQLAccount.PerformClick();
         }
         public void HienthiUserControl(UserControl uc)
         {

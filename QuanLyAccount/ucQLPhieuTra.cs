@@ -18,6 +18,7 @@ namespace QuanLyThuVien
         public ucQLPhieuTra()
         {
             InitializeComponent();
+            LoadTongQuan();
             LoadMaPM();
             LoadDgv();
         }
@@ -128,6 +129,61 @@ namespace QuanLyThuVien
 
             cboMaPM.Text = row.Cells["MaPM"].Value?.ToString();
             txtMaPT.Text = row.Cells["MaPT"].Value?.ToString();
+        }
+
+        private void btnXoa_Click(object sender, EventArgs e)
+        {
+            // Xác nhận trước khi xóa
+            DialogResult result = MessageBox.Show(
+                "Bạn có chắc chắn muốn xóa phiếu trả này không?",
+                "Xác nhận xóa",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+
+            if (result != DialogResult.Yes)
+                return;
+
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+
+                    string sql = @"DELETE FROM PhieuTra
+                           WHERE MaPT = @MaPT";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.Add("@MaPT", SqlDbType.Int).Value =
+                            Convert.ToInt32(txtMaPT.Text);
+
+                        int soDong = cmd.ExecuteNonQuery();
+
+                        if (soDong > 0)
+                        {
+                            MessageBox.Show("Xóa phiếu trả thành công!");
+
+                            txtMaPT.Clear();
+                            LoadDgv();
+                            LoadTongQuan();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Không tìm thấy phiếu trả cần xóa!");
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
+        }
+
+        private void ucQLPhieuTra_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

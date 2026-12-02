@@ -319,29 +319,29 @@ namespace QuanLyThuVien
                     try
                     {
                         //Kiểm tra trạng thái phiếu mượn
-                        string sql_KiemTra = @"
-                                                SELECT TrangThai
-                                                FROM PhieuMuon
-                                                WHERE MaPM = @MaPM";
+                        //string sql_KiemTra = @"
+                        //                        SELECT TrangThai
+                        //                        FROM PhieuMuon
+                        //                        WHERE MaPM = @MaPM";
 
-                        string trangThai;
+                        //string trangThai;
                         int maPM = Convert.ToInt32(cboMaPM.Text);
 
-                        using (SqlCommand cmd = new SqlCommand(sql_KiemTra, conn, tran))
-                        {
-                            cmd.Parameters.AddWithValue("@MaPM", maPM);
+                        //using (SqlCommand cmd = new SqlCommand(sql_KiemTra, conn, tran))
+                        //{
+                        //    cmd.Parameters.AddWithValue("@MaPM", maPM);
 
-                            object kq = cmd.ExecuteScalar();
+                        //    object kq = cmd.ExecuteScalar();
 
-                            if (kq == null)
-                                throw new Exception("Không tìm thấy phiếu mượn!");
+                        //    if (kq == null)
+                        //        throw new Exception("Không tìm thấy phiếu mượn!");
 
-                            trangThai = kq.ToString();
-                        }
+                        //    trangThai = kq.ToString();
+                        //}
 
-                        //Chỉ cho xóa phiếu đang mượn để tránh cộng kho hai lần
-                        if (trangThai != "Đang Mượn")
-                            throw new Exception("Chỉ được xóa phiếu đang mượn!");
+                        ////Chỉ cho xóa phiếu đang mượn để tránh cộng kho hai lần
+                        //if (trangThai != "Đang Mượn")
+                        //    throw new Exception("Chỉ được xóa phiếu đang mượn!");
 
                         //Cập nhật số lượng của sách
                         string sql_UpdateSL = @"update Sach
