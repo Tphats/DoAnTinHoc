@@ -209,6 +209,12 @@
     <Compile Include="ucDSPhieuMuon.Designer.cs">
       <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
     </Compile>
+    <Compile Include="ucDSQuaHan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDSQuaHan.Designer.cs">
+      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
+    </Compile>
     <Compile Include="ucLapPhieuMuon.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -299,12 +305,6 @@
     <Compile Include="ucQLUser.Designer.cs">
       <DependentUpon>ucQLUser.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucQuaHan.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQuaHan.Designer.cs">
-      <DependentUpon>ucQuaHan.cs</DependentUpon>
-    </Compile>
     <Compile Include="XuLyDuLieu.cs" />
     <EmbeddedResource Include="FrmChiTietDocGia.resx">
       <DependentUpon>FrmChiTietDocGia.cs</DependentUpon>
@@ -331,6 +331,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucDSPhieuMuon.resx">
       <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucDSQuaHan.resx">
+      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucDSSach.resx">
       <DependentUpon>ucDSSach.cs</DependentUpon>
@@ -376,9 +379,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucTacGia.resx">
       <DependentUpon>ucTacGia.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQuaHan.resx">
-      <DependentUpon>ucQuaHan.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
