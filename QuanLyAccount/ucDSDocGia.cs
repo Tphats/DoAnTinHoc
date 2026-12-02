@@ -10,16 +10,21 @@ using System.Windows.Forms;
 
 namespace QuanLyThuVien
 {
-    public partial class FrmTest : Form
+    public partial class ucDSDocGia : UserControl
     {
-        public FrmTest()
+        public ucDSDocGia()
         {
             InitializeComponent();
-            //ucDangkyTK uc = new ucDangkyTK();
-            ucQLAccount uc = new ucQLAccount();
-            //ucQLUser uc = new ucQLUser();
-            uc.Dock = DockStyle.Fill;
-            this.Controls.Add(uc);
         }
-    }
+
+        private void ucDSDocGia_Load(object sender, EventArgs e)
+        {
+
+        }
+
+		private void dgv_dsdocgia_CellContentClick(object sender, DataGridViewCellEventArgs e) 
+        {
+
+		}
+	}
 }
