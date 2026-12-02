@@ -315,7 +315,6 @@
     <EmbeddedResource Include="FrmDangNhap.resx">
       <DependentUpon>FrmDangNhap.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmQLSach_Chung.resx" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -337,18 +336,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucLapPhieu_Chung.resx">
       <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucLapPhieuMuon.resx">
-      <DependentUpon>ucLapPhieuMuon.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucLapPhieuTra.resx">
-      <DependentUpon>ucLapPhieuTra.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucLapPhieu_Chung.resx">
-      <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLPhieuTra.resx">
-      <DependentUpon>ucQLPhieuTra.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLAccount.resx">
       <DependentUpon>ucQLAccount.cs</DependentUpon>
