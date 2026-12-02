@@ -209,12 +209,6 @@
     <Compile Include="ucDSPhieuMuon.Designer.cs">
       <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucDSQuaHan.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucDSQuaHan.Designer.cs">
-      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
-    </Compile>
     <Compile Include="ucLapPhieuMuon.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -337,9 +331,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucDSPhieuMuon.resx">
       <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucDSQuaHan.resx">
-      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucDSSach.resx">
       <DependentUpon>ucDSSach.cs</DependentUpon>
