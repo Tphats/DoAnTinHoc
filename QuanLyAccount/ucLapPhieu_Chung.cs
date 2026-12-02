@@ -50,12 +50,12 @@ namespace QuanLyThuVien
         }
         private void btnTG_Click(object sender, EventArgs e)
         {
-            DoiTrangThaiButton(btnTG);
+            //DoiTrangThaiButton(btnTG);
             HienthiUserControl(new ucTacGia());
         }
         private void btnNXB_Click(object sender, EventArgs e)
         {
-            DoiTrangThaiButton(btnNXB);
+            //DoiTrangThaiButton(btnNXB);
             HienthiUserControl(new ucNhaXuatBan());
         }
     }
