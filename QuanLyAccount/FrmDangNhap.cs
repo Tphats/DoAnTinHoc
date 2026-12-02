@@ -63,8 +63,8 @@ namespace QuanLyThuVien
 
                                 if (vaiTro == "Admin")
                                 {
-                                    //frmAdmin frm = new frmAdmin();
-                                    //frm.Show();
+                                    FrmAdmin frm = new FrmAdmin();
+                                    frm.Show();
                                 }
                                 else if (vaiTro == "Librarian")
                                 {

@@ -54,7 +54,7 @@
       <HintPath>..\packages\Microsoft.Data.SqlClient.Internal.Logging.7.1.2\lib\netstandard2.0\Microsoft.Data.SqlClient.Internal.Logging.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.Extensions.Caching.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.Extensions.Caching.Abstractions.8.0.0\lib\net462\Microsoft.Extensions.Caching.Abstractions.dll</HintPath>
+      <HintPath>..\packages\Microsoft.Extensions.Caching.Abstractions.8.0.1\lib\net462\Microsoft.Extensions.Caching.Abstractions.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.Extensions.Caching.Memory, Version=8.0.0.1, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.Extensions.Caching.Memory.8.0.1\lib\net462\Microsoft.Extensions.Caching.Memory.dll</HintPath>
@@ -78,16 +78,16 @@
       <HintPath>..\packages\Microsoft.IdentityModel.JsonWebTokens.8.16.0\lib\net472\Microsoft.IdentityModel.JsonWebTokens.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.IdentityModel.Logging, Version=8.16.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.IdentityModel.Logging.8.16.0\lib\net472\Microsoft.IdentityModel.Logging.dll</HintPath>
+      <HintPath>..\packages\Microsoft.IdentityModel.Logging.8.16.0.0\lib\net472\Microsoft.IdentityModel.Logging.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.IdentityModel.Protocols, Version=8.16.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.IdentityModel.Protocols.8.16.0\lib\net472\Microsoft.IdentityModel.Protocols.dll</HintPath>
+      <HintPath>..\packages\Microsoft.IdentityModel.Protocols.8.16.0.0\lib\net472\Microsoft.IdentityModel.Protocols.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect, Version=8.16.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.IdentityModel.Protocols.OpenIdConnect.8.16.0\lib\net472\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll</HintPath>
+      <HintPath>..\packages\Microsoft.IdentityModel.Protocols.OpenIdConnect.8.16.0.0\lib\net472\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.IdentityModel.Tokens, Version=8.16.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.IdentityModel.Tokens.8.16.0\lib\net472\Microsoft.IdentityModel.Tokens.dll</HintPath>
+      <HintPath>..\packages\Microsoft.IdentityModel.Tokens.8.16.0.0\lib\net472\Microsoft.IdentityModel.Tokens.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
@@ -97,7 +97,6 @@
     <Reference Include="System.Core" />
     <Reference Include="System.Data.Common, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
       <HintPath>..\packages\System.Data.Common.4.3.0\lib\net451\System.Data.Common.dll</HintPath>
-      <Private>True</Private>
       <Private>True</Private>
     </Reference>
     <Reference Include="System.Diagnostics.DiagnosticSource, Version=10.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
@@ -121,7 +120,6 @@
     </Reference>
     <Reference Include="System.Runtime.InteropServices.RuntimeInformation, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
       <HintPath>..\packages\System.Runtime.InteropServices.RuntimeInformation.4.3.0\lib\net45\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
-      <Private>True</Private>
       <Private>True</Private>
     </Reference>
     <Reference Include="System.Security" />
@@ -171,6 +169,12 @@
     <Compile Include="FrmNhanVien.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="FrmNhanVien.Designer.cs">
+      <DependentUpon>FrmNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="FrmAdmin.Designer.cs">
       <DependentUpon>FrmAdmin.cs</DependentUpon>
     </Compile>
@@ -187,11 +191,29 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <Compile Include="ucDangkyTK.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDangkyTK.Designer.cs">
+      <DependentUpon>ucDangkyTK.cs</DependentUpon>
+    </Compile>
     <Compile Include="ucDSDocGia.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="ucDSDocGia.Designer.cs">
       <DependentUpon>ucDSDocGia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDSPhieuMuon.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDSPhieuMuon.Designer.cs">
+      <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDSQuaHan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDSQuaHan.Designer.cs">
+      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
     </Compile>
     <Compile Include="ucLapPhieuMuon.cs">
       <SubType>UserControl</SubType>
@@ -211,23 +233,23 @@
     <Compile Include="ucLapPhieu_Chung.Designer.cs">
       <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
     </Compile>
+    <Compile Include="ucQLAccount.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQLAccount.Designer.cs">
+      <DependentUpon>ucQLAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucQLPhieuMuon.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQLPhieuMuon.Designer.cs">
+      <DependentUpon>ucQLPhieuMuon.cs</DependentUpon>
+    </Compile>
     <Compile Include="ucQLPhieuTra.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="ucQLPhieuTra.Designer.cs">
       <DependentUpon>ucQLPhieuTra.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQLAccount.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucDSPhieuMuon.Designer.cs">
-      <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucDSQuaHan.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucDSQuaHan.Designer.cs">
-      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
     </Compile>
     <Compile Include="ucDSSach.cs">
       <SubType>UserControl</SubType>
@@ -253,6 +275,12 @@
     <Compile Include="ucQLSach_Chung.Designer.cs">
       <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
     </Compile>
+    <Compile Include="ucQLTheLoai.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQLTheLoai.Designer.cs">
+      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
+    </Compile>
     <Compile Include="ucQLThuThu.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -265,7 +293,7 @@
     <Compile Include="ucTacGia.Designer.cs">
       <DependentUpon>ucTacGia.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucQLTheLoai.cs">
+    <Compile Include="ucQLPhieu_Chung.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="ucQLPhieu_Chung.Designer.cs">
@@ -293,9 +321,13 @@
     <EmbeddedResource Include="FrmNhanVien.resx">
       <DependentUpon>FrmNhanVien.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmAdmin.resx">
+      <DependentUpon>FrmAdmin.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmDangNhap.resx">
       <DependentUpon>FrmDangNhap.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmQLSach_Chung.resx" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -309,6 +341,9 @@
     <EmbeddedResource Include="ucDSQuaHan.resx">
       <DependentUpon>ucDSQuaHan.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="ucDSSach.resx">
+      <DependentUpon>ucDSSach.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ucLapPhieuMuon.resx">
       <DependentUpon>ucLapPhieuMuon.cs</DependentUpon>
     </EmbeddedResource>
@@ -318,12 +353,14 @@
     <EmbeddedResource Include="ucLapPhieu_Chung.resx">
       <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="ucQLPhieuTra.resx">
-      <DependentUpon>ucQLPhieuTra.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="ucQLAccount.resx">
       <DependentUpon>ucQLAccount.cs</DependentUpon>
-      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucQLPhieuMuon.resx">
+      <DependentUpon>ucQLPhieuMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucQLPhieuTra.resx">
+      <DependentUpon>ucQLPhieuTra.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucNhaXuatBan.resx">
       <DependentUpon>ucNhaXuatBan.cs</DependentUpon>
@@ -334,24 +371,20 @@
     <EmbeddedResource Include="ucQLSach_Chung.resx">
       <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="ucQLTheLoai.resx">
+      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ucQLThuThu.resx">
       <DependentUpon>ucQLThuThu.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ucQLPhieu_Chung.resx">
       <DependentUpon>ucQLPhieu_Chung.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLUser.resx">
       <DependentUpon>ucQLUser.cs</DependentUpon>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
     <EmbeddedResource Include="ucTacGia.resx">
       <DependentUpon>ucTacGia.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLTheLoai.resx">
-      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQuaHan.resx">
       <DependentUpon>ucQuaHan.cs</DependentUpon>
