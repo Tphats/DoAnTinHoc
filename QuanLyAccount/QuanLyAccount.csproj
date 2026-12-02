@@ -263,12 +263,6 @@
     <Compile Include="ucQLSach.Designer.cs">
       <DependentUpon>ucQLSach.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucQLSach_Chung.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLSach_Chung.Designer.cs">
-      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
-    </Compile>
     <Compile Include="ucQLTheLoai.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -370,9 +364,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLSach.resx">
       <DependentUpon>ucQLSach.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLSach_Chung.resx">
-      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLTheLoai.resx">
       <DependentUpon>ucQLTheLoai.cs</DependentUpon>
