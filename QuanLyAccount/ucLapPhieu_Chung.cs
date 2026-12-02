@@ -1,4 +1,5 @@
-﻿using System;
+﻿using QuanLyThuVien;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -46,6 +47,16 @@ namespace QuanLyThuVien
         {
             DoiTrangThaiButton(btnPT);
             HienthiUserControl(new ucLapPhieuTra());
+        }
+        private void btnTG_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnTG);
+            HienthiUserControl(new ucTacGia());
+        }
+        private void btnNXB_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnNXB);
+            HienthiUserControl(new ucNhaXuatBan());
         }
     }
 }
