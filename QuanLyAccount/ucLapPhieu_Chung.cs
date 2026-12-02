@@ -1,4 +1,5 @@
-﻿using System;
+﻿using QuanLyThuVien;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -10,14 +11,14 @@ using System.Windows.Forms;
 
 namespace QuanLyThuVien
 {
-    public partial class ucQLSach_Chung : UserControl
+    public partial class ucLapPhieu_Chung : UserControl
     {
-        public ucQLSach_Chung()
+        public ucLapPhieu_Chung()
         {
             InitializeComponent();
-            btnSach.PerformClick();
+            btnPM.PerformClick();
         }
-        private void HienthiUserControl(UserControl uc)
+        public void HienthiUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
             pnl_Content.Controls.Clear();
@@ -35,15 +36,27 @@ namespace QuanLyThuVien
             btn.BackColor = Color.LightBlue;
             btn.ForeColor = Color.Blue;
         }
-        private void btnSach_Click(object sender, EventArgs e)
+
+        private void btnPM_Click(object sender, EventArgs e)
         {
-            DoiTrangThaiButton(btnSach);
-            HienthiUserControl(new ucQLSach());
+            DoiTrangThaiButton(btnPM);
+            HienthiUserControl(new ucLapPhieuMuon());
         }
-        private void btnTheLoai_Click(object sender, EventArgs e)
+
+        private void btnPT_Click(object sender, EventArgs e)
         {
-            DoiTrangThaiButton(btnTheLoai);
-            HienthiUserControl(new ucQLTheLoai());
+            DoiTrangThaiButton(btnPT);
+            HienthiUserControl(new ucLapPhieuTra());
+        }
+        private void btnTG_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnTG);
+            HienthiUserControl(new ucTacGia());
+        }
+        private void btnNXB_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnNXB);
+            HienthiUserControl(new ucNhaXuatBan());
         }
     }
 }

@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -16,8 +17,9 @@ namespace QuanLyThuVien
         public FrmNhanVien()
         {
             InitializeComponent();
+            btnQLAccount.PerformClick();
         }
-        private void HienthiUserControl(UserControl uc)
+        public void HienthiUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
             pnl_Content.Controls.Clear();
@@ -56,7 +58,66 @@ namespace QuanLyThuVien
         private void btnQLSach_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnQLSach);
-            HienthiUserControl(new ucQLSach_Chung());
+            //HienthiUserControl(new ucQLSach_Chung());
+        }
+
+        private void btnQLPhieuMuon_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnQLPhieuMuon);
+            HienthiUserControl(new ucQLPhieu_Chung());
+        }
+
+        private void btnSetting_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void btnLapPhieu_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnLapPhieu);
+            HienthiUserControl(new ucLapPhieu_Chung());
+        }
+        private void btnQuaHan_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnQuaHan);
+            HienthiUserControl(new ucQuaHan());
+        }
+
+        private void contextMenuStripInfo_Opening(object sender, CancelEventArgs e)
+        {
+
+        }
+
+        private void btn_TaiKhoan_Click(object sender, EventArgs e)
+        {
+            cmsTaiKhoan.Show(btn_TaiKhoan, new Point(0, btn_TaiKhoan.Height));
+        }
+
+        private void itemInfo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void itemDoiMK_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void itemDangXuat_Click(object sender, EventArgs e)
+        {
+            DialogResult kq = MessageBox.Show(
+                                                "Bạn có chắc chắn muốn đăng xuất?",
+                                                "Xác nhận",
+                                                MessageBoxButtons.YesNo,
+                                                MessageBoxIcon.Question
+                                               );
+
+            if (kq == DialogResult.Yes)
+            {
+                this.Close();
+                FrmDangNhap frm = new FrmDangNhap();
+                frm.Show();
+            }
         }
     }
 }

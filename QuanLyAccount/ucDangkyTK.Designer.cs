@@ -48,14 +48,13 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.btnDangKy = new System.Windows.Forms.Button();
-            this.label9 = new System.Windows.Forms.Label();
             this.grGTinh.SuspendLayout();
             this.SuspendLayout();
             // 
             // txtNhaplaiMK
             // 
             this.txtNhaplaiMK.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.txtNhaplaiMK.Location = new System.Drawing.Point(524, 189);
+            this.txtNhaplaiMK.Location = new System.Drawing.Point(522, 176);
             this.txtNhaplaiMK.Multiline = true;
             this.txtNhaplaiMK.Name = "txtNhaplaiMK";
             this.txtNhaplaiMK.Size = new System.Drawing.Size(211, 28);
@@ -64,7 +63,7 @@
             // txtMK
             // 
             this.txtMK.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.txtMK.Location = new System.Drawing.Point(524, 150);
+            this.txtMK.Location = new System.Drawing.Point(522, 111);
             this.txtMK.Multiline = true;
             this.txtMK.Name = "txtMK";
             this.txtMK.Size = new System.Drawing.Size(211, 28);
@@ -73,7 +72,7 @@
             // txtTenDN
             // 
             this.txtTenDN.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.txtTenDN.Location = new System.Drawing.Point(524, 111);
+            this.txtTenDN.Location = new System.Drawing.Point(522, 46);
             this.txtTenDN.Multiline = true;
             this.txtTenDN.Name = "txtTenDN";
             this.txtTenDN.Size = new System.Drawing.Size(211, 30);
@@ -84,7 +83,7 @@
             this.label10.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label10.Location = new System.Drawing.Point(396, 189);
+            this.label10.Location = new System.Drawing.Point(394, 176);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(122, 17);
             this.label10.TabIndex = 39;
@@ -95,7 +94,7 @@
             this.label8.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label8.Location = new System.Drawing.Point(398, 153);
+            this.label8.Location = new System.Drawing.Point(396, 114);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(66, 17);
             this.label8.TabIndex = 38;
@@ -106,7 +105,7 @@
             this.label5.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label5.Location = new System.Drawing.Point(396, 117);
+            this.label5.Location = new System.Drawing.Point(394, 51);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(105, 17);
             this.label5.TabIndex = 37;
@@ -116,7 +115,7 @@
             // 
             this.dtNgaySinh.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.dtNgaySinh.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.dtNgaySinh.Location = new System.Drawing.Point(131, 325);
+            this.dtNgaySinh.Location = new System.Drawing.Point(129, 351);
             this.dtNgaySinh.Name = "dtNgaySinh";
             this.dtNgaySinh.Size = new System.Drawing.Size(239, 20);
             this.dtNgaySinh.TabIndex = 36;
@@ -124,7 +123,7 @@
             // txtDC
             // 
             this.txtDC.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.txtDC.Location = new System.Drawing.Point(131, 279);
+            this.txtDC.Location = new System.Drawing.Point(129, 292);
             this.txtDC.Multiline = true;
             this.txtDC.Name = "txtDC";
             this.txtDC.Size = new System.Drawing.Size(239, 29);
@@ -133,7 +132,7 @@
             // txtEmail
             // 
             this.txtEmail.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.txtEmail.Location = new System.Drawing.Point(131, 192);
+            this.txtEmail.Location = new System.Drawing.Point(129, 176);
             this.txtEmail.Multiline = true;
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(239, 29);
@@ -142,7 +141,7 @@
             // txtSDT
             // 
             this.txtSDT.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.txtSDT.Location = new System.Drawing.Point(131, 153);
+            this.txtSDT.Location = new System.Drawing.Point(129, 111);
             this.txtSDT.Multiline = true;
             this.txtSDT.Name = "txtSDT";
             this.txtSDT.Size = new System.Drawing.Size(239, 29);
@@ -151,7 +150,7 @@
             // txtTen
             // 
             this.txtTen.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.txtTen.Location = new System.Drawing.Point(131, 111);
+            this.txtTen.Location = new System.Drawing.Point(129, 46);
             this.txtTen.Multiline = true;
             this.txtTen.Name = "txtTen";
             this.txtTen.Size = new System.Drawing.Size(239, 30);
@@ -164,7 +163,7 @@
             this.grGTinh.Controls.Add(this.rbtnNam);
             this.grGTinh.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.grGTinh.ForeColor = System.Drawing.Color.Black;
-            this.grGTinh.Location = new System.Drawing.Point(21, 232);
+            this.grGTinh.Location = new System.Drawing.Point(28, 224);
             this.grGTinh.Name = "grGTinh";
             this.grGTinh.Size = new System.Drawing.Size(349, 38);
             this.grGTinh.TabIndex = 30;
@@ -199,7 +198,7 @@
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.label7.ForeColor = System.Drawing.Color.Black;
-            this.label7.Location = new System.Drawing.Point(28, 325);
+            this.label7.Location = new System.Drawing.Point(26, 351);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(73, 17);
             this.label7.TabIndex = 29;
@@ -211,7 +210,7 @@
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.label6.ForeColor = System.Drawing.Color.Black;
-            this.label6.Location = new System.Drawing.Point(28, 280);
+            this.label6.Location = new System.Drawing.Point(26, 293);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(51, 17);
             this.label6.TabIndex = 28;
@@ -223,7 +222,7 @@
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.label4.ForeColor = System.Drawing.Color.Black;
-            this.label4.Location = new System.Drawing.Point(28, 193);
+            this.label4.Location = new System.Drawing.Point(26, 178);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(42, 17);
             this.label4.TabIndex = 27;
@@ -235,7 +234,7 @@
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.label3.ForeColor = System.Drawing.Color.Black;
-            this.label3.Location = new System.Drawing.Point(28, 154);
+            this.label3.Location = new System.Drawing.Point(26, 113);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(91, 17);
             this.label3.TabIndex = 26;
@@ -247,7 +246,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.label1.ForeColor = System.Drawing.Color.Black;
-            this.label1.Location = new System.Drawing.Point(28, 117);
+            this.label1.Location = new System.Drawing.Point(26, 51);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(69, 17);
             this.label1.TabIndex = 24;
@@ -257,7 +256,7 @@
             // 
             this.btnDangKy.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.btnDangKy.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.btnDangKy.Location = new System.Drawing.Point(624, 228);
+            this.btnDangKy.Location = new System.Drawing.Point(621, 228);
             this.btnDangKy.Name = "btnDangKy";
             this.btnDangKy.Size = new System.Drawing.Size(111, 32);
             this.btnDangKy.TabIndex = 23;
@@ -265,24 +264,11 @@
             this.btnDangKy.UseVisualStyleBackColor = true;
             this.btnDangKy.Click += new System.EventHandler(this.btnDangKy_Click);
             // 
-            // label9
-            // 
-            this.label9.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Calibri", 25F, System.Drawing.FontStyle.Bold);
-            this.label9.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.label9.Location = new System.Drawing.Point(245, 40);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(273, 41);
-            this.label9.TabIndex = 43;
-            this.label9.Text = "Hồ sơ người dùng";
-            // 
             // ucDangkyTK
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(251)))));
-            this.Controls.Add(this.label9);
             this.Controls.Add(this.txtNhaplaiMK);
             this.Controls.Add(this.txtMK);
             this.Controls.Add(this.txtTenDN);
@@ -303,6 +289,7 @@
             this.Controls.Add(this.btnDangKy);
             this.Name = "ucDangkyTK";
             this.Size = new System.Drawing.Size(792, 446);
+            this.Load += new System.EventHandler(this.ucDangkyTK_Load);
             this.grGTinh.ResumeLayout(false);
             this.grGTinh.PerformLayout();
             this.ResumeLayout(false);
@@ -332,6 +319,5 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button btnDangKy;
-        private System.Windows.Forms.Label label9;
     }
 }

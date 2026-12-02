@@ -12,9 +12,40 @@ namespace QuanLyThuVien
 {
     public partial class ucQLTheLoai : UserControl
     {
+
         public ucQLTheLoai()
         {
             InitializeComponent();
+        }
+
+        private void hienthidanhsach()
+        {
+
+        }
+
+        private void btn_them_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void btn_xoa_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void btn_sua_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void btn_thoat_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void ucTheLoai_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
