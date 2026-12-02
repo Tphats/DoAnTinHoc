@@ -51,7 +51,7 @@ namespace QuanLyThuVien
         private void btnqlsach_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btn_qlsach);
-            HienthiUserControl(new ucQLSach_Chung());
+            //HienthiUserControl(new ucQLSach_Chung());
         }
         private void btnQLThuThu_Click(object sender, EventArgs e)
         {
