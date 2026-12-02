@@ -73,7 +73,8 @@ namespace QuanLyThuVien
                                 }
                                 else if (vaiTro == "User")
                                 {
-                                    // Mở giao diện độc giả
+                                    frmUser frm = new frmUser();
+                                    frm.Show();
                                 }
 
                                 this.Hide();
