@@ -78,6 +78,32 @@ namespace QuanLyThuVien
                 }
             }
         }
+        private void LoadTen_Search()
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+
+                    string sql = "SELECT MaDocGia, HoTen FROM DocGia";
+
+                    using (SqlDataAdapter da = new SqlDataAdapter(sql, conn))
+                    {
+                        DataTable dt = new DataTable();
+                        da.Fill(dt);
+                        cboTenDG.DataSource = dt;
+                        cboTenDG.DisplayMember = "HoTen";
+                        cboTenDG.ValueMember = "MaDocGia";
+                        cboTenDG.SelectedIndex = -1;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
+        }
         private void btnThem_Click(object sender, EventArgs e)
         {
             FrmChiTietPhieu frm = new FrmChiTietPhieu(txtMaPT.Text,cboMaPM.Text, "PT");

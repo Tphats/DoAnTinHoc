@@ -223,10 +223,6 @@
             this.cboTenDG.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.cboTenDG.ForeColor = System.Drawing.SystemColors.WindowText;
             this.cboTenDG.FormattingEnabled = true;
-            this.cboTenDG.Items.AddRange(new object[] {
-            "Đang mượn",
-            "Đã Trả",
-            "Quá Hạn"});
             this.cboTenDG.Location = new System.Drawing.Point(320, 40);
             this.cboTenDG.Name = "cboTenDG";
             this.cboTenDG.Size = new System.Drawing.Size(184, 24);
