@@ -287,23 +287,8 @@
     <Compile Include="ucNhaXuatBan.Designer.cs">
       <DependentUpon>ucNhaXuatBan.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucQLSach.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLSach.Designer.cs">
-      <DependentUpon>ucQLSach.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQLSach_Chung.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLSach_Chung.Designer.cs">
-      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQLTheLoai.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLTheLoai.Designer.cs">
-      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
+    <Compile Include="ucQLPhieu_Chung.Designer.cs">
+      <DependentUpon>ucQLPhieu_Chung.cs</DependentUpon>
     </Compile>
     <Compile Include="ucQLThuThu.cs">
       <SubType>UserControl</SubType>
@@ -365,6 +350,8 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
+    <EmbeddedResource Include="ucDangkyTK.resx">
+      <DependentUpon>ucDangkyTK.cs</DependentUpon>
     <EmbeddedResource Include="ucDanhSachMuon.resx">
       <DependentUpon>ucDanhSachMuon.cs</DependentUpon>
     </EmbeddedResource>
@@ -406,15 +393,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucNhaXuatBan.resx">
       <DependentUpon>ucNhaXuatBan.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLSach.resx">
-      <DependentUpon>ucQLSach.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLSach_Chung.resx">
-      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQLTheLoai.resx">
-      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLThuThu.resx">
       <DependentUpon>ucQLThuThu.cs</DependentUpon>

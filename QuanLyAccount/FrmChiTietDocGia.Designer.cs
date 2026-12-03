@@ -1,31 +1,19 @@
-﻿namespace QuanLyThuVien
+﻿
+namespace QuanLyThuVien
 {
     partial class FrmChiTietDocGia
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
-            {
                 components.Dispose();
-            }
             base.Dispose(disposing);
         }
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             this.panel1 = new System.Windows.Forms.Panel();
@@ -44,225 +32,335 @@
             this.txtTienPhat = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.txtLuotMuon = new System.Windows.Forms.TextBox();
+
+            this.lblTieuDe = new System.Windows.Forms.Label();
+            this.lblMoTa = new System.Windows.Forms.Label();
+            this.lblThongTin = new System.Windows.Forms.Label();
+            this.pnlThongKe = new System.Windows.Forms.Panel();
+            this.pnlLuotMuon = new System.Windows.Forms.Panel();
+            this.pnlQuaHan = new System.Windows.Forms.Panel();
+            this.pnlTienPhat = new System.Windows.Forms.Panel();
+
             this.panel1.SuspendLayout();
             this.panel_Info.SuspendLayout();
+            this.pnlThongKe.SuspendLayout();
+            this.pnlLuotMuon.SuspendLayout();
+            this.pnlQuaHan.SuspendLayout();
+            this.pnlTienPhat.SuspendLayout();
             this.SuspendLayout();
+
+            // 
+            // FrmChiTietDocGia
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(243, 247, 252);
+            this.ClientSize = new System.Drawing.Size(850, 570);
+            this.MinimumSize = new System.Drawing.Size(800, 550);
+            this.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Name = "FrmChiTietDocGia";
+            this.Text = "Chi tiết độc giả";
+
             // 
             // panel1
             // 
-            this.panel1.Controls.Add(this.panel_Info);
-            this.panel1.Controls.Add(this.label3);
-            this.panel1.Controls.Add(this.txtQuaHan);
-            this.panel1.Controls.Add(this.label2);
-            this.panel1.Controls.Add(this.txtTienPhat);
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Controls.Add(this.txtLuotMuon);
-            this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(243, 247, 252);
+            this.panel1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel1.Padding = new System.Windows.Forms.Padding(25);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(672, 347);
-            this.panel1.TabIndex = 1;
+
             // 
-            // panel_Info
+            // lblTieuDe
             // 
-            this.panel_Info.Controls.Add(this.label5);
-            this.panel_Info.Controls.Add(this.txtEmail);
-            this.panel_Info.Controls.Add(this.label4);
-            this.panel_Info.Controls.Add(this.label6);
-            this.panel_Info.Controls.Add(this.label7);
-            this.panel_Info.Controls.Add(this.txtMaUser);
-            this.panel_Info.Controls.Add(this.txtSDT);
-            this.panel_Info.Controls.Add(this.txtTenUser);
-            this.panel_Info.Cursor = System.Windows.Forms.Cursors.Default;
-            this.panel_Info.Location = new System.Drawing.Point(30, 116);
-            this.panel_Info.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.panel_Info.Name = "panel_Info";
-            this.panel_Info.Size = new System.Drawing.Size(589, 174);
-            this.panel_Info.TabIndex = 32;
+            this.lblTieuDe.AutoSize = true;
+            this.lblTieuDe.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold);
+            this.lblTieuDe.ForeColor = System.Drawing.Color.FromArgb(31, 78, 121);
+            this.lblTieuDe.Location = new System.Drawing.Point(25, 15);
+            this.lblTieuDe.Name = "lblTieuDe";
+            this.lblTieuDe.Text = "CHI TIẾT ĐỘC GIẢ";
+
             // 
-            // label5
+            // lblMoTa
             // 
-            this.label5.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label5.Location = new System.Drawing.Point(5, 134);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(51, 20);
-            this.label5.TabIndex = 9;
-            this.label5.Text = "Email";
+            this.lblMoTa.AutoSize = true;
+            this.lblMoTa.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.lblMoTa.ForeColor = System.Drawing.Color.FromArgb(110, 125, 145);
+            this.lblMoTa.Location = new System.Drawing.Point(29, 55);
+            this.lblMoTa.Name = "lblMoTa";
+            this.lblMoTa.Text = "Thông tin cá nhân và tình trạng mượn trả của độc giả";
+
             // 
-            // txtEmail
+            // pnlThongKe
             // 
-            this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtEmail.Location = new System.Drawing.Point(152, 130);
-            this.txtEmail.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(405, 22);
-            this.txtEmail.TabIndex = 12;
+            this.pnlThongKe.BackColor = System.Drawing.Color.Transparent;
+            this.pnlThongKe.Location = new System.Drawing.Point(25, 95);
+            this.pnlThongKe.Name = "pnlThongKe";
+            this.pnlThongKe.Size = new System.Drawing.Size(775, 125);
+            this.pnlThongKe.TabIndex = 30;
+
             // 
-            // label4
+            // pnlLuotMuon
             // 
-            this.label4.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label4.Location = new System.Drawing.Point(5, 7);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(94, 20);
-            this.label4.TabIndex = 2;
-            this.label4.Text = "Mã Độc giả";
-            // 
-            // label6
-            // 
-            this.label6.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label6.Location = new System.Drawing.Point(5, 43);
-            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(99, 20);
-            this.label6.TabIndex = 3;
-            this.label6.Text = "Tên Độc giả";
-            // 
-            // label7
-            // 
-            this.label7.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label7.Location = new System.Drawing.Point(5, 85);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(106, 20);
-            this.label7.TabIndex = 4;
-            this.label7.Text = "Số điện thoại";
-            // 
-            // txtMaUser
-            // 
-            this.txtMaUser.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtMaUser.Location = new System.Drawing.Point(152, 6);
-            this.txtMaUser.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtMaUser.Name = "txtMaUser";
-            this.txtMaUser.ReadOnly = true;
-            this.txtMaUser.Size = new System.Drawing.Size(405, 22);
-            this.txtMaUser.TabIndex = 6;
-            // 
-            // txtSDT
-            // 
-            this.txtSDT.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtSDT.Location = new System.Drawing.Point(152, 85);
-            this.txtSDT.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtSDT.Name = "txtSDT";
-            this.txtSDT.Size = new System.Drawing.Size(405, 22);
-            this.txtSDT.TabIndex = 8;
-            // 
-            // txtTenUser
-            // 
-            this.txtTenUser.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtTenUser.Location = new System.Drawing.Point(152, 42);
-            this.txtTenUser.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtTenUser.Name = "txtTenUser";
-            this.txtTenUser.Size = new System.Drawing.Size(405, 22);
-            this.txtTenUser.TabIndex = 7;
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label3.Location = new System.Drawing.Point(273, 24);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(72, 20);
-            this.label3.TabIndex = 5;
-            this.label3.Text = "Quá hạn";
-            // 
-            // txtQuaHan
-            // 
-            this.txtQuaHan.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
-            this.txtQuaHan.Location = new System.Drawing.Point(277, 48);
-            this.txtQuaHan.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtQuaHan.Multiline = true;
-            this.txtQuaHan.Name = "txtQuaHan";
-            this.txtQuaHan.ReadOnly = true;
-            this.txtQuaHan.Size = new System.Drawing.Size(73, 42);
-            this.txtQuaHan.TabIndex = 4;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label2.Location = new System.Drawing.Point(405, 24);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(78, 20);
-            this.label2.TabIndex = 3;
-            this.label2.Text = "Tiền phạt";
-            // 
-            // txtTienPhat
-            // 
-            this.txtTienPhat.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
-            this.txtTienPhat.Location = new System.Drawing.Point(409, 48);
-            this.txtTienPhat.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.txtTienPhat.Multiline = true;
-            this.txtTienPhat.Name = "txtTienPhat";
-            this.txtTienPhat.ReadOnly = true;
-            this.txtTienPhat.Size = new System.Drawing.Size(73, 42);
-            this.txtTienPhat.TabIndex = 2;
+            this.pnlLuotMuon.BackColor = System.Drawing.Color.White;
+            this.pnlLuotMuon.Location = new System.Drawing.Point(0, 0);
+            this.pnlLuotMuon.Name = "pnlLuotMuon";
+            this.pnlLuotMuon.Size = new System.Drawing.Size(245, 115);
+            this.pnlLuotMuon.Padding = new System.Windows.Forms.Padding(15);
+            this.pnlLuotMuon.TabIndex = 31;
+
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.label1.Location = new System.Drawing.Point(111, 24);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(90, 105, 125);
+            this.label1.Location = new System.Drawing.Point(15, 15);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(88, 20);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Lượt mượn";
+            this.label1.Text = "LƯỢT MƯỢN";
+
             // 
             // txtLuotMuon
             // 
-            this.txtLuotMuon.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
-            this.txtLuotMuon.Location = new System.Drawing.Point(129, 48);
-            this.txtLuotMuon.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtLuotMuon.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtLuotMuon.Font = new System.Drawing.Font("Segoe UI", 23F, System.Drawing.FontStyle.Bold);
+            this.txtLuotMuon.ForeColor = System.Drawing.Color.FromArgb(31, 78, 121);
+            this.txtLuotMuon.Location = new System.Drawing.Point(15, 43);
             this.txtLuotMuon.Multiline = true;
             this.txtLuotMuon.Name = "txtLuotMuon";
             this.txtLuotMuon.ReadOnly = true;
-            this.txtLuotMuon.Size = new System.Drawing.Size(73, 42);
+            this.txtLuotMuon.Size = new System.Drawing.Size(210, 48);
             this.txtLuotMuon.TabIndex = 0;
+            this.txtLuotMuon.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.txtLuotMuon.BackColor = System.Drawing.Color.White;
+
+            this.pnlLuotMuon.Controls.Add(this.label1);
+            this.pnlLuotMuon.Controls.Add(this.txtLuotMuon);
+
             // 
-            // FrmChiTietDocGia
+            // pnlQuaHan
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(660, 334);
+            this.pnlQuaHan.BackColor = System.Drawing.Color.White;
+            this.pnlQuaHan.Location = new System.Drawing.Point(265, 0);
+            this.pnlQuaHan.Name = "pnlQuaHan";
+            this.pnlQuaHan.Size = new System.Drawing.Size(245, 115);
+            this.pnlQuaHan.Padding = new System.Windows.Forms.Padding(15);
+            this.pnlQuaHan.TabIndex = 32;
+
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(90, 105, 125);
+            this.label3.Location = new System.Drawing.Point(15, 15);
+            this.label3.Name = "label3";
+            this.label3.Text = "SỐ LẦN QUÁ HẠN";
+
+            // 
+            // txtQuaHan
+            // 
+            this.txtQuaHan.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtQuaHan.Font = new System.Drawing.Font("Segoe UI", 23F, System.Drawing.FontStyle.Bold);
+            this.txtQuaHan.ForeColor = System.Drawing.Color.FromArgb(220, 140, 45);
+            this.txtQuaHan.Location = new System.Drawing.Point(15, 43);
+            this.txtQuaHan.Multiline = true;
+            this.txtQuaHan.Name = "txtQuaHan";
+            this.txtQuaHan.ReadOnly = true;
+            this.txtQuaHan.Size = new System.Drawing.Size(210, 48);
+            this.txtQuaHan.TabIndex = 4;
+            this.txtQuaHan.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.txtQuaHan.BackColor = System.Drawing.Color.White;
+
+            this.pnlQuaHan.Controls.Add(this.label3);
+            this.pnlQuaHan.Controls.Add(this.txtQuaHan);
+
+            // 
+            // pnlTienPhat
+            // 
+            this.pnlTienPhat.BackColor = System.Drawing.Color.White;
+            this.pnlTienPhat.Location = new System.Drawing.Point(530, 0);
+            this.pnlTienPhat.Name = "pnlTienPhat";
+            this.pnlTienPhat.Size = new System.Drawing.Size(245, 115);
+            this.pnlTienPhat.Padding = new System.Windows.Forms.Padding(15);
+            this.pnlTienPhat.TabIndex = 33;
+
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(90, 105, 125);
+            this.label2.Location = new System.Drawing.Point(15, 15);
+            this.label2.Name = "label2";
+            this.label2.Text = "TỔNG TIỀN PHẠT";
+
+            // 
+            // txtTienPhat
+            // 
+            this.txtTienPhat.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtTienPhat.Font = new System.Drawing.Font("Segoe UI", 23F, System.Drawing.FontStyle.Bold);
+            this.txtTienPhat.ForeColor = System.Drawing.Color.FromArgb(210, 75, 75);
+            this.txtTienPhat.Location = new System.Drawing.Point(15, 43);
+            this.txtTienPhat.Multiline = true;
+            this.txtTienPhat.Name = "txtTienPhat";
+            this.txtTienPhat.ReadOnly = true;
+            this.txtTienPhat.Size = new System.Drawing.Size(215, 48);
+            this.txtTienPhat.TabIndex = 2;
+            this.txtTienPhat.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.txtTienPhat.BackColor = System.Drawing.Color.White;
+
+            this.pnlTienPhat.Controls.Add(this.label2);
+            this.pnlTienPhat.Controls.Add(this.txtTienPhat);
+
+            // 
+            // pnlThongKe controls
+            // 
+            this.pnlThongKe.Controls.Add(this.pnlLuotMuon);
+            this.pnlThongKe.Controls.Add(this.pnlQuaHan);
+            this.pnlThongKe.Controls.Add(this.pnlTienPhat);
+
+            // 
+            // panel_Info
+            // 
+            this.panel_Info.BackColor = System.Drawing.Color.White;
+            this.panel_Info.Location = new System.Drawing.Point(25, 255);
+            this.panel_Info.Name = "panel_Info";
+            this.panel_Info.Size = new System.Drawing.Size(775, 245);
+            this.panel_Info.Padding = new System.Windows.Forms.Padding(25);
+            this.panel_Info.TabIndex = 32;
+            this.panel_Info.Cursor = System.Windows.Forms.Cursors.Default;
+
+            // 
+            // lblThongTin
+            // 
+            this.lblThongTin.AutoSize = true;
+            this.lblThongTin.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblThongTin.ForeColor = System.Drawing.Color.FromArgb(31, 78, 121);
+            this.lblThongTin.Location = new System.Drawing.Point(25, 18);
+            this.lblThongTin.Name = "lblThongTin";
+            this.lblThongTin.Text = "THÔNG TIN CÁ NHÂN";
+
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(65, 79, 98);
+            this.label4.Location = new System.Drawing.Point(30, 65);
+            this.label4.Name = "label4";
+            this.label4.Text = "Mã độc giả";
+
+            // 
+            // txtMaUser
+            // 
+            this.txtMaUser.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtMaUser.Location = new System.Drawing.Point(175, 62);
+            this.txtMaUser.Name = "txtMaUser";
+            this.txtMaUser.ReadOnly = true;
+            this.txtMaUser.Size = new System.Drawing.Size(550, 25);
+            this.txtMaUser.TabIndex = 6;
+            this.txtMaUser.BackColor = System.Drawing.Color.FromArgb(243, 247, 252);
+            this.txtMaUser.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(65, 79, 98);
+            this.label6.Location = new System.Drawing.Point(30, 108);
+            this.label6.Name = "label6";
+            this.label6.Text = "Tên độc giả";
+
+            // 
+            // txtTenUser
+            // 
+            this.txtTenUser.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtTenUser.Location = new System.Drawing.Point(175, 105);
+            this.txtTenUser.Name = "txtTenUser";
+            this.txtTenUser.Size = new System.Drawing.Size(550, 25);
+            this.txtTenUser.TabIndex = 7;
+            this.txtTenUser.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label7.ForeColor = System.Drawing.Color.FromArgb(65, 79, 98);
+            this.label7.Location = new System.Drawing.Point(30, 151);
+            this.label7.Name = "label7";
+            this.label7.Text = "Số điện thoại";
+
+            // 
+            // txtSDT
+            // 
+            this.txtSDT.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtSDT.Location = new System.Drawing.Point(175, 148);
+            this.txtSDT.Name = "txtSDT";
+            this.txtSDT.Size = new System.Drawing.Size(550, 25);
+            this.txtSDT.TabIndex = 8;
+            this.txtSDT.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label5.ForeColor = System.Drawing.Color.FromArgb(65, 79, 98);
+            this.label5.Location = new System.Drawing.Point(30, 194);
+            this.label5.Name = "label5";
+            this.label5.Text = "Email";
+
+            // 
+            // txtEmail
+            // 
+            this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtEmail.Location = new System.Drawing.Point(175, 191);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(550, 25);
+            this.txtEmail.TabIndex = 12;
+            this.txtEmail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+
+            // 
+            // panel_Info controls
+            // 
+            this.panel_Info.Controls.Add(this.lblThongTin);
+            this.panel_Info.Controls.Add(this.label4);
+            this.panel_Info.Controls.Add(this.txtMaUser);
+            this.panel_Info.Controls.Add(this.label6);
+            this.panel_Info.Controls.Add(this.txtTenUser);
+            this.panel_Info.Controls.Add(this.label7);
+            this.panel_Info.Controls.Add(this.txtSDT);
+            this.panel_Info.Controls.Add(this.label5);
+            this.panel_Info.Controls.Add(this.txtEmail);
+
+            // 
+            // panel1 controls
+            // 
+            this.panel1.Controls.Add(this.lblTieuDe);
+            this.panel1.Controls.Add(this.lblMoTa);
+            this.panel1.Controls.Add(this.pnlThongKe);
+            this.panel1.Controls.Add(this.panel_Info);
+
+            // 
+            // Add to Form
+            // 
             this.Controls.Add(this.panel1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.MinimumSize = new System.Drawing.Size(678, 381);
-            this.Name = "FrmChiTietDocGia";
-            this.Text = "FrmChiTietDocGia";
+
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.panel_Info.ResumeLayout(false);
             this.panel_Info.PerformLayout();
+            this.pnlThongKe.ResumeLayout(false);
+            this.pnlLuotMuon.ResumeLayout(false);
+            this.pnlLuotMuon.PerformLayout();
+            this.pnlQuaHan.ResumeLayout(false);
+            this.pnlQuaHan.PerformLayout();
+            this.pnlTienPhat.ResumeLayout(false);
+            this.pnlTienPhat.PerformLayout();
             this.ResumeLayout(false);
-
         }
 
         #endregion
@@ -283,5 +381,13 @@
         private System.Windows.Forms.TextBox txtMaUser;
         private System.Windows.Forms.TextBox txtSDT;
         private System.Windows.Forms.TextBox txtTenUser;
+
+        private System.Windows.Forms.Label lblTieuDe;
+        private System.Windows.Forms.Label lblMoTa;
+        private System.Windows.Forms.Label lblThongTin;
+        private System.Windows.Forms.Panel pnlThongKe;
+        private System.Windows.Forms.Panel pnlLuotMuon;
+        private System.Windows.Forms.Panel pnlQuaHan;
+        private System.Windows.Forms.Panel pnlTienPhat;
     }
 }
