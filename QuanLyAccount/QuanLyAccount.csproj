@@ -184,6 +184,12 @@
     <Compile Include="FrmDangNhap.Designer.cs">
       <DependentUpon>FrmDangNhap.cs</DependentUpon>
     </Compile>
+    <Compile Include="frmUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUser.Designer.cs">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\Resources.Designer.cs">
@@ -196,6 +202,24 @@
     </Compile>
     <Compile Include="ucDangkyTK.Designer.cs">
       <DependentUpon>ucDangkyTK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDanhSachMuon.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDanhSachMuon.Designer.cs">
+      <DependentUpon>ucDanhSachMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDanhSachSach.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDanhSachSach.Designer.cs">
+      <DependentUpon>ucDanhSachSach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDoiMatKhau.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDoiMatKhau.Designer.cs">
+      <DependentUpon>ucDoiMatKhau.cs</DependentUpon>
     </Compile>
     <Compile Include="ucDSDocGia.cs">
       <SubType>UserControl</SubType>
@@ -226,6 +250,12 @@
     </Compile>
     <Compile Include="ucLapPhieu_Chung.Designer.cs">
       <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucLichSuMuonTra.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucLichSuMuonTra.Designer.cs">
+      <DependentUpon>ucLichSuMuonTra.cs</DependentUpon>
     </Compile>
     <Compile Include="ucQLAccount.cs">
       <SubType>UserControl</SubType>
@@ -290,6 +320,12 @@
     <Compile Include="ucQuaHan.Designer.cs">
       <DependentUpon>ucQuaHan.cs</DependentUpon>
     </Compile>
+    <Compile Include="ucThongTinCaNhan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucThongTinCaNhan.Designer.cs">
+      <DependentUpon>ucThongTinCaNhan.cs</DependentUpon>
+    </Compile>
     <Compile Include="XuLyDuLieu.cs" />
     <EmbeddedResource Include="FrmChiTietDocGia.resx">
       <DependentUpon>FrmChiTietDocGia.cs</DependentUpon>
@@ -306,12 +342,24 @@
     <EmbeddedResource Include="FrmDangNhap.resx">
       <DependentUpon>FrmDangNhap.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmQLSach_Chung.resx" />
+    <EmbeddedResource Include="frmUser.resx">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
     <EmbeddedResource Include="ucDangkyTK.resx">
       <DependentUpon>ucDangkyTK.cs</DependentUpon>
+    <EmbeddedResource Include="ucDanhSachMuon.resx">
+      <DependentUpon>ucDanhSachMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucDanhSachSach.resx">
+      <DependentUpon>ucDanhSachSach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucDoiMatKhau.resx">
+      <DependentUpon>ucDoiMatKhau.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucDSDocGia.resx">
       <DependentUpon>ucDSDocGia.cs</DependentUpon>
@@ -330,6 +378,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucLapPhieu_Chung.resx">
       <DependentUpon>ucLapPhieu_Chung.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucLichSuMuonTra.resx">
+      <DependentUpon>ucLichSuMuonTra.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLAccount.resx">
       <DependentUpon>ucQLAccount.cs</DependentUpon>
@@ -357,6 +408,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucQuaHan.resx">
       <DependentUpon>ucQuaHan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucThongTinCaNhan.resx">
+      <DependentUpon>ucThongTinCaNhan.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
