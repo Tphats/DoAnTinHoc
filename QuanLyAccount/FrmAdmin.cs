@@ -51,13 +51,9 @@ namespace QuanLyThuVien
         private void btnqlsach_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btn_qlsach);
-            //HienthiUserControl(new ucQLSach_Chung());
+            HienthiUserControl(new ucQLSach_Chung());
         }
-        private void btnQLThuThu_Click(object sender, EventArgs e)
-        {
-            DoiTrangThaiButton(btnQLThuThu);
-            HienthiUserControl(new ucQLThuThu());
-        }
+        
 
         private void btnDSPhieuMuon_Click(object sender, EventArgs e)
         {
@@ -68,7 +64,7 @@ namespace QuanLyThuVien
         private void btnDSQuaHan_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnDSQuaHan);
-            //HienthiUserControl(new uc());
+            HienthiUserControl(new ucDSQuaHan());
         }
     }
 }

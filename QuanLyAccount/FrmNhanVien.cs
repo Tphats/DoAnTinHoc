@@ -80,13 +80,10 @@ namespace QuanLyThuVien
         private void btnQuaHan_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnQuaHan);
-            HienthiUserControl(new ucQuaHan());
+            HienthiUserControl(new ucDSQuaHan());
         }
 
-        private void contextMenuStripInfo_Opening(object sender, CancelEventArgs e)
-        {
-
-        }
+        
 
         private void btn_TaiKhoan_Click(object sender, EventArgs e)
         {

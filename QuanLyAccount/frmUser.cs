@@ -38,12 +38,12 @@ namespace QuanLyThuVien
         {
             DoiTrangThaiButton(btnDanhSachSach);
             HienthiUserControl(new ucDanhSachSach());
-            
+
         }
 
         private void btnDanhSachMuon_Click(object sender, EventArgs e)
         {
-            
+
             DoiTrangThaiButton(btnDanhSachMuon);
             HienthiUserControl(new ucDanhSachMuon());
         }
@@ -58,7 +58,7 @@ namespace QuanLyThuVien
         {
             DoiTrangThaiButton(btnThongTinCaNhan);
             cmsTaiKhoan.Show(btnThongTinCaNhan, new Point(0, btnThongTinCaNhan.Height));
-            
+
         }
 
         private void itemInfo_Click(object sender, EventArgs e)
@@ -77,6 +77,16 @@ namespace QuanLyThuVien
         private void itemDoiMK_Click(object sender, EventArgs e)
         {
             HienthiUserControl(new ucDoiMatKhau());
+        }
+
+        private void cmsTaiKhoan_Closed(object sender, ToolStripDropDownClosedEventArgs e)
+        {
+            foreach (Control ctrl in panelSideBar.Controls)
+            {
+                ctrl.Font = new Font(ctrl.Font, FontStyle.Regular);
+                ctrl.BackColor = Color.White;
+                ctrl.ForeColor = Color.Black;
+            }
         }
     }
 }

@@ -221,6 +221,7 @@ namespace QuanLyThuVien
             this.itemDangXuat});
             this.cmsTaiKhoan.Name = "cmsTaiKhoan";
             this.cmsTaiKhoan.Size = new System.Drawing.Size(190, 124);
+            this.cmsTaiKhoan.Closed += new System.Windows.Forms.ToolStripDropDownClosedEventHandler(this.cmsTaiKhoan_Closed);
             // 
             // itemInfo
             // 

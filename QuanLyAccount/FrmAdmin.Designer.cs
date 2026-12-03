@@ -33,7 +33,6 @@
             this.pnl_Content = new System.Windows.Forms.Panel();
             this.Pnl_Sidebar = new System.Windows.Forms.FlowLayoutPanel();
             this.btnQLAccount = new System.Windows.Forms.Button();
-            this.btnQLThuThu = new System.Windows.Forms.Button();
             this.btnDSDocGia = new System.Windows.Forms.Button();
             this.btn_qlsach = new System.Windows.Forms.Button();
             this.btnDSPhieuMuon = new System.Windows.Forms.Button();
@@ -75,7 +74,6 @@
             // 
             this.Pnl_Sidebar.BackColor = System.Drawing.SystemColors.HighlightText;
             this.Pnl_Sidebar.Controls.Add(this.btnQLAccount);
-            this.Pnl_Sidebar.Controls.Add(this.btnQLThuThu);
             this.Pnl_Sidebar.Controls.Add(this.btnDSDocGia);
             this.Pnl_Sidebar.Controls.Add(this.btn_qlsach);
             this.Pnl_Sidebar.Controls.Add(this.btnDSPhieuMuon);
@@ -108,27 +106,6 @@
             this.btnQLAccount.UseVisualStyleBackColor = false;
             this.btnQLAccount.Click += new System.EventHandler(this.btnQLAccount_Click);
             // 
-            // btnQLThuThu
-            // 
-            this.btnQLThuThu.BackColor = System.Drawing.Color.AliceBlue;
-            this.btnQLThuThu.FlatAppearance.BorderColor = System.Drawing.Color.White;
-            this.btnQLThuThu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnQLThuThu.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.btnQLThuThu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
-            this.btnQLThuThu.Image = ((System.Drawing.Image)(resources.GetObject("btnQLThuThu.Image")));
-            this.btnQLThuThu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnQLThuThu.Location = new System.Drawing.Point(0, 47);
-            this.btnQLThuThu.Margin = new System.Windows.Forms.Padding(0);
-            this.btnQLThuThu.Name = "btnQLThuThu";
-            this.btnQLThuThu.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.btnQLThuThu.Size = new System.Drawing.Size(209, 47);
-            this.btnQLThuThu.TabIndex = 8;
-            this.btnQLThuThu.Text = "Quản lý Thủ Thư";
-            this.btnQLThuThu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnQLThuThu.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnQLThuThu.UseVisualStyleBackColor = false;
-            this.btnQLThuThu.Click += new System.EventHandler(this.btnQLThuThu_Click);
-            // 
             // btnDSDocGia
             // 
             this.btnDSDocGia.BackColor = System.Drawing.Color.AliceBlue;
@@ -138,7 +115,7 @@
             this.btnDSDocGia.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btnDSDocGia.Image = ((System.Drawing.Image)(resources.GetObject("btnDSDocGia.Image")));
             this.btnDSDocGia.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDSDocGia.Location = new System.Drawing.Point(0, 94);
+            this.btnDSDocGia.Location = new System.Drawing.Point(0, 47);
             this.btnDSDocGia.Margin = new System.Windows.Forms.Padding(0);
             this.btnDSDocGia.Name = "btnDSDocGia";
             this.btnDSDocGia.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -159,7 +136,7 @@
             this.btn_qlsach.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btn_qlsach.Image = ((System.Drawing.Image)(resources.GetObject("btn_qlsach.Image")));
             this.btn_qlsach.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btn_qlsach.Location = new System.Drawing.Point(0, 141);
+            this.btn_qlsach.Location = new System.Drawing.Point(0, 94);
             this.btn_qlsach.Margin = new System.Windows.Forms.Padding(0);
             this.btn_qlsach.Name = "btn_qlsach";
             this.btn_qlsach.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -180,7 +157,7 @@
             this.btnDSPhieuMuon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btnDSPhieuMuon.Image = ((System.Drawing.Image)(resources.GetObject("btnDSPhieuMuon.Image")));
             this.btnDSPhieuMuon.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDSPhieuMuon.Location = new System.Drawing.Point(0, 188);
+            this.btnDSPhieuMuon.Location = new System.Drawing.Point(0, 141);
             this.btnDSPhieuMuon.Margin = new System.Windows.Forms.Padding(0);
             this.btnDSPhieuMuon.Name = "btnDSPhieuMuon";
             this.btnDSPhieuMuon.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -201,7 +178,7 @@
             this.btnDSQuaHan.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btnDSQuaHan.Image = ((System.Drawing.Image)(resources.GetObject("btnDSQuaHan.Image")));
             this.btnDSQuaHan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDSQuaHan.Location = new System.Drawing.Point(0, 235);
+            this.btnDSQuaHan.Location = new System.Drawing.Point(0, 188);
             this.btnDSQuaHan.Margin = new System.Windows.Forms.Padding(0);
             this.btnDSQuaHan.Name = "btnDSQuaHan";
             this.btnDSQuaHan.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -222,7 +199,7 @@
             this.btnSetting.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btnSetting.Image = ((System.Drawing.Image)(resources.GetObject("btnSetting.Image")));
             this.btnSetting.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSetting.Location = new System.Drawing.Point(0, 282);
+            this.btnSetting.Location = new System.Drawing.Point(0, 235);
             this.btnSetting.Margin = new System.Windows.Forms.Padding(0);
             this.btnSetting.Name = "btnSetting";
             this.btnSetting.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -311,7 +288,6 @@
         private System.Windows.Forms.Panel pnl_Content;
         private System.Windows.Forms.FlowLayoutPanel Pnl_Sidebar;
         private System.Windows.Forms.Button btnQLAccount;
-        private System.Windows.Forms.Button btnQLThuThu;
         private System.Windows.Forms.Button btnDSDocGia;
         private System.Windows.Forms.Button btn_qlsach;
         private System.Windows.Forms.Button btnDSPhieuMuon;

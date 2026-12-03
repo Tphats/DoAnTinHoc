@@ -234,6 +234,12 @@
     <Compile Include="ucDSPhieuMuon.Designer.cs">
       <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
     </Compile>
+    <Compile Include="ucDSQuaHan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDSQuaHan.Designer.cs">
+      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
+    </Compile>
     <Compile Include="ucLapPhieuMuon.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -291,11 +297,23 @@
     <Compile Include="ucQLPhieu_Chung.Designer.cs">
       <DependentUpon>ucQLPhieu_Chung.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucQLThuThu.cs">
+    <Compile Include="ucQLSach.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="ucQLThuThu.Designer.cs">
-      <DependentUpon>ucQLThuThu.cs</DependentUpon>
+    <Compile Include="ucQLSach.Designer.cs">
+      <DependentUpon>ucQLSach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucQLSach_Chung.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQLSach_Chung.Designer.cs">
+      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucQLTheLoai.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQLTheLoai.Designer.cs">
+      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
     </Compile>
     <Compile Include="ucTacGia.cs">
       <SubType>UserControl</SubType>
@@ -314,12 +332,6 @@
     </Compile>
     <Compile Include="ucQLUser.Designer.cs">
       <DependentUpon>ucQLUser.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucQuaHan.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQuaHan.Designer.cs">
-      <DependentUpon>ucQuaHan.cs</DependentUpon>
     </Compile>
     <Compile Include="ucThongTinCaNhan.cs">
       <SubType>UserControl</SubType>
@@ -368,6 +380,9 @@
     <EmbeddedResource Include="ucDSPhieuMuon.resx">
       <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="ucDSQuaHan.resx">
+      <DependentUpon>ucDSQuaHan.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ucDSSach.resx">
       <DependentUpon>ucDSSach.cs</DependentUpon>
     </EmbeddedResource>
@@ -395,8 +410,14 @@
     <EmbeddedResource Include="ucNhaXuatBan.resx">
       <DependentUpon>ucNhaXuatBan.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="ucQLThuThu.resx">
-      <DependentUpon>ucQLThuThu.cs</DependentUpon>
+    <EmbeddedResource Include="ucQLSach.resx">
+      <DependentUpon>ucQLSach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucQLSach_Chung.resx">
+      <DependentUpon>ucQLSach_Chung.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucQLTheLoai.resx">
+      <DependentUpon>ucQLTheLoai.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLPhieu_Chung.resx">
       <DependentUpon>ucQLPhieu_Chung.cs</DependentUpon>
@@ -406,9 +427,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucTacGia.resx">
       <DependentUpon>ucTacGia.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucQuaHan.resx">
-      <DependentUpon>ucQuaHan.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucThongTinCaNhan.resx">
       <DependentUpon>ucThongTinCaNhan.cs</DependentUpon>
