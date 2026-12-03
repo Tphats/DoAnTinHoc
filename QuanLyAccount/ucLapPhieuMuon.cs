@@ -183,7 +183,7 @@ namespace QuanLyThuVien
                     conn.Open();
 
                     string sql = @"SELECT MaDocGia, HoTen FROM DocGia";
-
+                   
                     using (SqlDataAdapter da = new SqlDataAdapter(sql, conn))
                     {
                         DataTable dt = new DataTable();
@@ -192,7 +192,20 @@ namespace QuanLyThuVien
                         cboMaDG.DataSource = dt;
                         cboMaDG.DisplayMember = "HoTen";
                         cboMaDG.ValueMember = "MaDocGia";
-                        cboMaDG.SelectedIndex = -1;
+                        if (TaiKhoanDangNhap.VaiTro == "User")
+                        {
+                            cboMaDG.SelectedValue = Convert.ToInt32(TaiKhoanDangNhap.MaDocGia);
+
+                            // Không cho User thay đổi độc giả
+                            cboMaDG.Enabled = false;
+                        }
+                        else
+                        {
+                            cboMaDG.SelectedIndex = -1;
+
+                            // Admin và Librarian được chọn độc giả
+                            cboMaDG.Enabled = true;
+                        }
                     }
                 }
                 catch (Exception ex)

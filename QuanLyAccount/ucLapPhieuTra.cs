@@ -66,6 +66,21 @@ namespace QuanLyThuVien
                 try
                 {
                     conn.Open();
+                    string sql_check = @"select TrangThai from PhieuMuon where MaPM = @MaPM";
+                    using (SqlCommand cmd_check = new SqlCommand(sql_check, conn))
+                    {
+                        cmd_check.Parameters.AddWithValue("@MaPM", Convert.ToInt32(txtMaPM.Text));
+                        object result = cmd_check.ExecuteScalar();
+                        if (result != null && result != DBNull.Value)
+                        {
+                            string trangThai = result.ToString();
+                            if (trangThai == "Đã trả")
+                            {
+                                MessageBox.Show("Phiếu mượn này đã được trả trước đó. Không thể lập phiếu trả.");
+                                return;
+                            }
+                        }
+                    }
                     string sql = @"insert into PhieuTra (MaPM, NgayTra, TienPhat)
                                     values (@MaPM, @NgayTra, @TienPhat)";
                     using (SqlCommand cmd = new SqlCommand(sql, conn))
@@ -135,19 +150,34 @@ namespace QuanLyThuVien
             {
                 try
                 {
-                    string sql = @"select MaDocGia, HoTen from DocGia";
+                    string sql = @"SELECT MaDocGia, HoTen FROM DocGia";
+
                     SqlDataAdapter adapter = new SqlDataAdapter(sql, conn);
                     DataTable dt = new DataTable();
                     adapter.Fill(dt);
+
                     cboDG.DataSource = dt;
                     cboDG.DisplayMember = "HoTen";
                     cboDG.ValueMember = "MaDocGia";
-                    cboDG.SelectedIndex = -1;
+
+                    if (TaiKhoanDangNhap.VaiTro == "User")
+                    {
+                        cboDG.SelectedValue = Convert.ToInt32(TaiKhoanDangNhap.MaDocGia);
+
+                        // Không cho User thay đổi độc giả
+                        cboDG.Enabled = false;
+                    }
+                    else
+                    {
+                        cboDG.SelectedIndex = -1;
+
+                        // Admin và Librarian được chọn độc giả
+                        cboDG.Enabled = true;
+                    }
                 }
                 catch (Exception ex)
                 {
-
-                    throw ex;
+                    MessageBox.Show("Lỗi tải danh sách độc giả: " + ex.Message);
                 }
             }
         }

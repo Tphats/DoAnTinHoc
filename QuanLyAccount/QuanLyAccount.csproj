@@ -197,6 +197,7 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <Compile Include="TaiKhoanDangNhap.cs" />
     <Compile Include="ucDangkyTK.cs">
       <SubType>UserControl</SubType>
     </Compile>

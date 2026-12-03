@@ -16,7 +16,7 @@ namespace QuanLyThuVien
         {
             InitializeComponent();
         }
-        private void HienthiUserControl(UserControl uc)
+        public void HienthiUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
             panelContent.Controls.Clear();
@@ -57,18 +57,25 @@ namespace QuanLyThuVien
         private void btnThongTinCaNhan_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnThongTinCaNhan);
-            HienthiUserControl(new ucThongTinCaNhan());
-        }
-
-        private void btnThoat_Click(object sender, EventArgs e)
-        {
-            DoiTrangThaiButton(btnThoat);
+            cmsTaiKhoan.Show(btnThongTinCaNhan, new Point(0, btnThongTinCaNhan.Height));
             
         }
 
-        private void btnDoiMauKhau_Click(object sender, EventArgs e)
+        private void itemInfo_Click(object sender, EventArgs e)
         {
-            DoiTrangThaiButton(btnDoiMatKhau);
+            HienthiUserControl(new ucThongTinCaNhan());
+        }
+
+        private void itemDangXuat_Click(object sender, EventArgs e)
+        {
+            TaiKhoanDangNhap.DangXuat();
+            this.Close();
+            FrmDangNhap frmDangNhap = new FrmDangNhap();
+            frmDangNhap.Show();
+        }
+
+        private void itemDoiMK_Click(object sender, EventArgs e)
+        {
             HienthiUserControl(new ucDoiMatKhau());
         }
     }

@@ -39,7 +39,7 @@ namespace QuanLyThuVien
                     conn.Open();
 
                     string sql = @"
-                SELECT MaTK, TenDangNhap, VaiTro, MaDocGia
+                SELECT MaTK, TenDangNhap, MatKhau, VaiTro, MaDocGia
                 FROM TaiKhoan
                 WHERE TenDangNhap = @TenDangNhap
                 AND MatKhau = @MatKhau";
@@ -56,22 +56,32 @@ namespace QuanLyThuVien
                         {
                             if (reader.Read())
                             {
-                                int maTK = Convert.ToInt32(reader["MaTK"]);
-                                string vaiTro = reader["VaiTro"].ToString();
 
-                                MessageBox.Show("Đăng nhập thành công!");
+                                TaiKhoanDangNhap.MaTK = Convert.ToInt32(reader["MaTK"]);
+                                TaiKhoanDangNhap.TenDangNhap = reader["TenDangNhap"].ToString();
+                                TaiKhoanDangNhap.MatKhau = reader["MatKhau"].ToString();
+                                TaiKhoanDangNhap.VaiTro = reader["VaiTro"].ToString();
 
-                                if (vaiTro == "Admin")
+                                if (reader["MaDocGia"] == DBNull.Value)
+                                {
+                                    TaiKhoanDangNhap.MaDocGia = null;
+                                }
+                                else
+                                {
+                                    TaiKhoanDangNhap.MaDocGia = Convert.ToInt32(reader["MaDocGia"]);
+                                }
+
+                                if (TaiKhoanDangNhap.VaiTro == "Admin")
                                 {
                                     FrmAdmin frm = new FrmAdmin();
                                     frm.Show();
                                 }
-                                else if (vaiTro == "Librarian")
+                                else if (TaiKhoanDangNhap.VaiTro == "Librarian")
                                 {
                                     FrmNhanVien frm = new FrmNhanVien();
                                     frm.Show();
                                 }
-                                else if (vaiTro == "User")
+                                else if (TaiKhoanDangNhap.VaiTro == "User")
                                 {
                                     frmUser frm = new frmUser();
                                     frm.Show();
