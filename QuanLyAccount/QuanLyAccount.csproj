@@ -342,7 +342,6 @@
     <EmbeddedResource Include="FrmDangNhap.resx">
       <DependentUpon>FrmDangNhap.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmQLSach_Chung.resx" />
     <EmbeddedResource Include="frmUser.resx">
       <DependentUpon>frmUser.cs</DependentUpon>
     </EmbeddedResource>
@@ -352,6 +351,7 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucDangkyTK.resx">
       <DependentUpon>ucDangkyTK.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ucDanhSachMuon.resx">
       <DependentUpon>ucDanhSachMuon.cs</DependentUpon>
     </EmbeddedResource>
