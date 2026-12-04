@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="btn_sua.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="bntSua.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAfpJREFUSEud
         ls9LVVEQxzVTW7kS3GhBUoGGSyWJFi7cWBah/0Or/gVdB7VzIbRI3LSJlgmuW1TgxvAHEbmyEHORqJXa
@@ -132,7 +132,7 @@
         92+hqnnnKjAY6j2aUljkr2R/AQs3Ye/FDgNKAAAAAElFTkSuQmCC
 </value>
   </data>
-  <data name="btn_thoat.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="bntThoat.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAc9JREFUSEud
         lU0rvkEUxn/eWVB2LJES/vbiK8hbedmxUcTOQvkE/0QpC0pZ2FNYKCsvOxuKYuEzWJC8ha7HGc3z3HO/
@@ -145,7 +145,7 @@
         oVjTiyhiJTcSJtfRAWwBp3ZhpZnumxMLTV7dh5BXViUiSP4Dpe6pTls2Bj4AAAAASUVORK5CYII=
 </value>
   </data>
-  <data name="btn_them.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="bntThem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAPFJREFUSEvl
         lk0SwUAQhRNlYcV5lAOyw46NnwvZWTmAlSt46qluWk9PhIgFU/Wlk27zXmrSySgAFDXpZM4rSRJP6As+
@@ -155,7 +155,7 @@
         XWsAAAAASUVORK5CYII=
 </value>
   </data>
-  <data name="btn_timkiem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="bntTim.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAupJREFUSEvF
         lUtoVFkQhts81BHfM1Fw5cKdj1EX4qZ6RieIYNSNAcGNBATduZpZZac71+JCBHEjomAsRnQCKjG+cCH4
@@ -173,7 +173,7 @@
         a9gq3OIj8z0+7uZG9fg3ojjRF25yuDosM9QIAAAAAElFTkSuQmCC
 </value>
   </data>
-  <data name="btn_xoa.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="bntXoa.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAiJJREFUSEut
         lsurTWEYxo9LuZSJgZFiiKFLGZiQS1LKUSYMhFBSJmLiEpGiU/4AZO6cQ0xlbGhkYmTomkRCfvrtnu/0
