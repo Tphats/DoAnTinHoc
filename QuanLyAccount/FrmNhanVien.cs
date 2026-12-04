@@ -58,7 +58,7 @@ namespace QuanLyThuVien
         private void btnQLSach_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnQLSach);
-            //HienthiUserControl(new ucQLSach_Chung());
+            HienthiUserControl(new ucQLSach_Chung());
         }
 
         private void btnQLPhieuMuon_Click(object sender, EventArgs e)
@@ -97,7 +97,7 @@ namespace QuanLyThuVien
 
         private void itemDoiMK_Click(object sender, EventArgs e)
         {
-
+            HienthiUserControl(new ucDoiMatKhau());
         }
 
         private void itemDangXuat_Click(object sender, EventArgs e)
@@ -115,6 +115,11 @@ namespace QuanLyThuVien
                 FrmDangNhap frm = new FrmDangNhap();
                 frm.Show();
             }
+        }
+
+        private void Pnl_Sidebar_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

@@ -159,21 +159,7 @@ namespace QuanLyThuVien
                     cboDG.DataSource = dt;
                     cboDG.DisplayMember = "HoTen";
                     cboDG.ValueMember = "MaDocGia";
-
-                    if (TaiKhoanDangNhap.VaiTro == "User")
-                    {
-                        cboDG.SelectedValue = Convert.ToInt32(TaiKhoanDangNhap.MaDocGia);
-
-                        // Không cho User thay đổi độc giả
-                        cboDG.Enabled = false;
-                    }
-                    else
-                    {
-                        cboDG.SelectedIndex = -1;
-
-                        // Admin và Librarian được chọn độc giả
-                        cboDG.Enabled = true;
-                    }
+                    cboDG.SelectedIndex = -1;
                 }
                 catch (Exception ex)
                 {

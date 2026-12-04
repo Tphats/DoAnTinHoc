@@ -39,7 +39,17 @@ namespace QuanLyThuVien
                 {
                     try
                     {
-                        
+                        //Kiểm tra tên đăng nhập đã tồn tại chưa
+                        string sql_Check = @"SELECT COUNT(*) FROM TaiKhoan WHERE TenDangNhap = @TenDangNhap";
+                        using (SqlCommand cmdCheck = new SqlCommand(sql_Check, conn, tran))
+                        {
+                            cmdCheck.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDN.Text.Trim();
+                            if (Convert.ToInt32(cmdCheck.ExecuteScalar()) > 0)
+                            {
+                                MessageBox.Show("Tên đăng nhập đã tồn tại!");
+                                return;
+                            }
+                        }
                         //Info
                         int maDG;
                         string sql_Info = @"INSERT INTO DocGia (HoTen, NgaySinh, GioiTinh, DiaChi, SDT, Email)

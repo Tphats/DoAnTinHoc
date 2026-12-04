@@ -1,5 +1,4 @@
 ﻿using QuanLyThuVien;
-using QuanLyAccount;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -39,13 +38,13 @@ namespace QuanLyThuVien
         private void btnQLAccount_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnQLAccount);
-            
+            HienthiUserControl(new ucQLAccount());
         }
 
         private void btnDSDocGia_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnDSDocGia);
-            HienthiUserControl(new ucDSDocGia());
+            HienthiUserControl(new ucQLUser());
         }
 
         private void btnqlsach_Click(object sender, EventArgs e)
@@ -58,13 +57,35 @@ namespace QuanLyThuVien
         private void btnDSPhieuMuon_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnDSPhieuMuon);
-            HienthiUserControl(new ucDSPhieuMuon());
+            HienthiUserControl(new ucQLPhieu_Chung());
         }
 
         private void btnDSQuaHan_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnDSQuaHan);
             HienthiUserControl(new ucDSQuaHan());
+        }
+
+        private void btn_TaiKhoan_Click(object sender, EventArgs e)
+        {
+            cmsTaiKhoan.Show(btn_TaiKhoan, new Point(0, btn_TaiKhoan.Height));
+
+        }
+
+        private void itemDangXuat_Click(object sender, EventArgs e)
+        {
+            DialogResult kq = MessageBox.Show("Bạn có chắc chắn muốn đăng xuất?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (kq == DialogResult.Yes)
+            {
+                this.Close();
+                FrmDangNhap frm = new FrmDangNhap();
+                frm.Show();
+            }
+        }
+
+        private void itemDoiMK_Click(object sender, EventArgs e)
+        {
+            HienthiUserControl(new ucDoiMatKhau());
         }
     }
 }

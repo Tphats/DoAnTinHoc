@@ -192,6 +192,7 @@ namespace QuanLyThuVien
             // 
             // btnThongTinCaNhan
             // 
+            this.btnThongTinCaNhan.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnThongTinCaNhan.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(43)))), ((int)(((byte)(73)))), ((int)(((byte)(111)))));
             this.btnThongTinCaNhan.ContextMenuStrip = this.cmsTaiKhoan;
             this.btnThongTinCaNhan.FlatAppearance.BorderSize = 0;
@@ -200,10 +201,10 @@ namespace QuanLyThuVien
             this.btnThongTinCaNhan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnThongTinCaNhan.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold);
             this.btnThongTinCaNhan.ForeColor = System.Drawing.Color.White;
-            this.btnThongTinCaNhan.Location = new System.Drawing.Point(954, 17);
+            this.btnThongTinCaNhan.Location = new System.Drawing.Point(968, 30);
             this.btnThongTinCaNhan.Name = "btnThongTinCaNhan";
             this.btnThongTinCaNhan.Padding = new System.Windows.Forms.Padding(10, 0, 8, 0);
-            this.btnThongTinCaNhan.Size = new System.Drawing.Size(155, 54);
+            this.btnThongTinCaNhan.Size = new System.Drawing.Size(153, 28);
             this.btnThongTinCaNhan.TabIndex = 4;
             this.btnThongTinCaNhan.Text = "Tài khoản  ▼";
             this.btnThongTinCaNhan.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;

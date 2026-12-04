@@ -222,18 +222,6 @@
     <Compile Include="ucDoiMatKhau.Designer.cs">
       <DependentUpon>ucDoiMatKhau.cs</DependentUpon>
     </Compile>
-    <Compile Include="ucDSDocGia.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucDSDocGia.Designer.cs">
-      <DependentUpon>ucDSDocGia.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucDSPhieuMuon.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucDSPhieuMuon.Designer.cs">
-      <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
-    </Compile>
     <Compile Include="ucDSQuaHan.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -281,12 +269,6 @@
     </Compile>
     <Compile Include="ucQLPhieuTra.Designer.cs">
       <DependentUpon>ucQLPhieuTra.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ucDSSach.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucDSSach.Designer.cs">
-      <DependentUpon>ucDSSach.cs</DependentUpon>
     </Compile>
     <Compile Include="ucNhaXuatBan.cs">
       <SubType>UserControl</SubType>
@@ -374,17 +356,8 @@
     <EmbeddedResource Include="ucDoiMatKhau.resx">
       <DependentUpon>ucDoiMatKhau.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="ucDSDocGia.resx">
-      <DependentUpon>ucDSDocGia.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucDSPhieuMuon.resx">
-      <DependentUpon>ucDSPhieuMuon.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="ucDSQuaHan.resx">
       <DependentUpon>ucDSQuaHan.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ucDSSach.resx">
-      <DependentUpon>ucDSSach.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucLapPhieuMuon.resx">
       <DependentUpon>ucLapPhieuMuon.cs</DependentUpon>

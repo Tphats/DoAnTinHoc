@@ -30,7 +30,6 @@ namespace QuanLyThuVien
             this.btnLapPhieu = new System.Windows.Forms.Button();
             this.btnQuaHan = new System.Windows.Forms.Button();
             this.pnl_Top = new System.Windows.Forms.Panel();
-            this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label3 = new System.Windows.Forms.Label();
             this.btn_TaiKhoan = new System.Windows.Forms.Button();
@@ -87,10 +86,11 @@ namespace QuanLyThuVien
             this.Pnl_Sidebar.Size = new System.Drawing.Size(250, 640);
             this.Pnl_Sidebar.TabIndex = 6;
             this.Pnl_Sidebar.WrapContents = false;
+            this.Pnl_Sidebar.Paint += new System.Windows.Forms.PaintEventHandler(this.Pnl_Sidebar_Paint);
             // 
             // btnQLAccount
             // 
-            this.btnQLAccount.BackColor = System.Drawing.Color.White;
+            this.btnQLAccount.BackColor = System.Drawing.Color.AliceBlue;
             this.btnQLAccount.FlatAppearance.BorderSize = 0;
             this.btnQLAccount.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
             this.btnQLAccount.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -112,7 +112,7 @@ namespace QuanLyThuVien
             // 
             // btnCreatUser
             // 
-            this.btnCreatUser.BackColor = System.Drawing.Color.White;
+            this.btnCreatUser.BackColor = System.Drawing.Color.AliceBlue;
             this.btnCreatUser.FlatAppearance.BorderSize = 0;
             this.btnCreatUser.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
             this.btnCreatUser.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -134,7 +134,7 @@ namespace QuanLyThuVien
             // 
             // btnQLDocGia
             // 
-            this.btnQLDocGia.BackColor = System.Drawing.Color.White;
+            this.btnQLDocGia.BackColor = System.Drawing.Color.AliceBlue;
             this.btnQLDocGia.FlatAppearance.BorderSize = 0;
             this.btnQLDocGia.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
             this.btnQLDocGia.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -156,7 +156,7 @@ namespace QuanLyThuVien
             // 
             // btnQLSach
             // 
-            this.btnQLSach.BackColor = System.Drawing.Color.White;
+            this.btnQLSach.BackColor = System.Drawing.Color.AliceBlue;
             this.btnQLSach.FlatAppearance.BorderSize = 0;
             this.btnQLSach.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
             this.btnQLSach.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -178,7 +178,7 @@ namespace QuanLyThuVien
             // 
             // btnQLPhieuMuon
             // 
-            this.btnQLPhieuMuon.BackColor = System.Drawing.Color.White;
+            this.btnQLPhieuMuon.BackColor = System.Drawing.Color.AliceBlue;
             this.btnQLPhieuMuon.FlatAppearance.BorderSize = 0;
             this.btnQLPhieuMuon.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
             this.btnQLPhieuMuon.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -200,7 +200,7 @@ namespace QuanLyThuVien
             // 
             // btnLapPhieu
             // 
-            this.btnLapPhieu.BackColor = System.Drawing.Color.White;
+            this.btnLapPhieu.BackColor = System.Drawing.Color.AliceBlue;
             this.btnLapPhieu.FlatAppearance.BorderSize = 0;
             this.btnLapPhieu.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
             this.btnLapPhieu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -222,7 +222,7 @@ namespace QuanLyThuVien
             // 
             // btnQuaHan
             // 
-            this.btnQuaHan.BackColor = System.Drawing.Color.White;
+            this.btnQuaHan.BackColor = System.Drawing.Color.AliceBlue;
             this.btnQuaHan.FlatAppearance.BorderSize = 0;
             this.btnQuaHan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
             this.btnQuaHan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -245,7 +245,6 @@ namespace QuanLyThuVien
             // pnl_Top
             // 
             this.pnl_Top.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(74)))), ((int)(((byte)(120)))));
-            this.pnl_Top.Controls.Add(this.label1);
             this.pnl_Top.Controls.Add(this.pictureBox1);
             this.pnl_Top.Controls.Add(this.label3);
             this.pnl_Top.Controls.Add(this.btn_TaiKhoan);
@@ -254,19 +253,6 @@ namespace QuanLyThuVien
             this.pnl_Top.Name = "pnl_Top";
             this.pnl_Top.Size = new System.Drawing.Size(1200, 80);
             this.pnl_Top.TabIndex = 0;
-            // 
-            // label1
-            // 
-            this.label1.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(280, 51);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(142, 15);
-            this.label1.TabIndex = 14;
-            this.label1.Text = "QUẢN LÝ VÀ ĐIỀU HÀNH ";
             // 
             // pictureBox1
             // 
@@ -284,7 +270,7 @@ namespace QuanLyThuVien
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 23F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(277, 9);
+            this.label3.Location = new System.Drawing.Point(272, 15);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(327, 42);
             this.label3.TabIndex = 12;
@@ -299,10 +285,10 @@ namespace QuanLyThuVien
             this.btn_TaiKhoan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_TaiKhoan.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.btn_TaiKhoan.ForeColor = System.Drawing.Color.White;
-            this.btn_TaiKhoan.Location = new System.Drawing.Point(1015, 17);
+            this.btn_TaiKhoan.Location = new System.Drawing.Point(1043, 26);
             this.btn_TaiKhoan.Margin = new System.Windows.Forms.Padding(0);
             this.btn_TaiKhoan.Name = "btn_TaiKhoan";
-            this.btn_TaiKhoan.Size = new System.Drawing.Size(165, 46);
+            this.btn_TaiKhoan.Size = new System.Drawing.Size(135, 31);
             this.btn_TaiKhoan.TabIndex = 9;
             this.btn_TaiKhoan.Text = "Tài khoản  ▼";
             this.btn_TaiKhoan.UseVisualStyleBackColor = false;
@@ -394,6 +380,5 @@ namespace QuanLyThuVien
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Label label1;
     }
 }

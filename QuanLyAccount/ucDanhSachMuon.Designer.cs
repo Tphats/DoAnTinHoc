@@ -24,8 +24,13 @@ namespace QuanLyThuVien
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panelMain = new System.Windows.Forms.Panel();
             this.dgvDanhSachMuon = new System.Windows.Forms.DataGridView();
+            this.colMaPM = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colSachMuon = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colNgayMuon = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colHanTra = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colConLai = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colTrangThai = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panelThongKe = new System.Windows.Forms.Panel();
-            this.btnTraSach = new System.Windows.Forms.Button();
             this.dtpHanTra = new System.Windows.Forms.DateTimePicker();
             this.dtpNgayMuon = new System.Windows.Forms.DateTimePicker();
             this.lblTT = new System.Windows.Forms.Label();
@@ -36,13 +41,6 @@ namespace QuanLyThuVien
             this.lblMaPhieu = new System.Windows.Forms.Label();
             this.panelTieuDe = new System.Windows.Forms.Panel();
             this.lblTieuDe = new System.Windows.Forms.Label();
-            this.colMaPM = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colSachMuon = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colNgayMuon = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colHanTra = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colConLai = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colTrangThai = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.btnMuonSach = new System.Windows.Forms.Button();
             this.panelMain.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvDanhSachMuon)).BeginInit();
             this.panelThongKe.SuspendLayout();
@@ -113,11 +111,64 @@ namespace QuanLyThuVien
             this.dgvDanhSachMuon.TabIndex = 12;
             this.dgvDanhSachMuon.RowEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvDanhSachMuon_CellClick);
             // 
+            // colMaPM
+            // 
+            this.colMaPM.DataPropertyName = "MaPM";
+            this.colMaPM.FillWeight = 65F;
+            this.colMaPM.HeaderText = "Mã phiếu";
+            this.colMaPM.MinimumWidth = 65;
+            this.colMaPM.Name = "colMaPM";
+            this.colMaPM.ReadOnly = true;
+            // 
+            // colSachMuon
+            // 
+            this.colSachMuon.DataPropertyName = "SachMuon";
+            this.colSachMuon.FillWeight = 180F;
+            this.colSachMuon.HeaderText = "Sách mượn";
+            this.colSachMuon.MinimumWidth = 120;
+            this.colSachMuon.Name = "colSachMuon";
+            this.colSachMuon.ReadOnly = true;
+            // 
+            // colNgayMuon
+            // 
+            this.colNgayMuon.DataPropertyName = "NgayMuon";
+            dataGridViewCellStyle3.Format = "dd/MM/yyyy";
+            this.colNgayMuon.DefaultCellStyle = dataGridViewCellStyle3;
+            this.colNgayMuon.HeaderText = "Ngày mượn";
+            this.colNgayMuon.MinimumWidth = 90;
+            this.colNgayMuon.Name = "colNgayMuon";
+            this.colNgayMuon.ReadOnly = true;
+            // 
+            // colHanTra
+            // 
+            this.colHanTra.DataPropertyName = "HanTra";
+            dataGridViewCellStyle4.Format = "dd/MM/yyyy";
+            this.colHanTra.DefaultCellStyle = dataGridViewCellStyle4;
+            this.colHanTra.HeaderText = "Hạn trả";
+            this.colHanTra.MinimumWidth = 85;
+            this.colHanTra.Name = "colHanTra";
+            this.colHanTra.ReadOnly = true;
+            // 
+            // colConLai
+            // 
+            this.colConLai.DataPropertyName = "SoNgayConLai";
+            this.colConLai.FillWeight = 70F;
+            this.colConLai.HeaderText = "Số ngày còn lại";
+            this.colConLai.MinimumWidth = 65;
+            this.colConLai.Name = "colConLai";
+            this.colConLai.ReadOnly = true;
+            // 
+            // colTrangThai
+            // 
+            this.colTrangThai.DataPropertyName = "TrangThai";
+            this.colTrangThai.HeaderText = "Trạng thái";
+            this.colTrangThai.MinimumWidth = 90;
+            this.colTrangThai.Name = "colTrangThai";
+            this.colTrangThai.ReadOnly = true;
+            // 
             // panelThongKe
             // 
             this.panelThongKe.BackColor = System.Drawing.Color.White;
-            this.panelThongKe.Controls.Add(this.btnMuonSach);
-            this.panelThongKe.Controls.Add(this.btnTraSach);
             this.panelThongKe.Controls.Add(this.dtpHanTra);
             this.panelThongKe.Controls.Add(this.dtpNgayMuon);
             this.panelThongKe.Controls.Add(this.lblTT);
@@ -131,26 +182,6 @@ namespace QuanLyThuVien
             this.panelThongKe.Name = "panelThongKe";
             this.panelThongKe.Size = new System.Drawing.Size(914, 232);
             this.panelThongKe.TabIndex = 9;
-            // 
-            // btnTraSach
-            // 
-            this.btnTraSach.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnTraSach.BackColor = System.Drawing.Color.Brown;
-            this.btnTraSach.FlatAppearance.BorderSize = 0;
-            this.btnTraSach.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(91)))), ((int)(((byte)(153)))));
-            this.btnTraSach.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnTraSach.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.btnTraSach.ForeColor = System.Drawing.Color.White;
-            this.btnTraSach.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnTraSach.Location = new System.Drawing.Point(775, 162);
-            this.btnTraSach.Name = "btnTraSach";
-            this.btnTraSach.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
-            this.btnTraSach.Size = new System.Drawing.Size(108, 41);
-            this.btnTraSach.TabIndex = 16;
-            this.btnTraSach.Text = "Trả sách";
-            this.btnTraSach.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnTraSach.UseVisualStyleBackColor = false;
-            this.btnTraSach.Click += new System.EventHandler(this.btnTraSach_Click);
             // 
             // dtpHanTra
             // 
@@ -261,81 +292,6 @@ namespace QuanLyThuVien
             this.lblTieuDe.TabIndex = 0;
             this.lblTieuDe.Text = "DANH SÁCH MƯỢN";
             // 
-            // colMaPM
-            // 
-            this.colMaPM.DataPropertyName = "MaPM";
-            this.colMaPM.FillWeight = 65F;
-            this.colMaPM.HeaderText = "Mã phiếu";
-            this.colMaPM.MinimumWidth = 65;
-            this.colMaPM.Name = "colMaPM";
-            this.colMaPM.ReadOnly = true;
-            // 
-            // colSachMuon
-            // 
-            this.colSachMuon.DataPropertyName = "SachMuon";
-            this.colSachMuon.FillWeight = 180F;
-            this.colSachMuon.HeaderText = "Sách mượn";
-            this.colSachMuon.MinimumWidth = 120;
-            this.colSachMuon.Name = "colSachMuon";
-            this.colSachMuon.ReadOnly = true;
-            // 
-            // colNgayMuon
-            // 
-            this.colNgayMuon.DataPropertyName = "NgayMuon";
-            dataGridViewCellStyle3.Format = "dd/MM/yyyy";
-            this.colNgayMuon.DefaultCellStyle = dataGridViewCellStyle3;
-            this.colNgayMuon.HeaderText = "Ngày mượn";
-            this.colNgayMuon.MinimumWidth = 90;
-            this.colNgayMuon.Name = "colNgayMuon";
-            this.colNgayMuon.ReadOnly = true;
-            // 
-            // colHanTra
-            // 
-            this.colHanTra.DataPropertyName = "HanTra";
-            dataGridViewCellStyle4.Format = "dd/MM/yyyy";
-            this.colHanTra.DefaultCellStyle = dataGridViewCellStyle4;
-            this.colHanTra.HeaderText = "Hạn trả";
-            this.colHanTra.MinimumWidth = 85;
-            this.colHanTra.Name = "colHanTra";
-            this.colHanTra.ReadOnly = true;
-            // 
-            // colConLai
-            // 
-            this.colConLai.DataPropertyName = "SoNgayConLai";
-            this.colConLai.FillWeight = 70F;
-            this.colConLai.HeaderText = "Số ngày còn lại";
-            this.colConLai.MinimumWidth = 65;
-            this.colConLai.Name = "colConLai";
-            this.colConLai.ReadOnly = true;
-            // 
-            // colTrangThai
-            // 
-            this.colTrangThai.DataPropertyName = "TrangThai";
-            this.colTrangThai.HeaderText = "Trạng thái";
-            this.colTrangThai.MinimumWidth = 90;
-            this.colTrangThai.Name = "colTrangThai";
-            this.colTrangThai.ReadOnly = true;
-            // 
-            // btnMuonSach
-            // 
-            this.btnMuonSach.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnMuonSach.BackColor = System.Drawing.Color.Green;
-            this.btnMuonSach.FlatAppearance.BorderSize = 0;
-            this.btnMuonSach.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(91)))), ((int)(((byte)(153)))));
-            this.btnMuonSach.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnMuonSach.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.btnMuonSach.ForeColor = System.Drawing.Color.White;
-            this.btnMuonSach.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnMuonSach.Location = new System.Drawing.Point(775, 105);
-            this.btnMuonSach.Name = "btnMuonSach";
-            this.btnMuonSach.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
-            this.btnMuonSach.Size = new System.Drawing.Size(108, 41);
-            this.btnMuonSach.TabIndex = 17;
-            this.btnMuonSach.Text = "Mượn sách";
-            this.btnMuonSach.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnMuonSach.UseVisualStyleBackColor = false;
-            this.btnMuonSach.Click += new System.EventHandler(this.btnMuonSach_Click);
-            // 
             // ucDanhSachMuon
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -360,7 +316,6 @@ namespace QuanLyThuVien
 
         private System.Windows.Forms.Panel panelMain;
         private System.Windows.Forms.Panel panelThongKe;
-        private System.Windows.Forms.Button btnTraSach;
         private System.Windows.Forms.DateTimePicker dtpHanTra;
         private System.Windows.Forms.DateTimePicker dtpNgayMuon;
         private System.Windows.Forms.Label lblTT;
@@ -378,6 +333,5 @@ namespace QuanLyThuVien
         private System.Windows.Forms.DataGridViewTextBoxColumn colHanTra;
         private System.Windows.Forms.DataGridViewTextBoxColumn colConLai;
         private System.Windows.Forms.DataGridViewTextBoxColumn colTrangThai;
-        private System.Windows.Forms.Button btnMuonSach;
     }
 }
