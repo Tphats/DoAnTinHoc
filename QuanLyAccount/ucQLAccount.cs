@@ -102,6 +102,22 @@ namespace QuanLyThuVien
                                     "Độc giả đã có lịch sử mượn sách, không thể xóa!");
                             }
                         }
+                        //Không được xóa Admin
+                        string sql_KiemTraAdmin = @"
+                        SELECT VaiTro
+                        FROM TaiKhoan
+                        WHERE MaTK = @MaTK";
+                        using (SqlCommand cmd = new SqlCommand(sql_KiemTraAdmin, conn, tran))
+                        {
+                            cmd.Parameters.Add("@MaTK", SqlDbType.Int).Value = maTK;
+
+                            object result = cmd.ExecuteScalar();
+
+                            if (result != DBNull.Value && result != null && result.ToString() == "Admin")
+                            {
+                                throw new Exception("Không thể xóa tài khoản admin!");
+                            }
+                        }
                         // Xóa tài khoản
                         string sql_XoaTK = "DELETE FROM TaiKhoan WHERE MaTK = @MaTK";
 
@@ -110,19 +126,17 @@ namespace QuanLyThuVien
                             cmd.Parameters.Add("@MaTK", SqlDbType.Int).Value = maTK;
                             cmd.ExecuteNonQuery();
                         }
-                        //Nếu là DG thì xóa DG
-                        if (maDG.HasValue)
-                        {
-                            string sql_XoaDG = @"
+                        //Xóa info
+                        string sql_XoaDG = @"
                             DELETE FROM DocGia
                             WHERE MaDocGia = @MaDocGia";
 
-                            using (SqlCommand cmd = new SqlCommand(sql_XoaDG, conn, tran))
-                            {
-                                cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = maDG.Value;
-                                cmd.ExecuteNonQuery();
-                            }
+                        using (SqlCommand cmd = new SqlCommand(sql_XoaDG, conn, tran))
+                        {
+                            cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = maDG.Value;
+                            cmd.ExecuteNonQuery();
                         }
+
                         tran.Commit();
                         ClearData();
                         hienthidanhsach();

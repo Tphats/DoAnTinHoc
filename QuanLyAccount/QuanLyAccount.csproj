@@ -297,6 +297,12 @@
     <Compile Include="ucQLTheLoai.Designer.cs">
       <DependentUpon>ucQLTheLoai.cs</DependentUpon>
     </Compile>
+    <Compile Include="ucQLThuThu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucQLThuThu.Designer.cs">
+      <DependentUpon>ucQLThuThu.cs</DependentUpon>
+    </Compile>
     <Compile Include="ucTacGia.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -305,9 +311,6 @@
     </Compile>
     <Compile Include="ucQLPhieu_Chung.cs">
       <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="ucQLPhieu_Chung.Designer.cs">
-      <DependentUpon>ucQLPhieu_Chung.cs</DependentUpon>
     </Compile>
     <Compile Include="ucQLUser.cs">
       <SubType>UserControl</SubType>
@@ -394,6 +397,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLPhieu_Chung.resx">
       <DependentUpon>ucQLPhieu_Chung.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucQLThuThu.resx">
+      <DependentUpon>ucQLThuThu.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ucQLUser.resx">
       <DependentUpon>ucQLUser.cs</DependentUpon>

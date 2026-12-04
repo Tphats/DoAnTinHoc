@@ -24,6 +24,12 @@ namespace QuanLyThuVien
         {
             
         }
+        public void HienthiUserControl(UserControl uc)
+        {
+            uc.Dock = DockStyle.Fill;
+            pnlRegister.Controls.Clear();
+            pnlRegister.Controls.Add(uc);
+        }
         private void btnDangNhap_Click(object sender, EventArgs e)
         {
             if (txtTenDN.Text == "" || txtMK.Text == "")
@@ -61,15 +67,7 @@ namespace QuanLyThuVien
                                 TaiKhoanDangNhap.TenDangNhap = reader["TenDangNhap"].ToString();
                                 TaiKhoanDangNhap.MatKhau = reader["MatKhau"].ToString();
                                 TaiKhoanDangNhap.VaiTro = reader["VaiTro"].ToString();
-
-                                if (reader["MaDocGia"] == DBNull.Value)
-                                {
-                                    TaiKhoanDangNhap.MaDocGia = null;
-                                }
-                                else
-                                {
-                                    TaiKhoanDangNhap.MaDocGia = Convert.ToInt32(reader["MaDocGia"]);
-                                }
+                                TaiKhoanDangNhap.MaDocGia = Convert.ToInt32(reader["MaDocGia"]);
 
                                 if (TaiKhoanDangNhap.VaiTro == "Admin")
                                 {
@@ -113,6 +111,16 @@ namespace QuanLyThuVien
         private void checkMK_CheckedChanged(object sender, EventArgs e)
         {
             txtMK.UseSystemPasswordChar = !checkMK.Checked;
+        }
+        private bool daMoRong = false;
+        private void btnRegister_Click(object sender, EventArgs e)
+        {
+            HienthiUserControl(new ucDangkyTK());
+            if (!daMoRong)
+            {
+                this.Width += 500;
+                daMoRong = true;
+            }
         }
     }
 }

@@ -1,168 +1,188 @@
-﻿namespace QuanLyThuVien
+﻿
+namespace QuanLyThuVien
 {
     partial class ucQLSach_Chung
     {
-        /// <summary> 
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary> 
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
-            if (disposing && (components != null))
-            {
+            if (disposing && components != null)
                 components.Dispose();
-            }
             base.Dispose(disposing);
         }
 
         #region Component Designer generated code
 
-        /// <summary> 
-        /// Required method for Designer support - do not modify 
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
+            this.pnl_Content = new System.Windows.Forms.Panel();
             this.pnl_sidebar = new System.Windows.Forms.FlowLayoutPanel();
+            this.pnlHeading = new System.Windows.Forms.Panel();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.lblSubtitle = new System.Windows.Forms.Label();
             this.btnSach = new System.Windows.Forms.Button();
             this.btnTheLoai = new System.Windows.Forms.Button();
             this.btnTG = new System.Windows.Forms.Button();
             this.btnNXB = new System.Windows.Forms.Button();
-            this.pnl_Content = new System.Windows.Forms.Panel();
-            this.pnl_Top = new System.Windows.Forms.Panel();
-            this.label5 = new System.Windows.Forms.Label();
-            this.panel3 = new System.Windows.Forms.Panel();
             this.pnl_sidebar.SuspendLayout();
-            this.pnl_Top.SuspendLayout();
+            this.pnlHeading.SuspendLayout();
             this.SuspendLayout();
+            // 
+            // pnl_Content
+            // 
+            this.pnl_Content.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(248)))), ((int)(((byte)(253)))));
+            this.pnl_Content.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_Content.Location = new System.Drawing.Point(0, 90);
+            this.pnl_Content.Name = "pnl_Content";
+            this.pnl_Content.Padding = new System.Windows.Forms.Padding(5);
+            this.pnl_Content.Size = new System.Drawing.Size(1056, 532);
+            this.pnl_Content.TabIndex = 1;
             // 
             // pnl_sidebar
             // 
-            this.pnl_sidebar.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pnl_sidebar.BackColor = System.Drawing.SystemColors.HighlightText;
+            this.pnl_sidebar.BackColor = System.Drawing.Color.White;
+            this.pnl_sidebar.Controls.Add(this.pnlHeading);
             this.pnl_sidebar.Controls.Add(this.btnSach);
             this.pnl_sidebar.Controls.Add(this.btnTheLoai);
             this.pnl_sidebar.Controls.Add(this.btnTG);
             this.pnl_sidebar.Controls.Add(this.btnNXB);
-            this.pnl_sidebar.Location = new System.Drawing.Point(0, 63);
+            this.pnl_sidebar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnl_sidebar.Location = new System.Drawing.Point(0, 0);
             this.pnl_sidebar.Name = "pnl_sidebar";
-            this.pnl_sidebar.Size = new System.Drawing.Size(800, 38);
-            this.pnl_sidebar.TabIndex = 5;
+            this.pnl_sidebar.Padding = new System.Windows.Forms.Padding(15, 5, 10, 5);
+            this.pnl_sidebar.Size = new System.Drawing.Size(1056, 90);
+            this.pnl_sidebar.TabIndex = 0;
+            this.pnl_sidebar.WrapContents = false;
+            // 
+            // pnlHeading
+            // 
+            this.pnlHeading.BackColor = System.Drawing.Color.White;
+            this.pnlHeading.Controls.Add(this.lblTitle);
+            this.pnlHeading.Controls.Add(this.lblSubtitle);
+            this.pnlHeading.Location = new System.Drawing.Point(15, 5);
+            this.pnlHeading.Margin = new System.Windows.Forms.Padding(0);
+            this.pnlHeading.Name = "pnlHeading";
+            this.pnlHeading.Size = new System.Drawing.Size(380, 80);
+            this.pnlHeading.TabIndex = 0;
+            // 
+            // lblTitle
+            // 
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
+            this.lblTitle.Location = new System.Drawing.Point(5, 5);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(190, 26);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "QUẢN LÝ SÁCH";
+            // 
+            // lblSubtitle
+            // 
+            this.lblSubtitle.AutoSize = true;
+            this.lblSubtitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
+            this.lblSubtitle.ForeColor = System.Drawing.Color.Gray;
+            this.lblSubtitle.Location = new System.Drawing.Point(7, 38);
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Size = new System.Drawing.Size(254, 15);
+            this.lblSubtitle.TabIndex = 1;
+            this.lblSubtitle.Text = "Quản lý sách, thể loại, tác giả và nhà xuất bản";
             // 
             // btnSach
             // 
-            this.btnSach.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.btnSach.Location = new System.Drawing.Point(3, 3);
+            this.btnSach.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(190)))));
+            this.btnSach.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSach.FlatAppearance.BorderSize = 0;
+            this.btnSach.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSach.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.btnSach.ForeColor = System.Drawing.Color.White;
+            this.btnSach.Location = new System.Drawing.Point(395, 26);
+            this.btnSach.Margin = new System.Windows.Forms.Padding(0, 21, 8, 0);
             this.btnSach.Name = "btnSach";
-            this.btnSach.Size = new System.Drawing.Size(189, 35);
-            this.btnSach.TabIndex = 0;
-            this.btnSach.Text = "Sách";
-            this.btnSach.UseVisualStyleBackColor = true;
+            this.btnSach.Size = new System.Drawing.Size(130, 48);
+            this.btnSach.TabIndex = 1;
+            this.btnSach.Text = "SÁCH";
+            this.btnSach.UseVisualStyleBackColor = false;
             this.btnSach.Click += new System.EventHandler(this.btnSach_Click);
             // 
             // btnTheLoai
             // 
-            this.btnTheLoai.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.btnTheLoai.Location = new System.Drawing.Point(198, 3);
+            this.btnTheLoai.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(245)))), ((int)(((byte)(253)))));
+            this.btnTheLoai.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnTheLoai.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(210)))), ((int)(((byte)(235)))));
+            this.btnTheLoai.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTheLoai.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.btnTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
+            this.btnTheLoai.Location = new System.Drawing.Point(533, 26);
+            this.btnTheLoai.Margin = new System.Windows.Forms.Padding(0, 21, 8, 0);
             this.btnTheLoai.Name = "btnTheLoai";
-            this.btnTheLoai.Size = new System.Drawing.Size(198, 35);
-            this.btnTheLoai.TabIndex = 3;
-            this.btnTheLoai.Text = "Thể loại";
-            this.btnTheLoai.UseVisualStyleBackColor = true;
+            this.btnTheLoai.Size = new System.Drawing.Size(130, 48);
+            this.btnTheLoai.TabIndex = 2;
+            this.btnTheLoai.Text = "THỂ LOẠI";
+            this.btnTheLoai.UseVisualStyleBackColor = false;
             this.btnTheLoai.Click += new System.EventHandler(this.btnTheLoai_Click);
             // 
             // btnTG
             // 
-            this.btnTG.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.btnTG.Location = new System.Drawing.Point(402, 3);
+            this.btnTG.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(245)))), ((int)(((byte)(253)))));
+            this.btnTG.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnTG.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(210)))), ((int)(((byte)(235)))));
+            this.btnTG.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTG.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.btnTG.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
+            this.btnTG.Location = new System.Drawing.Point(671, 26);
+            this.btnTG.Margin = new System.Windows.Forms.Padding(0, 21, 8, 0);
             this.btnTG.Name = "btnTG";
-            this.btnTG.Size = new System.Drawing.Size(196, 35);
-            this.btnTG.TabIndex = 1;
-            this.btnTG.Text = "Tác giả";
-            this.btnTG.UseVisualStyleBackColor = true;
+            this.btnTG.Size = new System.Drawing.Size(130, 48);
+            this.btnTG.TabIndex = 3;
+            this.btnTG.Text = "TÁC GIẢ";
+            this.btnTG.UseVisualStyleBackColor = false;
             this.btnTG.Click += new System.EventHandler(this.btnTG_Click);
             // 
             // btnNXB
             // 
-            this.btnNXB.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.btnNXB.Location = new System.Drawing.Point(604, 3);
+            this.btnNXB.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(245)))), ((int)(((byte)(253)))));
+            this.btnNXB.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnNXB.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(210)))), ((int)(((byte)(235)))));
+            this.btnNXB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNXB.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.btnNXB.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
+            this.btnNXB.Location = new System.Drawing.Point(809, 26);
+            this.btnNXB.Margin = new System.Windows.Forms.Padding(0, 21, 0, 0);
             this.btnNXB.Name = "btnNXB";
-            this.btnNXB.Size = new System.Drawing.Size(183, 35);
-            this.btnNXB.TabIndex = 2;
-            this.btnNXB.Text = "Nhà xuất bản";
-            this.btnNXB.UseVisualStyleBackColor = true;
+            this.btnNXB.Size = new System.Drawing.Size(130, 48);
+            this.btnNXB.TabIndex = 4;
+            this.btnNXB.Text = "NHÀ XUẤT BẢN";
+            this.btnNXB.UseVisualStyleBackColor = false;
             this.btnNXB.Click += new System.EventHandler(this.btnNXB_Click);
-            // 
-            // pnl_Content
-            // 
-            this.pnl_Content.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pnl_Content.Location = new System.Drawing.Point(0, 100);
-            this.pnl_Content.Name = "pnl_Content";
-            this.pnl_Content.Size = new System.Drawing.Size(792, 346);
-            this.pnl_Content.TabIndex = 4;
-            // 
-            // pnl_Top
-            // 
-            this.pnl_Top.Controls.Add(this.label5);
-            this.pnl_Top.Controls.Add(this.panel3);
-            this.pnl_Top.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnl_Top.Location = new System.Drawing.Point(0, 0);
-            this.pnl_Top.Name = "pnl_Top";
-            this.pnl_Top.Size = new System.Drawing.Size(792, 57);
-            this.pnl_Top.TabIndex = 3;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Calibri", 25F, System.Drawing.FontStyle.Bold);
-            this.label5.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.label5.Location = new System.Drawing.Point(275, 9);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(226, 41);
-            this.label5.TabIndex = 3;
-            this.label5.Text = "QUẢN LÝ SÁCH";
-            // 
-            // panel3
-            // 
-            this.panel3.Location = new System.Drawing.Point(0, 73);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(800, 21);
-            this.panel3.TabIndex = 2;
             // 
             // ucQLSach_Chung
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.pnl_sidebar);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(248)))), ((int)(((byte)(253)))));
             this.Controls.Add(this.pnl_Content);
-            this.Controls.Add(this.pnl_Top);
+            this.Controls.Add(this.pnl_sidebar);
+            this.MinimumSize = new System.Drawing.Size(1025, 622);
             this.Name = "ucQLSach_Chung";
-            this.Size = new System.Drawing.Size(792, 446);
+            this.Size = new System.Drawing.Size(1056, 622);
             this.pnl_sidebar.ResumeLayout(false);
-            this.pnl_Top.ResumeLayout(false);
-            this.pnl_Top.PerformLayout();
+            this.pnlHeading.ResumeLayout(false);
+            this.pnlHeading.PerformLayout();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
+        private System.Windows.Forms.Panel pnl_Content;
         private System.Windows.Forms.FlowLayoutPanel pnl_sidebar;
-        private System.Windows.Forms.Button btnTheLoai;
+        private System.Windows.Forms.Panel pnlHeading;
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.Label lblSubtitle;
         private System.Windows.Forms.Button btnSach;
+        private System.Windows.Forms.Button btnTheLoai;
         private System.Windows.Forms.Button btnTG;
         private System.Windows.Forms.Button btnNXB;
-        private System.Windows.Forms.Panel pnl_Content;
-        private System.Windows.Forms.Panel pnl_Top;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Panel panel3;
     }
 }

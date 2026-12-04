@@ -1,4 +1,5 @@
-﻿using QuanLyThuVien;
+﻿using QuanLyAccount;
+using QuanLyThuVien;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -17,13 +18,13 @@ namespace QuanLyThuVien
         {
             InitializeComponent();
         }
-        private void HienthiUserControl(UserControl uc)
+        public void HienthiUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
             pnl_Content.Controls.Clear();
             pnl_Content.Controls.Add(uc);
         }
-        private void DoiTrangThaiButton(Button btn)
+        public void DoiTrangThaiButton(Button btn)
         {
             foreach (Control ctrl in Pnl_Sidebar.Controls)
             {
@@ -86,6 +87,23 @@ namespace QuanLyThuVien
         private void itemDoiMK_Click(object sender, EventArgs e)
         {
             HienthiUserControl(new ucDoiMatKhau());
+        }
+
+        private void btnQLThuthu_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnQLThuthu);
+            HienthiUserControl(new ucQLThuThu());
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(button1);
+            HienthiUserControl(new ucDangkyTK());
+        }
+
+        private void itemInfo_Click(object sender, EventArgs e)
+        {
+            HienthiUserControl(new ucThongTinCaNhan());
         }
     }
 }

@@ -92,7 +92,7 @@ namespace QuanLyThuVien
 
         private void itemInfo_Click(object sender, EventArgs e)
         {
-
+            HienthiUserControl(new ucThongTinCaNhan());
         }
 
         private void itemDoiMK_Click(object sender, EventArgs e)

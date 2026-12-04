@@ -78,7 +78,10 @@ namespace QuanLyThuVien
                         {
                             cmd.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDN.Text.Trim();
                             cmd.Parameters.Add("@MatKhau", SqlDbType.VarChar, 100).Value = txtMK.Text.Trim();
-                            cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "User";
+                            if(TaiKhoanDangNhap.VaiTro == "Admin")
+                                cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "Librarian";
+                            else
+                                cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "User";
                             cmd.Parameters.AddWithValue("@MaDocGia", maDG);
                             cmd.ExecuteNonQuery();
                             tran.Commit();
@@ -97,6 +100,11 @@ namespace QuanLyThuVien
         private void ucDangkyTK_Load(object sender, EventArgs e)
         {
             
+        }
+        
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Hide();
         }
     }
 }
