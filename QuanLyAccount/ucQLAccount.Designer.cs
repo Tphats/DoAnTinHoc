@@ -354,9 +354,9 @@ namespace QuanLyThuVien
 
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel_Info = new System.Windows.Forms.Panel();
             this.lblInfoTitle = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
@@ -369,7 +369,6 @@ namespace QuanLyThuVien
             this.rBtnAdmin = new System.Windows.Forms.RadioButton();
             this.txtTenDangNhap = new System.Windows.Forms.TextBox();
             this.pnl_Button = new System.Windows.Forms.Panel();
-            this.btnThem = new System.Windows.Forms.Button();
             this.btnSua = new System.Windows.Forms.Button();
             this.btnXoa = new System.Windows.Forms.Button();
             this.panel_search = new System.Windows.Forms.Panel();
@@ -411,7 +410,7 @@ namespace QuanLyThuVien
             this.lblInfoTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(78)))), ((int)(((byte)(138)))));
             this.lblInfoTitle.Location = new System.Drawing.Point(11, 8);
             this.lblInfoTitle.Name = "lblInfoTitle";
-            this.lblInfoTitle.Size = new System.Drawing.Size(187, 25);
+            this.lblInfoTitle.Size = new System.Drawing.Size(146, 20);
             this.lblInfoTitle.TabIndex = 0;
             this.lblInfoTitle.Text = "Thông tin tài khoản";
             // 
@@ -422,7 +421,7 @@ namespace QuanLyThuVien
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(70)))), ((int)(((byte)(90)))));
             this.label1.Location = new System.Drawing.Point(177, 38);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(100, 20);
+            this.label1.Size = new System.Drawing.Size(78, 15);
             this.label1.TabIndex = 1;
             this.label1.Text = "Mã tài khoản";
             // 
@@ -433,7 +432,7 @@ namespace QuanLyThuVien
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(70)))), ((int)(((byte)(90)))));
             this.label2.Location = new System.Drawing.Point(177, 70);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(112, 20);
+            this.label2.Size = new System.Drawing.Size(88, 15);
             this.label2.TabIndex = 2;
             this.label2.Text = "Tên đăng nhập";
             // 
@@ -444,7 +443,7 @@ namespace QuanLyThuVien
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(70)))), ((int)(((byte)(90)))));
             this.label3.Location = new System.Drawing.Point(177, 102);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(75, 20);
+            this.label3.Size = new System.Drawing.Size(59, 15);
             this.label3.TabIndex = 3;
             this.label3.Text = "Mật khẩu";
             // 
@@ -456,7 +455,7 @@ namespace QuanLyThuVien
             this.txtMaUser.Location = new System.Drawing.Point(310, 35);
             this.txtMaUser.Name = "txtMaUser";
             this.txtMaUser.ReadOnly = true;
-            this.txtMaUser.Size = new System.Drawing.Size(285, 29);
+            this.txtMaUser.Size = new System.Drawing.Size(285, 24);
             this.txtMaUser.TabIndex = 2;
             // 
             // txtMatKhau
@@ -465,7 +464,7 @@ namespace QuanLyThuVien
             this.txtMatKhau.Font = new System.Drawing.Font("Segoe UI", 9.5F);
             this.txtMatKhau.Location = new System.Drawing.Point(310, 99);
             this.txtMatKhau.Name = "txtMatKhau";
-            this.txtMatKhau.Size = new System.Drawing.Size(285, 29);
+            this.txtMatKhau.Size = new System.Drawing.Size(285, 24);
             this.txtMatKhau.TabIndex = 4;
             // 
             // groupBoxLoaiTK
@@ -489,7 +488,7 @@ namespace QuanLyThuVien
             this.rBtnThuThu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.rBtnThuThu.Location = new System.Drawing.Point(12, 54);
             this.rBtnThuThu.Name = "rBtnThuThu";
-            this.rBtnThuThu.Size = new System.Drawing.Size(80, 24);
+            this.rBtnThuThu.Size = new System.Drawing.Size(67, 19);
             this.rBtnThuThu.TabIndex = 1;
             this.rBtnThuThu.TabStop = true;
             this.rBtnThuThu.Text = "Thủ thư";
@@ -502,7 +501,7 @@ namespace QuanLyThuVien
             this.rBtnAdmin.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.rBtnAdmin.Location = new System.Drawing.Point(12, 25);
             this.rBtnAdmin.Name = "rBtnAdmin";
-            this.rBtnAdmin.Size = new System.Drawing.Size(74, 24);
+            this.rBtnAdmin.Size = new System.Drawing.Size(61, 19);
             this.rBtnAdmin.TabIndex = 0;
             this.rBtnAdmin.TabStop = true;
             this.rBtnAdmin.Text = "Admin";
@@ -514,34 +513,18 @@ namespace QuanLyThuVien
             this.txtTenDangNhap.Font = new System.Drawing.Font("Segoe UI", 9.5F);
             this.txtTenDangNhap.Location = new System.Drawing.Point(310, 67);
             this.txtTenDangNhap.Name = "txtTenDangNhap";
-            this.txtTenDangNhap.Size = new System.Drawing.Size(285, 29);
+            this.txtTenDangNhap.Size = new System.Drawing.Size(285, 24);
             this.txtTenDangNhap.TabIndex = 3;
             // 
             // pnl_Button
             // 
             this.pnl_Button.BackColor = System.Drawing.Color.Transparent;
-            this.pnl_Button.Controls.Add(this.btnThem);
             this.pnl_Button.Controls.Add(this.btnSua);
             this.pnl_Button.Controls.Add(this.btnXoa);
             this.pnl_Button.Location = new System.Drawing.Point(20, 224);
             this.pnl_Button.Name = "pnl_Button";
             this.pnl_Button.Size = new System.Drawing.Size(979, 43);
             this.pnl_Button.TabIndex = 2;
-            // 
-            // btnThem
-            // 
-            this.btnThem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(180)))));
-            this.btnThem.FlatAppearance.BorderSize = 0;
-            this.btnThem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnThem.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.btnThem.ForeColor = System.Drawing.Color.White;
-            this.btnThem.Location = new System.Drawing.Point(0, 2);
-            this.btnThem.Name = "btnThem";
-            this.btnThem.Size = new System.Drawing.Size(120, 38);
-            this.btnThem.TabIndex = 7;
-            this.btnThem.Text = "+ Thêm";
-            this.btnThem.UseVisualStyleBackColor = false;
-            this.btnThem.Click += new System.EventHandler(this.btnThem_Click);
             // 
             // btnSua
             // 
@@ -550,7 +533,7 @@ namespace QuanLyThuVien
             this.btnSua.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSua.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
             this.btnSua.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(155)))));
-            this.btnSua.Location = new System.Drawing.Point(132, 2);
+            this.btnSua.Location = new System.Drawing.Point(4, 3);
             this.btnSua.Name = "btnSua";
             this.btnSua.Size = new System.Drawing.Size(120, 38);
             this.btnSua.TabIndex = 8;
@@ -565,7 +548,7 @@ namespace QuanLyThuVien
             this.btnXoa.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnXoa.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
             this.btnXoa.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(55)))), ((int)(((byte)(65)))));
-            this.btnXoa.Location = new System.Drawing.Point(264, 2);
+            this.btnXoa.Location = new System.Drawing.Point(136, 3);
             this.btnXoa.Name = "btnXoa";
             this.btnXoa.Size = new System.Drawing.Size(120, 38);
             this.btnXoa.TabIndex = 9;
@@ -593,7 +576,7 @@ namespace QuanLyThuVien
             this.lblSearchTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(78)))), ((int)(((byte)(138)))));
             this.lblSearchTitle.Location = new System.Drawing.Point(15, 8);
             this.lblSearchTitle.Name = "lblSearchTitle";
-            this.lblSearchTitle.Size = new System.Drawing.Size(181, 25);
+            this.lblSearchTitle.Size = new System.Drawing.Size(143, 20);
             this.lblSearchTitle.TabIndex = 0;
             this.lblSearchTitle.Text = "Tìm kiếm tài khoản";
             // 
@@ -604,7 +587,7 @@ namespace QuanLyThuVien
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(70)))), ((int)(((byte)(90)))));
             this.label4.Location = new System.Drawing.Point(17, 43);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(100, 20);
+            this.label4.Size = new System.Drawing.Size(78, 15);
             this.label4.TabIndex = 1;
             this.label4.Text = "Mã tài khoản";
             // 
@@ -614,7 +597,7 @@ namespace QuanLyThuVien
             this.txtTimKiem.Font = new System.Drawing.Font("Segoe UI", 9.5F);
             this.txtTimKiem.Location = new System.Drawing.Point(20, 70);
             this.txtTimKiem.Name = "txtTimKiem";
-            this.txtTimKiem.Size = new System.Drawing.Size(205, 29);
+            this.txtTimKiem.Size = new System.Drawing.Size(205, 24);
             this.txtTimKiem.TabIndex = 5;
             // 
             // btnTimKiem
@@ -636,8 +619,8 @@ namespace QuanLyThuVien
             // 
             this.dgvDsUser.AllowUserToAddRows = false;
             this.dgvDsUser.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(248)))), ((int)(((byte)(253)))));
-            this.dgvDsUser.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(248)))), ((int)(((byte)(253)))));
+            this.dgvDsUser.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvDsUser.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
@@ -646,24 +629,24 @@ namespace QuanLyThuVien
             this.dgvDsUser.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvDsUser.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
             this.dgvDsUser.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(180)))));
-            dataGridViewCellStyle11.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            dataGridViewCellStyle11.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle11.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(180)))));
-            dataGridViewCellStyle11.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle11.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvDsUser.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(180)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(180)))));
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvDsUser.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dgvDsUser.ColumnHeadersHeight = 42;
             this.dgvDsUser.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle12.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            dataGridViewCellStyle12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
-            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(233)))), ((int)(((byte)(250)))));
-            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(78)))), ((int)(((byte)(138)))));
-            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvDsUser.DefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(233)))), ((int)(((byte)(250)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(78)))), ((int)(((byte)(138)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvDsUser.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvDsUser.EnableHeadersVisualStyles = false;
             this.dgvDsUser.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(233)))), ((int)(((byte)(243)))));
             this.dgvDsUser.Location = new System.Drawing.Point(20, 300);
@@ -685,7 +668,7 @@ namespace QuanLyThuVien
             this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(78)))), ((int)(((byte)(138)))));
             this.lblTitle.Location = new System.Drawing.Point(12, 17);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(343, 45);
+            this.lblTitle.Size = new System.Drawing.Size(277, 36);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "QUẢN LÝ TÀI KHOẢN";
             // 
@@ -696,7 +679,7 @@ namespace QuanLyThuVien
             this.lblListTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(78)))), ((int)(((byte)(138)))));
             this.lblListTitle.Location = new System.Drawing.Point(20, 273);
             this.lblListTitle.Name = "lblListTitle";
-            this.lblListTitle.Size = new System.Drawing.Size(233, 25);
+            this.lblListTitle.Size = new System.Drawing.Size(184, 20);
             this.lblListTitle.TabIndex = 3;
             this.lblListTitle.Text = "DANH SÁCH TÀI KHOẢN";
             // 
@@ -740,7 +723,6 @@ namespace QuanLyThuVien
         private System.Windows.Forms.Panel pnl_Button;
         private System.Windows.Forms.Button btnSua;
         private System.Windows.Forms.Button btnXoa;
-        private System.Windows.Forms.Button btnThem;
 
         private System.Windows.Forms.Panel panel_search;
         private System.Windows.Forms.Button btnTimKiem;
