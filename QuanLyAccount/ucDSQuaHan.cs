@@ -16,5 +16,10 @@ namespace QuanLyThuVien
         {
             InitializeComponent();
         }
+
+        private void bntTim_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

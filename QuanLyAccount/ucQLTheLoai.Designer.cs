@@ -34,7 +34,6 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucQLTheLoai));
             this.dgvTheLoai = new System.Windows.Forms.DataGridView();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
@@ -50,7 +49,6 @@
             this.panel2 = new System.Windows.Forms.Panel();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTheLoai)).BeginInit();
             this.panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox3.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -85,50 +83,36 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvTheLoai.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvTheLoai.EnableHeadersVisualStyles = false;
-            this.dgvTheLoai.Location = new System.Drawing.Point(0, 40);
-            this.dgvTheLoai.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.dgvTheLoai.Location = new System.Drawing.Point(0, 26);
             this.dgvTheLoai.Name = "dgvTheLoai";
             this.dgvTheLoai.ReadOnly = true;
             this.dgvTheLoai.RowHeadersVisible = false;
             this.dgvTheLoai.RowHeadersWidth = 62;
             this.dgvTheLoai.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvTheLoai.Size = new System.Drawing.Size(1188, 311);
+            this.dgvTheLoai.Size = new System.Drawing.Size(792, 202);
             this.dgvTheLoai.TabIndex = 7;
             this.dgvTheLoai.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTheLoai_CellClick);
             // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
-            this.panel1.Controls.Add(this.pictureBox1);
             this.panel1.Controls.Add(this.label2);
             this.panel1.Controls.Add(this.label1);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(6, 5, 6, 5);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1188, 122);
+            this.panel1.Size = new System.Drawing.Size(792, 79);
             this.panel1.TabIndex = 31;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(35, 12);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(105, 106);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 38;
-            this.pictureBox1.TabStop = false;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(215)))), ((int)(((byte)(238)))));
-            this.label2.Location = new System.Drawing.Point(148, 81);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(7, 44);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(377, 28);
+            this.label2.Size = new System.Drawing.Size(263, 19);
             this.label2.TabIndex = 1;
             this.label2.Text = "Thêm-Xóa-Sửa Thông Tin Thể Loại Sách";
             // 
@@ -137,10 +121,9 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Segoe UI Semibold", 14F);
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(147, 29);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(6, 10);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(342, 38);
+            this.label1.Size = new System.Drawing.Size(230, 25);
             this.label1.TabIndex = 0;
             this.label1.Text = "QUẢN LÝ THỂ LOẠI SÁCH";
             // 
@@ -149,11 +132,9 @@
             this.groupBox3.BackColor = System.Drawing.Color.White;
             this.groupBox3.Controls.Add(this.dgvTheLoai);
             this.groupBox3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            this.groupBox3.Location = new System.Drawing.Point(0, 335);
-            this.groupBox3.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.groupBox3.Location = new System.Drawing.Point(0, 218);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Padding = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.groupBox3.Size = new System.Drawing.Size(1188, 351);
+            this.groupBox3.Size = new System.Drawing.Size(792, 228);
             this.groupBox3.TabIndex = 37;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "DANH SÁCH THỂ LOẠI";
@@ -165,48 +146,42 @@
             this.groupBox1.Controls.Add(this.label4);
             this.groupBox1.Controls.Add(this.label3);
             this.groupBox1.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
-            this.groupBox1.Location = new System.Drawing.Point(0, 18);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.groupBox1.Location = new System.Drawing.Point(0, 12);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.groupBox1.Size = new System.Drawing.Size(636, 161);
+            this.groupBox1.Size = new System.Drawing.Size(424, 105);
             this.groupBox1.TabIndex = 32;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Thông Tin Thể Loại";
             // 
             // txtTenTheLoai
             // 
-            this.txtTenTheLoai.Location = new System.Drawing.Point(213, 99);
-            this.txtTenTheLoai.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.txtTenTheLoai.Location = new System.Drawing.Point(142, 64);
             this.txtTenTheLoai.Name = "txtTenTheLoai";
-            this.txtTenTheLoai.Size = new System.Drawing.Size(188, 34);
+            this.txtTenTheLoai.Size = new System.Drawing.Size(127, 25);
             this.txtTenTheLoai.TabIndex = 3;
             // 
             // txtMaTheLoai
             // 
-            this.txtMaTheLoai.Location = new System.Drawing.Point(213, 35);
-            this.txtMaTheLoai.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.txtMaTheLoai.Location = new System.Drawing.Point(142, 23);
             this.txtMaTheLoai.Name = "txtMaTheLoai";
-            this.txtMaTheLoai.Size = new System.Drawing.Size(188, 34);
+            this.txtMaTheLoai.Size = new System.Drawing.Size(127, 25);
             this.txtMaTheLoai.TabIndex = 2;
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(10, 111);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Location = new System.Drawing.Point(7, 72);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(127, 28);
+            this.label4.Size = new System.Drawing.Size(88, 19);
             this.label4.TabIndex = 1;
             this.label4.Text = "Tên Thể Loại";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(10, 45);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(7, 29);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(123, 28);
+            this.label3.Size = new System.Drawing.Size(86, 19);
             this.label3.TabIndex = 0;
             this.label3.Text = "Mã Thể Loại";
             // 
@@ -217,10 +192,9 @@
             this.bntThoat.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThoat.ForeColor = System.Drawing.Color.Black;
             this.bntThoat.Image = ((System.Drawing.Image)(resources.GetObject("bntThoat.Image")));
-            this.bntThoat.Location = new System.Drawing.Point(998, 109);
-            this.bntThoat.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.bntThoat.Location = new System.Drawing.Point(665, 71);
             this.bntThoat.Name = "bntThoat";
-            this.bntThoat.Size = new System.Drawing.Size(130, 49);
+            this.bntThoat.Size = new System.Drawing.Size(87, 32);
             this.bntThoat.TabIndex = 36;
             this.bntThoat.Text = "Thoát";
             this.bntThoat.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -234,10 +208,9 @@
             this.bntSua.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntSua.ForeColor = System.Drawing.Color.White;
             this.bntSua.Image = ((System.Drawing.Image)(resources.GetObject("bntSua.Image")));
-            this.bntSua.Location = new System.Drawing.Point(993, 41);
-            this.bntSua.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.bntSua.Location = new System.Drawing.Point(662, 27);
             this.bntSua.Name = "bntSua";
-            this.bntSua.Size = new System.Drawing.Size(135, 49);
+            this.bntSua.Size = new System.Drawing.Size(90, 32);
             this.bntSua.TabIndex = 35;
             this.bntSua.Text = " Sửa";
             this.bntSua.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -251,10 +224,9 @@
             this.bntXoa.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntXoa.ForeColor = System.Drawing.Color.White;
             this.bntXoa.Image = ((System.Drawing.Image)(resources.GetObject("bntXoa.Image")));
-            this.bntXoa.Location = new System.Drawing.Point(816, 109);
-            this.bntXoa.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.bntXoa.Location = new System.Drawing.Point(544, 71);
             this.bntXoa.Name = "bntXoa";
-            this.bntXoa.Size = new System.Drawing.Size(130, 49);
+            this.bntXoa.Size = new System.Drawing.Size(87, 32);
             this.bntXoa.TabIndex = 34;
             this.bntXoa.Text = "Xóa";
             this.bntXoa.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -268,10 +240,9 @@
             this.bntThem.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThem.ForeColor = System.Drawing.Color.White;
             this.bntThem.Image = ((System.Drawing.Image)(resources.GetObject("bntThem.Image")));
-            this.bntThem.Location = new System.Drawing.Point(816, 41);
-            this.bntThem.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.bntThem.Location = new System.Drawing.Point(544, 27);
             this.bntThem.Name = "bntThem";
-            this.bntThem.Size = new System.Drawing.Size(125, 49);
+            this.bntThem.Size = new System.Drawing.Size(83, 32);
             this.bntThem.TabIndex = 33;
             this.bntThem.Text = "Thêm";
             this.bntThem.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -286,27 +257,24 @@
             this.panel2.Controls.Add(this.bntXoa);
             this.panel2.Controls.Add(this.bntThoat);
             this.panel2.Controls.Add(this.bntSua);
-            this.panel2.Location = new System.Drawing.Point(0, 128);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.panel2.Location = new System.Drawing.Point(0, 83);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1188, 199);
+            this.panel2.Size = new System.Drawing.Size(792, 129);
             this.panel2.TabIndex = 38;
             // 
             // ucQLTheLoai
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.groupBox3);
-            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "ucQLTheLoai";
-            this.Size = new System.Drawing.Size(1188, 686);
+            this.Size = new System.Drawing.Size(792, 446);
             ((System.ComponentModel.ISupportInitialize)(this.dgvTheLoai)).EndInit();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.groupBox3.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
@@ -331,7 +299,6 @@
         private System.Windows.Forms.Button bntSua;
         private System.Windows.Forms.Button bntXoa;
         private System.Windows.Forms.Button bntThem;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Panel panel2;
     }
 }
