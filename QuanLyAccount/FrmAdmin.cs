@@ -41,32 +41,11 @@ namespace QuanLyThuVien
             //DoiTrangThaiButton(btnQLAccount);
             HienthiUserControl(new ucQLAccount());
         }
-
-        private void btnDSDocGia_Click(object sender, EventArgs e)
-        {
-            DoiTrangThaiButton(btnDSDocGia);
-            HienthiUserControl(new ucQLUser());
-        }
-
         private void btnqlsach_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btn_qlsach);
             HienthiUserControl(new ucQLSach_Chung());
         }
-        
-
-        private void btnDSPhieuMuon_Click(object sender, EventArgs e)
-        {
-            DoiTrangThaiButton(btnDSPhieuMuon);
-            HienthiUserControl(new ucQLPhieu_Chung());
-        }
-
-        private void btnDSQuaHan_Click(object sender, EventArgs e)
-        {
-            DoiTrangThaiButton(btnDSQuaHan);
-            HienthiUserControl(new ucDSQuaHan());
-        }
-
         private void btn_TaiKhoan_Click(object sender, EventArgs e)
         {
             cmsTaiKhoan.Show(btn_TaiKhoan, new Point(0, btn_TaiKhoan.Height));

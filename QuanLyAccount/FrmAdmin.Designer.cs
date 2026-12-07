@@ -59,16 +59,18 @@
             this.pnl_Main.Controls.Add(this.pnl_Top);
             this.pnl_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_Main.Location = new System.Drawing.Point(0, 0);
+            this.pnl_Main.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pnl_Main.Name = "pnl_Main";
-            this.pnl_Main.Size = new System.Drawing.Size(1148, 590);
+            this.pnl_Main.Size = new System.Drawing.Size(1531, 726);
             this.pnl_Main.TabIndex = 8;
             // 
             // pnl_Content
             // 
             this.pnl_Content.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_Content.Location = new System.Drawing.Point(254, 76);
+            this.pnl_Content.Location = new System.Drawing.Point(339, 94);
+            this.pnl_Content.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pnl_Content.Name = "pnl_Content";
-            this.pnl_Content.Size = new System.Drawing.Size(894, 514);
+            this.pnl_Content.Size = new System.Drawing.Size(1192, 632);
             this.pnl_Content.TabIndex = 2;
             // 
             // Pnl_Sidebar
@@ -77,9 +79,10 @@
             this.Pnl_Sidebar.Controls.Add(this.btnQLAccount);
             this.Pnl_Sidebar.Controls.Add(this.btn_qlsach);
             this.Pnl_Sidebar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.Pnl_Sidebar.Location = new System.Drawing.Point(0, 76);
+            this.Pnl_Sidebar.Location = new System.Drawing.Point(0, 94);
+            this.Pnl_Sidebar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Pnl_Sidebar.Name = "Pnl_Sidebar";
-            this.Pnl_Sidebar.Size = new System.Drawing.Size(254, 514);
+            this.Pnl_Sidebar.Size = new System.Drawing.Size(339, 632);
             this.Pnl_Sidebar.TabIndex = 6;
             // 
             // btnQLAccount
@@ -95,8 +98,8 @@
             this.btnQLAccount.Location = new System.Drawing.Point(0, 0);
             this.btnQLAccount.Margin = new System.Windows.Forms.Padding(0);
             this.btnQLAccount.Name = "btnQLAccount";
-            this.btnQLAccount.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.btnQLAccount.Size = new System.Drawing.Size(254, 47);
+            this.btnQLAccount.Padding = new System.Windows.Forms.Padding(21, 0, 0, 0);
+            this.btnQLAccount.Size = new System.Drawing.Size(339, 58);
             this.btnQLAccount.TabIndex = 11;
             this.btnQLAccount.Text = "Quản lý Tài khoản";
             this.btnQLAccount.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -113,11 +116,11 @@
             this.btn_qlsach.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btn_qlsach.Image = ((System.Drawing.Image)(resources.GetObject("btn_qlsach.Image")));
             this.btn_qlsach.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btn_qlsach.Location = new System.Drawing.Point(0, 47);
+            this.btn_qlsach.Location = new System.Drawing.Point(0, 58);
             this.btn_qlsach.Margin = new System.Windows.Forms.Padding(0);
             this.btn_qlsach.Name = "btn_qlsach";
-            this.btn_qlsach.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.btn_qlsach.Size = new System.Drawing.Size(254, 47);
+            this.btn_qlsach.Padding = new System.Windows.Forms.Padding(21, 0, 0, 0);
+            this.btn_qlsach.Size = new System.Drawing.Size(339, 58);
             this.btn_qlsach.TabIndex = 2;
             this.btn_qlsach.Text = "Quản lý Sách";
             this.btn_qlsach.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -134,17 +137,19 @@
             this.pnl_Top.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnl_Top.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(74)))), ((int)(((byte)(120)))));
             this.pnl_Top.Location = new System.Drawing.Point(0, 0);
+            this.pnl_Top.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pnl_Top.Name = "pnl_Top";
-            this.pnl_Top.Size = new System.Drawing.Size(1148, 76);
+            this.pnl_Top.Size = new System.Drawing.Size(1531, 94);
             this.pnl_Top.TabIndex = 0;
             // 
             // pictureBox1
             // 
             this.pictureBox1.BackColor = System.Drawing.SystemColors.HighlightText;
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(3, 0);
+            this.pictureBox1.Location = new System.Drawing.Point(4, 0);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(250, 76);
+            this.pictureBox1.Size = new System.Drawing.Size(333, 94);
             this.pictureBox1.TabIndex = 9;
             this.pictureBox1.TabStop = false;
             // 
@@ -154,7 +159,8 @@
             this.label3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(74)))), ((int)(((byte)(120)))));
             this.label3.Font = new System.Drawing.Font("Calibri", 23F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(294, 15);
+            this.label3.Location = new System.Drawing.Point(392, 18);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(321, 47);
             this.label3.TabIndex = 12;
@@ -169,11 +175,11 @@
             this.btn_TaiKhoan.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.btn_TaiKhoan.ForeColor = System.Drawing.Color.White;
             this.btn_TaiKhoan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btn_TaiKhoan.Location = new System.Drawing.Point(995, 20);
+            this.btn_TaiKhoan.Location = new System.Drawing.Point(1327, 25);
             this.btn_TaiKhoan.Margin = new System.Windows.Forms.Padding(0);
             this.btn_TaiKhoan.Name = "btn_TaiKhoan";
-            this.btn_TaiKhoan.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.btn_TaiKhoan.Size = new System.Drawing.Size(123, 28);
+            this.btn_TaiKhoan.Padding = new System.Windows.Forms.Padding(21, 0, 0, 0);
+            this.btn_TaiKhoan.Size = new System.Drawing.Size(164, 34);
             this.btn_TaiKhoan.TabIndex = 9;
             this.btn_TaiKhoan.Text = "Tài khoản ▼";
             this.btn_TaiKhoan.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -227,10 +233,11 @@
             // 
             // FrmAdmin
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1148, 590);
+            this.ClientSize = new System.Drawing.Size(1531, 726);
             this.Controls.Add(this.pnl_Main);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "FrmAdmin";
             this.Text = "FrmAdmin";
             this.pnl_Main.ResumeLayout(false);
