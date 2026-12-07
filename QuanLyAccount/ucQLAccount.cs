@@ -136,7 +136,7 @@ namespace QuanLyThuVien
                             cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = maDG.Value;
                             cmd.ExecuteNonQuery();
                         }
-
+                        //
                         tran.Commit();
                         ClearData();
                         hienthidanhsach();

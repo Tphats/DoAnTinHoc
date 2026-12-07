@@ -45,7 +45,7 @@ namespace QuanLyThuVien
                     conn.Open();
 
                     string sql = @"
-                SELECT MaTK, TenDangNhap, MatKhau, VaiTro, MaDocGia
+                SELECT MaTK, TenDangNhap, MatKhau, VaiTro
                 FROM TaiKhoan
                 WHERE TenDangNhap = @TenDangNhap
                 AND MatKhau = @MatKhau";
@@ -67,24 +67,16 @@ namespace QuanLyThuVien
                                 TaiKhoanDangNhap.TenDangNhap = reader["TenDangNhap"].ToString();
                                 TaiKhoanDangNhap.MatKhau = reader["MatKhau"].ToString();
                                 TaiKhoanDangNhap.VaiTro = reader["VaiTro"].ToString();
-                                TaiKhoanDangNhap.MaDocGia = Convert.ToInt32(reader["MaDocGia"]);
-
                                 if (TaiKhoanDangNhap.VaiTro == "Admin")
                                 {
                                     FrmAdmin frm = new FrmAdmin();
                                     frm.Show();
                                 }
-                                else if (TaiKhoanDangNhap.VaiTro == "Librarian")
+                                else
                                 {
                                     FrmNhanVien frm = new FrmNhanVien();
                                     frm.Show();
                                 }
-                                else if (TaiKhoanDangNhap.VaiTro == "User")
-                                {
-                                    frmUser frm = new frmUser();
-                                    frm.Show();
-                                }
-
                                 this.Hide();
                             }
                             else
@@ -111,16 +103,6 @@ namespace QuanLyThuVien
         private void checkMK_CheckedChanged(object sender, EventArgs e)
         {
             txtMK.UseSystemPasswordChar = !checkMK.Checked;
-        }
-        private bool daMoRong = false;
-        private void btnRegister_Click(object sender, EventArgs e)
-        {
-            HienthiUserControl(new ucDangkyTK());
-            if (!daMoRong)
-            {
-                this.Width += 500;
-                daMoRong = true;
-            }
         }
     }
 }

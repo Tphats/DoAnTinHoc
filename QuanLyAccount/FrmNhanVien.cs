@@ -17,7 +17,7 @@ namespace QuanLyThuVien
         public FrmNhanVien()
         {
             InitializeComponent();
-            btnQLAccount.PerformClick();
+            
         }
         public void HienthiUserControl(UserControl uc)
         {
@@ -42,13 +42,6 @@ namespace QuanLyThuVien
             DoiTrangThaiButton(btnCreatUser);
             HienthiUserControl(new ucDangkyTK());
         }
-
-        private void btnQLAccount_Click(object sender, EventArgs e)
-        {
-            DoiTrangThaiButton(btnQLAccount);
-            HienthiUserControl(new ucQLAccount());
-        }
-
         private void btnQLDocGia_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnQLDocGia);
@@ -92,7 +85,7 @@ namespace QuanLyThuVien
 
         private void itemInfo_Click(object sender, EventArgs e)
         {
-            HienthiUserControl(new ucThongTinCaNhan());
+            
         }
 
         private void itemDoiMK_Click(object sender, EventArgs e)

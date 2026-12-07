@@ -253,6 +253,158 @@ namespace QuanLyThuVien
                 }
             }
         }
+        private void LoadTenSach_Loc()
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+
+                    string sql = "SELECT MaSach, TenSach FROM Sach";
+
+                    using (SqlDataAdapter da = new SqlDataAdapter(sql, conn))
+                    {
+                        DataTable dt = new DataTable();
+                        da.Fill(dt);
+
+                        cboLoc.DataSource = dt;
+                        cboLoc.DisplayMember = "TenSach";
+                        cboLoc.ValueMember = "MaSach";
+                        cboLoc.SelectedIndex = -1;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
+        }
+        private void LoadTheLoai()
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+
+                    string sql = "SELECT MaTheLoai, TenTheLoai FROM TheLoai";
+
+                    using (SqlDataAdapter da = new SqlDataAdapter(sql, conn))
+                    {
+                        DataTable dt = new DataTable();
+                        da.Fill(dt);
+
+                        cboLoc.DataSource = dt;
+                        cboLoc.DisplayMember = "TenTheLoai";
+                        cboLoc.ValueMember = "MaTheLoai";
+                        cboLoc.SelectedIndex = -1;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
+        }
+        private void LoadNXB()
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = "SELECT MaNXB, TenNXB FROM NhaXuatBan";
+                    using (SqlDataAdapter da = new SqlDataAdapter(sql, conn))
+                    {
+                        DataTable dt = new DataTable();
+                        da.Fill(dt);
+                        cboLoc.DataSource = dt;
+                        cboLoc.DisplayMember = "TenNXB";
+                        cboLoc.ValueMember = "MaNXB";
+                        cboLoc.SelectedIndex = -1;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
+        }
+        private void LoadTG()
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = "SELECT MaTacGia, TenTacGia FROM TacGia";
+                    using (SqlDataAdapter da = new SqlDataAdapter(sql, conn))
+                    {
+                        DataTable dt = new DataTable();
+                        da.Fill(dt);
+                        cboLoc.DataSource = dt;
+                        cboLoc.DisplayMember = "TenTacGia";
+                        cboLoc.ValueMember = "MaTacGia";
+                        cboLoc.SelectedIndex = -1;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
+        }
+        private void LoadDgv_Loc(int ma, string LoaiLoc)
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql;
+                    if (LoaiLoc == "Tên sách")//Tên sách
+                    {
+                         sql = @"SELECT MaSach, TenSach, SoLuongCon
+                                   FROM Sach
+                                   where Sach.MaSach = @ma";
+                    }
+                    else if (LoaiLoc == "Tác giả")//Tác giả
+                    {
+                        sql = @"SELECT MaSach, TenSach, SoLuongCon, TG.TenTacGia
+                                   FROM Sach
+                                   join TacGia TG on Sach.MaTacGia = TG.MaTacGia
+                                   where Sach.MaTacGia = @ma";
+                    }
+                    else if (LoaiLoc == "Thể loại") //Thể loại
+                    {
+                        sql = @"SELECT MaSach, TenSach, SoLuongCon, TL.TenTheLoai
+                                   FROM Sach
+                                   join TheLoai TL on Sach.MaTheLoai = TL.MaTheLoai
+                                   where Sach.MaTheLoai = @ma";
+                    }
+                    else //Nhà xuất bản
+                    {
+                        sql = @"SELECT MaSach, TenSach, SoLuongCon, NXB.TenNXB
+                                   FROM Sach
+                                   join NhaXuatBan NXB on Sach.MaNXB = NXB.MaNXB
+                                   where Sach.MaNXB = @ma";
+                    }
+                    using(SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.Add("@ma", SqlDbType.Int).Value = ma;
+                        SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+                        DataTable dt = new DataTable();
+                        adapter.Fill(dt);
+                        dgvDSSach.DataSource = dt;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                }
+            }
+        }
         private void LoadDgv()
         {
             using (SqlConnection conn = Connect.GetConnection())
@@ -287,6 +439,55 @@ namespace QuanLyThuVien
         private void dtNgayMuon_ValueChanged(object sender, EventArgs e)
         {
             dtHanTra.Value = dtNgayMuon.Value.AddDays(120);
+        }
+
+        private void cboLoaiLoc_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnLoc_Click(object sender, EventArgs e)
+        {
+            if (cboLoaiLoc.SelectedIndex == -1 || cboLoc.SelectedIndex == -1)
+            {
+                MessageBox.Show("Vui lòng chọn loại lọc và giá trị cần lọc!");
+                return;
+            }
+            LoadDgv_Loc(Convert.ToInt32(cboLoc.SelectedValue), cboLoaiLoc.Text);
+        }
+
+        private void btnXemAll_Click(object sender, EventArgs e)
+        {
+            LoadDgv();
+        }
+
+        private void cboLoaiLoc_SelectedValueChanged(object sender, EventArgs e)
+        {
+            if (cboLoaiLoc.Text == "")
+            {
+                lblLoc.Text = "";
+                cboLoc.DataSource = null;
+            }
+            if (cboLoaiLoc.Text == "Tên sách")
+            {
+                lblLoc.Text = "Tên sách:";
+                LoadTenSach_Loc();
+            }
+            else if (cboLoaiLoc.Text == "Tác giả")
+            {
+                lblLoc.Text = "Tên tác giả:";
+                LoadTG();
+            }
+            else if (cboLoaiLoc.Text == "Thể loại")
+            {
+                lblLoc.Text = "Tên thể loại:";
+                LoadTheLoai();
+            }
+            else if (cboLoaiLoc.Text == "Nhà xuất bản")
+            {
+                lblLoc.Text = "Tên nhà xuất bản:";
+                LoadNXB();
+            }
         }
     }
 }

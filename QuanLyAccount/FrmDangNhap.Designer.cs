@@ -39,8 +39,6 @@
             this.panelUser = new System.Windows.Forms.Panel();
             this.panelPassword = new System.Windows.Forms.Panel();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.label3 = new System.Windows.Forms.Label();
-            this.btnRegister = new System.Windows.Forms.Button();
             this.pnlRegister = new System.Windows.Forms.Panel();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panelLogin.SuspendLayout();
@@ -68,7 +66,7 @@
             this.lblWelcome.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(74)))), ((int)(((byte)(112)))));
             this.lblWelcome.Location = new System.Drawing.Point(52, 97);
             this.lblWelcome.Name = "lblWelcome";
-            this.lblWelcome.Size = new System.Drawing.Size(194, 46);
+            this.lblWelcome.Size = new System.Drawing.Size(241, 57);
             this.lblWelcome.TabIndex = 0;
             this.lblWelcome.Text = "Đăng nhập";
             // 
@@ -79,7 +77,7 @@
             this.lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(130)))), ((int)(((byte)(148)))));
             this.lblSubtitle.Location = new System.Drawing.Point(56, 149);
             this.lblSubtitle.Name = "lblSubtitle";
-            this.lblSubtitle.Size = new System.Drawing.Size(269, 19);
+            this.lblSubtitle.Size = new System.Drawing.Size(336, 23);
             this.lblSubtitle.TabIndex = 1;
             this.lblSubtitle.Text = "Vui lòng nhập thông tin tài khoản của bạn";
             // 
@@ -90,7 +88,7 @@
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(75)))), ((int)(((byte)(96)))));
             this.label1.Location = new System.Drawing.Point(59, 177);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(107, 19);
+            this.label1.Size = new System.Drawing.Size(128, 23);
             this.label1.TabIndex = 2;
             this.label1.Text = "Tên đăng nhập";
             // 
@@ -101,7 +99,7 @@
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(75)))), ((int)(((byte)(96)))));
             this.label2.Location = new System.Drawing.Point(59, 271);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(71, 19);
+            this.label2.Size = new System.Drawing.Size(86, 23);
             this.label2.TabIndex = 3;
             this.label2.Text = "Mật khẩu";
             // 
@@ -112,7 +110,7 @@
             this.txtTenDN.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
             this.txtTenDN.Location = new System.Drawing.Point(12, 10);
             this.txtTenDN.Name = "txtTenDN";
-            this.txtTenDN.Size = new System.Drawing.Size(310, 20);
+            this.txtTenDN.Size = new System.Drawing.Size(310, 25);
             this.txtTenDN.TabIndex = 0;
             // 
             // txtMK
@@ -122,7 +120,7 @@
             this.txtMK.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
             this.txtMK.Location = new System.Drawing.Point(12, 10);
             this.txtMK.Name = "txtMK";
-            this.txtMK.Size = new System.Drawing.Size(310, 20);
+            this.txtMK.Size = new System.Drawing.Size(310, 25);
             this.txtMK.TabIndex = 1;
             this.txtMK.UseSystemPasswordChar = true;
             // 
@@ -150,7 +148,7 @@
             this.checkMK.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(108)))), ((int)(((byte)(126)))));
             this.checkMK.Location = new System.Drawing.Point(60, 355);
             this.checkMK.Name = "checkMK";
-            this.checkMK.Size = new System.Drawing.Size(104, 19);
+            this.checkMK.Size = new System.Drawing.Size(127, 24);
             this.checkMK.TabIndex = 6;
             this.checkMK.Text = "Hiện mật khẩu";
             this.checkMK.UseVisualStyleBackColor = true;
@@ -170,8 +168,6 @@
             // panelLogin
             // 
             this.panelLogin.BackColor = System.Drawing.Color.White;
-            this.panelLogin.Controls.Add(this.btnRegister);
-            this.panelLogin.Controls.Add(this.label3);
             this.panelLogin.Controls.Add(this.pictureBox1);
             this.panelLogin.Controls.Add(this.lblWelcome);
             this.panelLogin.Controls.Add(this.lblSubtitle);
@@ -218,34 +214,6 @@
             this.pictureBox2.TabIndex = 0;
             this.pictureBox2.TabStop = false;
             // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(130)))), ((int)(((byte)(148)))));
-            this.label3.Location = new System.Drawing.Point(60, 453);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(150, 19);
-            this.label3.TabIndex = 10;
-            this.label3.Text = "Bạn chưa có tài khoản?";
-            // 
-            // btnRegister
-            // 
-            this.btnRegister.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.btnRegister.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnRegister.FlatAppearance.BorderSize = 0;
-            this.btnRegister.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(34)))), ((int)(((byte)(103)))), ((int)(((byte)(166)))));
-            this.btnRegister.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRegister.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
-            this.btnRegister.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(43)))), ((int)(((byte)(120)))), ((int)(((byte)(190)))));
-            this.btnRegister.Location = new System.Drawing.Point(216, 442);
-            this.btnRegister.Name = "btnRegister";
-            this.btnRegister.Size = new System.Drawing.Size(253, 36);
-            this.btnRegister.TabIndex = 11;
-            this.btnRegister.Text = "ĐĂNG KÝ";
-            this.btnRegister.UseVisualStyleBackColor = false;
-            this.btnRegister.Click += new System.EventHandler(this.btnRegister_Click);
-            // 
             // pnlRegister
             // 
             this.pnlRegister.Controls.Add(this.pictureBox2);
@@ -258,7 +226,7 @@
             // FrmDangNhap
             // 
             this.AcceptButton = this.btnDangNhap;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1010, 559);
@@ -298,8 +266,6 @@
         private System.Windows.Forms.Panel panelUser;
         private System.Windows.Forms.Panel panelPassword;
         private System.Windows.Forms.PictureBox pictureBox2;
-        private System.Windows.Forms.Button btnRegister;
-        private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Panel pnlRegister;
     }
 }

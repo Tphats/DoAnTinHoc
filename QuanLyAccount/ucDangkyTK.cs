@@ -21,7 +21,7 @@ namespace QuanLyThuVien
         }
         private void btnDangKy_Click(object sender, EventArgs e)
         {
-            if (txtTenDN.Text == "" || txtMK.Text == "" || txtNhaplaiMK.Text == "" || txtTen.Text == "" || txtSDT.Text == "" || txtEmail.Text == ""
+            if (txtTen.Text == "" || txtSDT.Text == "" || txtEmail.Text == ""
                 || txtDC.Text == "" || rbtnNam.Checked == false && rbtnNu.Checked == false)
             {
                 MessageBox.Show("Vui lòng nhập đầy đủ thông tin!");
@@ -30,23 +30,18 @@ namespace QuanLyThuVien
             using (SqlConnection conn = connect.GetConnection())
             {
                 conn.Open();
-                if (txtMK.Text.Trim() != txtNhaplaiMK.Text.Trim())
-                {
-                    MessageBox.Show("Nhập lại mật khẩu chưa khớp!");
-                    return;
-                }
                 using (SqlTransaction tran = conn.BeginTransaction())
                 {
                     try
                     {
                         //Kiểm tra tên đăng nhập đã tồn tại chưa
-                        string sql_Check = @"SELECT COUNT(*) FROM TaiKhoan WHERE TenDangNhap = @TenDangNhap";
+                        string sql_Check = @"SELECT COUNT(*) FROM DocGia WHERE SDT = @SDT";
                         using (SqlCommand cmdCheck = new SqlCommand(sql_Check, conn, tran))
                         {
-                            cmdCheck.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDN.Text.Trim();
+                            cmdCheck.Parameters.Add("@SDT", SqlDbType.VarChar, 50).Value = txtSDT.Text.Trim();
                             if (Convert.ToInt32(cmdCheck.ExecuteScalar()) > 0)
                             {
-                                MessageBox.Show("Tên đăng nhập đã tồn tại!");
+                                MessageBox.Show("Số điện thoại đã tồn tại!");
                                 return;
                             }
                         }
@@ -69,23 +64,6 @@ namespace QuanLyThuVien
                             cmd.Parameters.Add("@Email", SqlDbType.VarChar, 100).Value = txtEmail.Text;
                             maDG = Convert.ToInt32(cmd.ExecuteScalar());
 
-                        }
-                        //Account
-                        string sql_Acc = @"INSERT INTO TaiKhoan (TenDangNhap, MatKhau, VaiTro, MaDocGia)
-                                           VALUES 
-                                           (@TenDangNhap, @MatKhau, @VaiTro, @MaDocGia)";
-                        using (SqlCommand cmd = new SqlCommand(sql_Acc, conn, tran))
-                        {
-                            cmd.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDN.Text.Trim();
-                            cmd.Parameters.Add("@MatKhau", SqlDbType.VarChar, 100).Value = txtMK.Text.Trim();
-                            if(TaiKhoanDangNhap.VaiTro == "Admin")
-                                cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "Librarian";
-                            else
-                                cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "User";
-                            cmd.Parameters.AddWithValue("@MaDocGia", maDG);
-                            cmd.ExecuteNonQuery();
-                            tran.Commit();
-                            MessageBox.Show("Đăng ký thành công");
                         }
                     }
                     catch (Exception ex)
