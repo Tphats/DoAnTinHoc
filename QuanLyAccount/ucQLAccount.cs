@@ -26,8 +26,7 @@ namespace QuanLyThuVien
                 try
                 {
                     conn.Open();
-                    string sql = @"SELECT * FROM TaiKhoan tk
-                                  Left JOIN DocGia dg ON tk.MaDocGia = dg.MaDocGia";
+                    string sql = @"SELECT * FROM TaiKhoan tk";
                     SqlDataAdapter Adapter = new SqlDataAdapter(sql, conn);
                     DataTable dt = new DataTable();
                     Adapter.Fill(dt);
@@ -45,7 +44,6 @@ namespace QuanLyThuVien
         }
         private void ClearData()
         {
-            txtMaUser.Text = "";
             txtTenDangNhap.Text = "";
             txtMatKhau.Text = "";
             rBtnThuThu.Checked = false;
@@ -67,41 +65,6 @@ namespace QuanLyThuVien
                     try
                     {
                         int maTK = Convert.ToInt32(txtMaUser.Text);
-                        int? maDG = null;
-                        //Lấy mã DG
-                        string sql_LayMa = @"
-                        SELECT MaDocGia
-                        FROM TaiKhoan
-                        WHERE MaTK = @MaTK";
-                        using (SqlCommand cmd = new SqlCommand(sql_LayMa, conn, tran))
-                        {
-                            cmd.Parameters.Add("@MaTK", SqlDbType.Int).Value = maTK;
-
-                            object resultMa = cmd.ExecuteScalar();
-
-                            if (resultMa != DBNull.Value && resultMa != null)
-                            {
-                                maDG = Convert.ToInt32(resultMa);
-                            }
-                        }
-                        //Kiểm tra xem độc giả có lịch sử mượn sách hay không
-                        string sql_KiemTra = @"
-                                                SELECT COUNT(*)
-                                                FROM PhieuMuon
-                                                WHERE MaDocGia = @MaDocGia";
-
-                        using (SqlCommand cmd = new SqlCommand(sql_KiemTra, conn, tran))
-                        {
-                            cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = maDG.Value;
-
-                            int soPhieuMuon = Convert.ToInt32(cmd.ExecuteScalar());
-
-                            if (soPhieuMuon > 0)
-                            {
-                                throw new Exception(
-                                    "Độc giả đã có lịch sử mượn sách, không thể xóa!");
-                            }
-                        }
                         //Không được xóa Admin
                         string sql_KiemTraAdmin = @"
                         SELECT VaiTro
@@ -124,16 +87,6 @@ namespace QuanLyThuVien
                         using (SqlCommand cmd = new SqlCommand(sql_XoaTK, conn, tran))
                         {
                             cmd.Parameters.Add("@MaTK", SqlDbType.Int).Value = maTK;
-                            cmd.ExecuteNonQuery();
-                        }
-                        //Xóa info
-                        string sql_XoaDG = @"
-                            DELETE FROM DocGia
-                            WHERE MaDocGia = @MaDocGia";
-
-                        using (SqlCommand cmd = new SqlCommand(sql_XoaDG, conn, tran))
-                        {
-                            cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = maDG.Value;
                             cmd.ExecuteNonQuery();
                         }
                         //
@@ -212,37 +165,34 @@ namespace QuanLyThuVien
                 try
                 {
                     conn.Open();
-                    string sql = "select * from TaiKhoan where MaTK = @MaUser";
+                    string TenDangNhap=txtTimKiem.Text.Trim();
+                    string sqlkiemtra= @"select count(*) from TaiKhoan
+                                        where TenDangNhap = @TenDN ";
+                    using (SqlCommand cmd = new SqlCommand(sqlkiemtra,conn))
+                    {
+                        cmd.Parameters.AddWithValue("@TenDN", TenDangNhap);
+                        object kq = cmd.ExecuteScalar();
+                        if(kq != null && kq != DBNull.Value)
+                        {
+                            if(Convert.ToInt32(kq) == 0)
+                            {
+                                MessageBox.Show("Tên đăng nhập không tồn tại!");
+                                return;
+                            }   
+                        }    
+                    }    
+                    string sql = @"select * from TaiKhoan where TenDangNhap = @TenDN";
                     using (SqlCommand cmd = new SqlCommand(sql, conn))
                     {
-                        int maTK;
 
-                        if (!int.TryParse(txtTimKiem.Text.Trim(), out maTK))
-                        {
-                            MessageBox.Show("Mã tài khoản phải là số nguyên!");
-                            return;
-                        }
 
-                        cmd.Parameters.Add("@MaUser", SqlDbType.Int).Value = maTK;
-                        using(SqlDataReader reader = cmd.ExecuteReader())
-                        {
-                            if(reader.Read())
-                            {
-                            txtMaUser.Text = reader["MaTK"].ToString();
-                            txtTenDangNhap.Text = reader["TenDangNhap"].ToString();
-                            txtMatKhau.Text = reader["MatKhau"].ToString();
-                            if (reader["VaiTro"].ToString() == "Librarian")
-                                rBtnThuThu.Checked = true;
-                            else
-                                rBtnAdmin.Checked = true;
-
-                            }    
-                            else
-                                MessageBox.Show("Không tìm thấy tài khoản!");
-                        }
-
+                        cmd.Parameters.AddWithValue("@TenDN", TenDangNhap);
+                        SqlDataAdapter adapter= new SqlDataAdapter(cmd);
+                        DataTable dt = new DataTable();
+                        adapter.Fill(dt);
+                        dgvDsUser.DataSource = dt;
                     }
-                    }
+                }
                 catch (Exception ex)
                 {
                     MessageBox.Show("Lỗi: " + ex.Message);
@@ -257,9 +207,9 @@ namespace QuanLyThuVien
                 try
                 {
                     conn.Open();
-                    string sql_Acc = @"INSERT INTO TaiKhoan (TenDangNhap, MatKhau, VaiTro, MaDocGia)
+                    string sql_Acc = @"INSERT INTO TaiKhoan (TenDangNhap, MatKhau, VaiTro)
                                            VALUES 
-                                           (@TenDangNhap, @MatKhau, @VaiTro, @MaDocGia)";
+                                           (@TenDangNhap, @MatKhau, @VaiTro)";
                     using (SqlCommand cmd = new SqlCommand(sql_Acc, conn))
                     {
                         cmd.Parameters.Add("@TenDangNhap", SqlDbType.VarChar, 50).Value = txtTenDangNhap.Text.Trim();
@@ -273,7 +223,6 @@ namespace QuanLyThuVien
                             cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "Admin";
                         else
                             cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "Librarian";
-                        cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = DBNull.Value;
                         cmd.ExecuteNonQuery();
                         hienthidanhsach();
                     }

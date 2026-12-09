@@ -33,10 +33,11 @@ namespace QuanLyThuVien
             // 
             this.pnl_Content.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(248)))), ((int)(((byte)(253)))));
             this.pnl_Content.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_Content.Location = new System.Drawing.Point(0, 90);
+            this.pnl_Content.Location = new System.Drawing.Point(0, 73);
+            this.pnl_Content.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnl_Content.Name = "pnl_Content";
-            this.pnl_Content.Padding = new System.Windows.Forms.Padding(5);
-            this.pnl_Content.Size = new System.Drawing.Size(1056, 532);
+            this.pnl_Content.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl_Content.Size = new System.Drawing.Size(792, 432);
             this.pnl_Content.TabIndex = 1;
             // 
             // pnl_sidebar
@@ -49,9 +50,10 @@ namespace QuanLyThuVien
             this.pnl_sidebar.Controls.Add(this.btnNXB);
             this.pnl_sidebar.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnl_sidebar.Location = new System.Drawing.Point(0, 0);
+            this.pnl_sidebar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnl_sidebar.Name = "pnl_sidebar";
-            this.pnl_sidebar.Padding = new System.Windows.Forms.Padding(15, 5, 10, 5);
-            this.pnl_sidebar.Size = new System.Drawing.Size(1056, 90);
+            this.pnl_sidebar.Padding = new System.Windows.Forms.Padding(11, 4, 8, 4);
+            this.pnl_sidebar.Size = new System.Drawing.Size(792, 73);
             this.pnl_sidebar.TabIndex = 0;
             this.pnl_sidebar.WrapContents = false;
             // 
@@ -60,10 +62,10 @@ namespace QuanLyThuVien
             this.pnlHeading.BackColor = System.Drawing.Color.White;
             this.pnlHeading.Controls.Add(this.lblTitle);
             this.pnlHeading.Controls.Add(this.lblSubtitle);
-            this.pnlHeading.Location = new System.Drawing.Point(15, 5);
+            this.pnlHeading.Location = new System.Drawing.Point(11, 4);
             this.pnlHeading.Margin = new System.Windows.Forms.Padding(0);
             this.pnlHeading.Name = "pnlHeading";
-            this.pnlHeading.Size = new System.Drawing.Size(380, 80);
+            this.pnlHeading.Size = new System.Drawing.Size(285, 65);
             this.pnlHeading.TabIndex = 0;
             // 
             // lblTitle
@@ -71,7 +73,8 @@ namespace QuanLyThuVien
             this.lblTitle.AutoSize = true;
             this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
             this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
-            this.lblTitle.Location = new System.Drawing.Point(5, 5);
+            this.lblTitle.Location = new System.Drawing.Point(4, 4);
+            this.lblTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(190, 26);
             this.lblTitle.TabIndex = 0;
@@ -82,7 +85,8 @@ namespace QuanLyThuVien
             this.lblSubtitle.AutoSize = true;
             this.lblSubtitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.lblSubtitle.ForeColor = System.Drawing.Color.Gray;
-            this.lblSubtitle.Location = new System.Drawing.Point(7, 38);
+            this.lblSubtitle.Location = new System.Drawing.Point(5, 31);
+            this.lblSubtitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblSubtitle.Name = "lblSubtitle";
             this.lblSubtitle.Size = new System.Drawing.Size(254, 15);
             this.lblSubtitle.TabIndex = 1;
@@ -96,10 +100,10 @@ namespace QuanLyThuVien
             this.btnSach.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSach.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.btnSach.ForeColor = System.Drawing.Color.White;
-            this.btnSach.Location = new System.Drawing.Point(395, 26);
-            this.btnSach.Margin = new System.Windows.Forms.Padding(0, 21, 8, 0);
+            this.btnSach.Location = new System.Drawing.Point(296, 21);
+            this.btnSach.Margin = new System.Windows.Forms.Padding(0, 17, 6, 0);
             this.btnSach.Name = "btnSach";
-            this.btnSach.Size = new System.Drawing.Size(130, 48);
+            this.btnSach.Size = new System.Drawing.Size(98, 39);
             this.btnSach.TabIndex = 1;
             this.btnSach.Text = "SÁCH";
             this.btnSach.UseVisualStyleBackColor = false;
@@ -113,10 +117,10 @@ namespace QuanLyThuVien
             this.btnTheLoai.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnTheLoai.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.btnTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
-            this.btnTheLoai.Location = new System.Drawing.Point(533, 26);
-            this.btnTheLoai.Margin = new System.Windows.Forms.Padding(0, 21, 8, 0);
+            this.btnTheLoai.Location = new System.Drawing.Point(400, 21);
+            this.btnTheLoai.Margin = new System.Windows.Forms.Padding(0, 17, 6, 0);
             this.btnTheLoai.Name = "btnTheLoai";
-            this.btnTheLoai.Size = new System.Drawing.Size(130, 48);
+            this.btnTheLoai.Size = new System.Drawing.Size(98, 39);
             this.btnTheLoai.TabIndex = 2;
             this.btnTheLoai.Text = "THỂ LOẠI";
             this.btnTheLoai.UseVisualStyleBackColor = false;
@@ -130,10 +134,10 @@ namespace QuanLyThuVien
             this.btnTG.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnTG.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.btnTG.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
-            this.btnTG.Location = new System.Drawing.Point(671, 26);
-            this.btnTG.Margin = new System.Windows.Forms.Padding(0, 21, 8, 0);
+            this.btnTG.Location = new System.Drawing.Point(504, 21);
+            this.btnTG.Margin = new System.Windows.Forms.Padding(0, 17, 6, 0);
             this.btnTG.Name = "btnTG";
-            this.btnTG.Size = new System.Drawing.Size(130, 48);
+            this.btnTG.Size = new System.Drawing.Size(98, 39);
             this.btnTG.TabIndex = 3;
             this.btnTG.Text = "TÁC GIẢ";
             this.btnTG.UseVisualStyleBackColor = false;
@@ -147,10 +151,10 @@ namespace QuanLyThuVien
             this.btnNXB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnNXB.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.btnNXB.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
-            this.btnNXB.Location = new System.Drawing.Point(809, 26);
-            this.btnNXB.Margin = new System.Windows.Forms.Padding(0, 21, 0, 0);
+            this.btnNXB.Location = new System.Drawing.Point(608, 21);
+            this.btnNXB.Margin = new System.Windows.Forms.Padding(0, 17, 0, 0);
             this.btnNXB.Name = "btnNXB";
-            this.btnNXB.Size = new System.Drawing.Size(130, 48);
+            this.btnNXB.Size = new System.Drawing.Size(134, 39);
             this.btnNXB.TabIndex = 4;
             this.btnNXB.Text = "NHÀ XUẤT BẢN";
             this.btnNXB.UseVisualStyleBackColor = false;
@@ -158,14 +162,15 @@ namespace QuanLyThuVien
             // 
             // ucQLSach_Chung
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(248)))), ((int)(((byte)(253)))));
             this.Controls.Add(this.pnl_Content);
             this.Controls.Add(this.pnl_sidebar);
-            this.MinimumSize = new System.Drawing.Size(1025, 622);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.MinimumSize = new System.Drawing.Size(769, 505);
             this.Name = "ucQLSach_Chung";
-            this.Size = new System.Drawing.Size(1056, 622);
+            this.Size = new System.Drawing.Size(792, 505);
             this.pnl_sidebar.ResumeLayout(false);
             this.pnlHeading.ResumeLayout(false);
             this.pnlHeading.PerformLayout();

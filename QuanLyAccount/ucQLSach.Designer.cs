@@ -68,25 +68,27 @@
             // 
             // dtpNamXB
             // 
+            this.dtpNamXB.CustomFormat = "yyyy";
             this.dtpNamXB.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
-            this.dtpNamXB.Location = new System.Drawing.Point(365, 27);
+            this.dtpNamXB.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpNamXB.Location = new System.Drawing.Point(445, 29);
             this.dtpNamXB.Name = "dtpNamXB";
-            this.dtpNamXB.Size = new System.Drawing.Size(215, 23);
+            this.dtpNamXB.Size = new System.Drawing.Size(221, 23);
             this.dtpNamXB.TabIndex = 16;
             // 
             // txtSoLuong
             // 
             this.txtSoLuong.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
-            this.txtSoLuong.Location = new System.Drawing.Point(365, 95);
+            this.txtSoLuong.Location = new System.Drawing.Point(445, 97);
             this.txtSoLuong.Name = "txtSoLuong";
-            this.txtSoLuong.Size = new System.Drawing.Size(139, 23);
+            this.txtSoLuong.Size = new System.Drawing.Size(221, 23);
             this.txtSoLuong.TabIndex = 15;
             // 
             // label9
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label9.Location = new System.Drawing.Point(259, 96);
+            this.label9.Location = new System.Drawing.Point(339, 98);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(87, 15);
             this.label9.TabIndex = 9;
@@ -97,7 +99,7 @@
             this.txtTenSach.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
             this.txtTenSach.Location = new System.Drawing.Point(79, 59);
             this.txtTenSach.Name = "txtTenSach";
-            this.txtTenSach.Size = new System.Drawing.Size(144, 23);
+            this.txtTenSach.Size = new System.Drawing.Size(237, 23);
             this.txtTenSach.TabIndex = 8;
             // 
             // txtMaSach
@@ -105,14 +107,15 @@
             this.txtMaSach.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
             this.txtMaSach.Location = new System.Drawing.Point(79, 26);
             this.txtMaSach.Name = "txtMaSach";
-            this.txtMaSach.Size = new System.Drawing.Size(144, 23);
+            this.txtMaSach.ReadOnly = true;
+            this.txtMaSach.Size = new System.Drawing.Size(237, 23);
             this.txtMaSach.TabIndex = 7;
             // 
             // label8
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label8.Location = new System.Drawing.Point(291, 63);
+            this.label8.Location = new System.Drawing.Point(371, 65);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(51, 15);
             this.label8.TabIndex = 6;
@@ -122,7 +125,7 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label7.Location = new System.Drawing.Point(259, 32);
+            this.label7.Location = new System.Drawing.Point(339, 34);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(83, 15);
             this.label7.TabIndex = 3;
@@ -132,7 +135,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label6.Location = new System.Drawing.Point(-4, 124);
+            this.label6.Location = new System.Drawing.Point(0, 136);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(79, 15);
             this.label6.TabIndex = 5;
@@ -165,7 +168,7 @@
             this.bntSua.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntSua.ForeColor = System.Drawing.Color.White;
             this.bntSua.Image = ((System.Drawing.Image)(resources.GetObject("bntSua.Image")));
-            this.bntSua.Location = new System.Drawing.Point(597, 45);
+            this.bntSua.Location = new System.Drawing.Point(718, 47);
             this.bntSua.Name = "bntSua";
             this.bntSua.Size = new System.Drawing.Size(88, 39);
             this.bntSua.TabIndex = 22;
@@ -181,7 +184,7 @@
             this.bntLamMoi.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntLamMoi.ForeColor = System.Drawing.SystemColors.Control;
             this.bntLamMoi.Image = global::QuanLyThuVien.Properties.Resources.icon_xemdanhsach;
-            this.bntLamMoi.Location = new System.Drawing.Point(695, 90);
+            this.bntLamMoi.Location = new System.Drawing.Point(816, 92);
             this.bntLamMoi.Name = "bntLamMoi";
             this.bntLamMoi.Size = new System.Drawing.Size(96, 69);
             this.bntLamMoi.TabIndex = 21;
@@ -197,7 +200,7 @@
             this.bntThoat.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThoat.ForeColor = System.Drawing.Color.Black;
             this.bntThoat.Image = ((System.Drawing.Image)(resources.GetObject("bntThoat.Image")));
-            this.bntThoat.Location = new System.Drawing.Point(695, 45);
+            this.bntThoat.Location = new System.Drawing.Point(816, 47);
             this.bntThoat.Name = "bntThoat";
             this.bntThoat.Size = new System.Drawing.Size(90, 40);
             this.bntThoat.TabIndex = 19;
@@ -208,12 +211,15 @@
             // 
             // groupBox3
             // 
+            this.groupBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.groupBox3.BackColor = System.Drawing.Color.White;
             this.groupBox3.Controls.Add(this.dgvSach);
             this.groupBox3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            this.groupBox3.Location = new System.Drawing.Point(3, 235);
+            this.groupBox3.Location = new System.Drawing.Point(3, 251);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(789, 211);
+            this.groupBox3.Size = new System.Drawing.Size(946, 195);
             this.groupBox3.TabIndex = 20;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "DANH SÁCH SÁCH";
@@ -253,7 +259,7 @@
             this.dgvSach.RowHeadersVisible = false;
             this.dgvSach.RowHeadersWidth = 51;
             this.dgvSach.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvSach.Size = new System.Drawing.Size(792, 185);
+            this.dgvSach.Size = new System.Drawing.Size(949, 169);
             this.dgvSach.TabIndex = 7;
             this.dgvSach.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvSach_CellClick);
             // 
@@ -264,7 +270,7 @@
             this.bntThem.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThem.ForeColor = System.Drawing.Color.White;
             this.bntThem.Image = ((System.Drawing.Image)(resources.GetObject("bntThem.Image")));
-            this.bntThem.Location = new System.Drawing.Point(595, 0);
+            this.bntThem.Location = new System.Drawing.Point(716, 2);
             this.bntThem.Name = "bntThem";
             this.bntThem.Size = new System.Drawing.Size(90, 39);
             this.bntThem.TabIndex = 16;
@@ -290,7 +296,7 @@
             this.bntTim.Font = new System.Drawing.Font("Segoe UI Semibold", 9.5F);
             this.bntTim.ForeColor = System.Drawing.Color.White;
             this.bntTim.Image = ((System.Drawing.Image)(resources.GetObject("bntTim.Image")));
-            this.bntTim.Location = new System.Drawing.Point(597, 88);
+            this.bntTim.Location = new System.Drawing.Point(718, 90);
             this.bntTim.Name = "bntTim";
             this.bntTim.Size = new System.Drawing.Size(88, 68);
             this.bntTim.TabIndex = 7;
@@ -306,7 +312,7 @@
             this.bntXoa.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntXoa.ForeColor = System.Drawing.Color.White;
             this.bntXoa.Image = ((System.Drawing.Image)(resources.GetObject("bntXoa.Image")));
-            this.bntXoa.Location = new System.Drawing.Point(695, 0);
+            this.bntXoa.Location = new System.Drawing.Point(816, 2);
             this.bntXoa.Name = "bntXoa";
             this.bntXoa.Size = new System.Drawing.Size(90, 39);
             this.bntXoa.TabIndex = 17;
@@ -340,10 +346,11 @@
             this.groupBox1.Controls.Add(this.label5);
             this.groupBox1.Controls.Add(this.label4);
             this.groupBox1.Controls.Add(this.label3);
+            this.groupBox1.Dock = System.Windows.Forms.DockStyle.Top;
             this.groupBox1.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            this.groupBox1.Location = new System.Drawing.Point(1, 73);
+            this.groupBox1.Location = new System.Drawing.Point(0, 66);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(791, 157);
+            this.groupBox1.Size = new System.Drawing.Size(949, 163);
             this.groupBox1.TabIndex = 15;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Thông Tin Sách";
@@ -351,19 +358,19 @@
             // cmbTheLoai
             // 
             this.cmbTheLoai.FormattingEnabled = true;
-            this.cmbTheLoai.Location = new System.Drawing.Point(365, 58);
+            this.cmbTheLoai.Location = new System.Drawing.Point(445, 60);
             this.cmbTheLoai.Margin = new System.Windows.Forms.Padding(2);
             this.cmbTheLoai.Name = "cmbTheLoai";
-            this.cmbTheLoai.Size = new System.Drawing.Size(139, 28);
+            this.cmbTheLoai.Size = new System.Drawing.Size(221, 28);
             this.cmbTheLoai.TabIndex = 27;
             // 
             // cmbNXB
             // 
             this.cmbNXB.FormattingEnabled = true;
-            this.cmbNXB.Location = new System.Drawing.Point(79, 123);
+            this.cmbNXB.Location = new System.Drawing.Point(79, 128);
             this.cmbNXB.Margin = new System.Windows.Forms.Padding(2);
             this.cmbNXB.Name = "cmbNXB";
-            this.cmbNXB.Size = new System.Drawing.Size(144, 28);
+            this.cmbNXB.Size = new System.Drawing.Size(237, 28);
             this.cmbNXB.TabIndex = 26;
             // 
             // cmbTacGia
@@ -372,13 +379,13 @@
             this.cmbTacGia.Location = new System.Drawing.Point(79, 92);
             this.cmbTacGia.Margin = new System.Windows.Forms.Padding(2);
             this.cmbTacGia.Name = "cmbTacGia";
-            this.cmbTacGia.Size = new System.Drawing.Size(144, 28);
+            this.cmbTacGia.Size = new System.Drawing.Size(237, 28);
             this.cmbTacGia.TabIndex = 25;
             // 
             // txtTimKiem
             // 
             this.txtTimKiem.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
-            this.txtTimKiem.Location = new System.Drawing.Point(365, 126);
+            this.txtTimKiem.Location = new System.Drawing.Point(445, 128);
             this.txtTimKiem.Name = "txtTimKiem";
             this.txtTimKiem.Size = new System.Drawing.Size(221, 23);
             this.txtTimKiem.TabIndex = 24;
@@ -388,7 +395,7 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label10.Location = new System.Drawing.Point(289, 130);
+            this.label10.Location = new System.Drawing.Point(369, 132);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(59, 15);
             this.label10.TabIndex = 23;
@@ -425,7 +432,7 @@
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(792, 66);
+            this.panel1.Size = new System.Drawing.Size(949, 66);
             this.panel1.TabIndex = 14;
             // 
             // ucQLSach
@@ -436,7 +443,7 @@
             this.Controls.Add(this.groupBox3);
             this.Controls.Add(this.panel1);
             this.Name = "ucQLSach";
-            this.Size = new System.Drawing.Size(792, 446);
+            this.Size = new System.Drawing.Size(949, 446);
             this.groupBox3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvSach)).EndInit();
             this.groupBox1.ResumeLayout(false);

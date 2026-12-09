@@ -85,7 +85,17 @@ namespace QuanLyThuVien
     object sender,
     DataGridViewCellEventArgs e)
         {
+            if (e.RowIndex < 0)
+                return;
 
+            DataGridViewRow row =
+                dgvTheLoai.Rows[e.RowIndex];
+
+            txtMaTheLoai.Text =
+                row.Cells["MaTheLoai"].Value.ToString();
+
+            txtTenTheLoai.Text =
+                row.Cells["TenTheLoai"].Value.ToString();
         }
         private void btnSua_Click(object sender, EventArgs e)
         {

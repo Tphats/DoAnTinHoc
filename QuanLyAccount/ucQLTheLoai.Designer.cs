@@ -129,6 +129,9 @@
             // 
             // groupBox3
             // 
+            this.groupBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.groupBox3.BackColor = System.Drawing.Color.White;
             this.groupBox3.Controls.Add(this.dgvTheLoai);
             this.groupBox3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
@@ -148,7 +151,7 @@
             this.groupBox1.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.groupBox1.Location = new System.Drawing.Point(0, 12);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(424, 105);
+            this.groupBox1.Size = new System.Drawing.Size(497, 105);
             this.groupBox1.TabIndex = 32;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Thông Tin Thể Loại";
@@ -157,14 +160,15 @@
             // 
             this.txtTenTheLoai.Location = new System.Drawing.Point(142, 64);
             this.txtTenTheLoai.Name = "txtTenTheLoai";
-            this.txtTenTheLoai.Size = new System.Drawing.Size(127, 25);
+            this.txtTenTheLoai.Size = new System.Drawing.Size(355, 25);
             this.txtTenTheLoai.TabIndex = 3;
             // 
             // txtMaTheLoai
             // 
             this.txtMaTheLoai.Location = new System.Drawing.Point(142, 23);
             this.txtMaTheLoai.Name = "txtMaTheLoai";
-            this.txtMaTheLoai.Size = new System.Drawing.Size(127, 25);
+            this.txtMaTheLoai.ReadOnly = true;
+            this.txtMaTheLoai.Size = new System.Drawing.Size(355, 25);
             this.txtMaTheLoai.TabIndex = 2;
             // 
             // label4
@@ -192,9 +196,9 @@
             this.bntThoat.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThoat.ForeColor = System.Drawing.Color.Black;
             this.bntThoat.Image = ((System.Drawing.Image)(resources.GetObject("bntThoat.Image")));
-            this.bntThoat.Location = new System.Drawing.Point(665, 71);
+            this.bntThoat.Location = new System.Drawing.Point(665, 66);
             this.bntThoat.Name = "bntThoat";
-            this.bntThoat.Size = new System.Drawing.Size(87, 32);
+            this.bntThoat.Size = new System.Drawing.Size(87, 51);
             this.bntThoat.TabIndex = 36;
             this.bntThoat.Text = "Thoát";
             this.bntThoat.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -208,9 +212,9 @@
             this.bntSua.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntSua.ForeColor = System.Drawing.Color.White;
             this.bntSua.Image = ((System.Drawing.Image)(resources.GetObject("bntSua.Image")));
-            this.bntSua.Location = new System.Drawing.Point(662, 27);
+            this.bntSua.Location = new System.Drawing.Point(662, 6);
             this.bntSua.Name = "bntSua";
-            this.bntSua.Size = new System.Drawing.Size(90, 32);
+            this.bntSua.Size = new System.Drawing.Size(90, 54);
             this.bntSua.TabIndex = 35;
             this.bntSua.Text = " Sửa";
             this.bntSua.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -224,9 +228,9 @@
             this.bntXoa.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntXoa.ForeColor = System.Drawing.Color.White;
             this.bntXoa.Image = ((System.Drawing.Image)(resources.GetObject("bntXoa.Image")));
-            this.bntXoa.Location = new System.Drawing.Point(544, 71);
+            this.bntXoa.Location = new System.Drawing.Point(544, 66);
             this.bntXoa.Name = "bntXoa";
-            this.bntXoa.Size = new System.Drawing.Size(87, 32);
+            this.bntXoa.Size = new System.Drawing.Size(87, 51);
             this.bntXoa.TabIndex = 34;
             this.bntXoa.Text = "Xóa";
             this.bntXoa.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -240,9 +244,9 @@
             this.bntThem.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThem.ForeColor = System.Drawing.Color.White;
             this.bntThem.Image = ((System.Drawing.Image)(resources.GetObject("bntThem.Image")));
-            this.bntThem.Location = new System.Drawing.Point(544, 27);
+            this.bntThem.Location = new System.Drawing.Point(544, 6);
             this.bntThem.Name = "bntThem";
-            this.bntThem.Size = new System.Drawing.Size(83, 32);
+            this.bntThem.Size = new System.Drawing.Size(83, 54);
             this.bntThem.TabIndex = 33;
             this.bntThem.Text = "Thêm";
             this.bntThem.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -257,7 +261,8 @@
             this.panel2.Controls.Add(this.bntXoa);
             this.panel2.Controls.Add(this.bntThoat);
             this.panel2.Controls.Add(this.bntSua);
-            this.panel2.Location = new System.Drawing.Point(0, 83);
+            this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel2.Location = new System.Drawing.Point(0, 79);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(792, 129);
             this.panel2.TabIndex = 38;

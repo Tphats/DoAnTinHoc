@@ -17,6 +17,16 @@ namespace QuanLyThuVien
         public FrmAdmin()
         {
             InitializeComponent();
+            HienThiTrangChu();
+        }
+        private void HienThiTrangChu()
+        {
+            DoiTrangThaiButton(btnTrangChu);
+            HienthiUserControl(new ucTrangchu());
+        }
+        private void btnTrangChu_Click(object sender, EventArgs e)
+        {
+            HienThiTrangChu();
         }
         public void HienthiUserControl(UserControl uc)
         {
@@ -38,7 +48,7 @@ namespace QuanLyThuVien
         }
         private void btnQLAccount_Click(object sender, EventArgs e)
         {
-            //DoiTrangThaiButton(btnQLAccount);
+            DoiTrangThaiButton(btnQLAccount);
             HienthiUserControl(new ucQLAccount());
         }
         private void btnqlsach_Click(object sender, EventArgs e)
@@ -70,6 +80,18 @@ namespace QuanLyThuVien
         private void itemInfo_Click(object sender, EventArgs e)
         {
            
+        }
+
+        private void btnQLPhieuMuon_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnQLPhieuMuon);
+            HienthiUserControl(new ucQLPhieu_Chung());
+        }
+
+        private void btnQuaHan_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnQuaHan);
+            HienthiUserControl(new ucDSQuaHan());
         }
     }
 }

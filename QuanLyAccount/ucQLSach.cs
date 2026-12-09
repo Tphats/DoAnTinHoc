@@ -138,7 +138,7 @@ INNER JOIN TheLoai tl
 
                     cmd.Parameters.AddWithValue(
                         "@NamXuatBan",
-                        dtpNamXB.Value.Date
+                        dtpNamXB.Value.Year
                     );
 
                     cmd.Parameters.AddWithValue(
