@@ -33,18 +33,19 @@
             this.pnl_Main = new System.Windows.Forms.Panel();
             this.pnl_Content = new System.Windows.Forms.Panel();
             this.Pnl_Sidebar = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnTrangChu = new System.Windows.Forms.Button();
             this.btnQLAccount = new System.Windows.Forms.Button();
             this.btn_qlsach = new System.Windows.Forms.Button();
+            this.btnQLPhieuMuon = new System.Windows.Forms.Button();
+            this.btnQuaHan = new System.Windows.Forms.Button();
             this.pnl_Top = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label3 = new System.Windows.Forms.Label();
             this.btn_TaiKhoan = new System.Windows.Forms.Button();
             this.cmsTaiKhoan = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.itemInfo = new System.Windows.Forms.ToolStripMenuItem();
             this.itemDoiMK = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.itemDangXuat = new System.Windows.Forms.ToolStripMenuItem();
-            this.btnQLPhieuMuon = new System.Windows.Forms.Button();
             this.pnl_Main.SuspendLayout();
             this.Pnl_Sidebar.SuspendLayout();
             this.pnl_Top.SuspendLayout();
@@ -75,14 +76,37 @@
             // Pnl_Sidebar
             // 
             this.Pnl_Sidebar.BackColor = System.Drawing.SystemColors.HighlightText;
+            this.Pnl_Sidebar.Controls.Add(this.btnTrangChu);
             this.Pnl_Sidebar.Controls.Add(this.btnQLAccount);
             this.Pnl_Sidebar.Controls.Add(this.btn_qlsach);
             this.Pnl_Sidebar.Controls.Add(this.btnQLPhieuMuon);
+            this.Pnl_Sidebar.Controls.Add(this.btnQuaHan);
             this.Pnl_Sidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.Pnl_Sidebar.Location = new System.Drawing.Point(0, 76);
             this.Pnl_Sidebar.Name = "Pnl_Sidebar";
             this.Pnl_Sidebar.Size = new System.Drawing.Size(254, 514);
             this.Pnl_Sidebar.TabIndex = 6;
+            // 
+            // btnTrangChu
+            // 
+            this.btnTrangChu.BackColor = System.Drawing.Color.AliceBlue;
+            this.btnTrangChu.FlatAppearance.BorderColor = System.Drawing.Color.White;
+            this.btnTrangChu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTrangChu.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnTrangChu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
+            this.btnTrangChu.Image = ((System.Drawing.Image)(resources.GetObject("btnTrangChu.Image")));
+            this.btnTrangChu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTrangChu.Location = new System.Drawing.Point(0, 0);
+            this.btnTrangChu.Margin = new System.Windows.Forms.Padding(0);
+            this.btnTrangChu.Name = "btnTrangChu";
+            this.btnTrangChu.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
+            this.btnTrangChu.Size = new System.Drawing.Size(254, 47);
+            this.btnTrangChu.TabIndex = 14;
+            this.btnTrangChu.Text = "Trang chủ";
+            this.btnTrangChu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTrangChu.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnTrangChu.UseVisualStyleBackColor = false;
+            this.btnTrangChu.Click += new System.EventHandler(this.btnTrangChu_Click);
             // 
             // btnQLAccount
             // 
@@ -94,7 +118,7 @@
             this.btnQLAccount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btnQLAccount.Image = ((System.Drawing.Image)(resources.GetObject("btnQLAccount.Image")));
             this.btnQLAccount.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnQLAccount.Location = new System.Drawing.Point(0, 0);
+            this.btnQLAccount.Location = new System.Drawing.Point(0, 47);
             this.btnQLAccount.Margin = new System.Windows.Forms.Padding(0);
             this.btnQLAccount.Name = "btnQLAccount";
             this.btnQLAccount.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -115,7 +139,7 @@
             this.btn_qlsach.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
             this.btn_qlsach.Image = ((System.Drawing.Image)(resources.GetObject("btn_qlsach.Image")));
             this.btn_qlsach.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btn_qlsach.Location = new System.Drawing.Point(0, 47);
+            this.btn_qlsach.Location = new System.Drawing.Point(0, 94);
             this.btn_qlsach.Margin = new System.Windows.Forms.Padding(0);
             this.btn_qlsach.Name = "btn_qlsach";
             this.btn_qlsach.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -126,6 +150,50 @@
             this.btn_qlsach.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btn_qlsach.UseVisualStyleBackColor = false;
             this.btn_qlsach.Click += new System.EventHandler(this.btnqlsach_Click);
+            // 
+            // btnQLPhieuMuon
+            // 
+            this.btnQLPhieuMuon.BackColor = System.Drawing.Color.AliceBlue;
+            this.btnQLPhieuMuon.FlatAppearance.BorderSize = 0;
+            this.btnQLPhieuMuon.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
+            this.btnQLPhieuMuon.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnQLPhieuMuon.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnQLPhieuMuon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
+            this.btnQLPhieuMuon.Image = ((System.Drawing.Image)(resources.GetObject("btnQLPhieuMuon.Image")));
+            this.btnQLPhieuMuon.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnQLPhieuMuon.Location = new System.Drawing.Point(0, 141);
+            this.btnQLPhieuMuon.Margin = new System.Windows.Forms.Padding(0, 0, 0, 5);
+            this.btnQLPhieuMuon.Name = "btnQLPhieuMuon";
+            this.btnQLPhieuMuon.Padding = new System.Windows.Forms.Padding(18, 0, 0, 0);
+            this.btnQLPhieuMuon.Size = new System.Drawing.Size(250, 52);
+            this.btnQLPhieuMuon.TabIndex = 12;
+            this.btnQLPhieuMuon.Text = "Quản lý Phiếu Mượn/Trả";
+            this.btnQLPhieuMuon.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnQLPhieuMuon.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnQLPhieuMuon.UseVisualStyleBackColor = false;
+            this.btnQLPhieuMuon.Click += new System.EventHandler(this.btnQLPhieuMuon_Click);
+            // 
+            // btnQuaHan
+            // 
+            this.btnQuaHan.BackColor = System.Drawing.Color.AliceBlue;
+            this.btnQuaHan.FlatAppearance.BorderSize = 0;
+            this.btnQuaHan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
+            this.btnQuaHan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnQuaHan.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnQuaHan.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
+            this.btnQuaHan.Image = ((System.Drawing.Image)(resources.GetObject("btnQuaHan.Image")));
+            this.btnQuaHan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnQuaHan.Location = new System.Drawing.Point(0, 198);
+            this.btnQuaHan.Margin = new System.Windows.Forms.Padding(0, 0, 0, 5);
+            this.btnQuaHan.Name = "btnQuaHan";
+            this.btnQuaHan.Padding = new System.Windows.Forms.Padding(18, 0, 0, 0);
+            this.btnQuaHan.Size = new System.Drawing.Size(250, 52);
+            this.btnQuaHan.TabIndex = 13;
+            this.btnQuaHan.Text = "Quản lý Quá hạn";
+            this.btnQuaHan.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnQuaHan.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnQuaHan.UseVisualStyleBackColor = false;
+            this.btnQuaHan.Click += new System.EventHandler(this.btnQuaHan_Click);
             // 
             // pnl_Top
             // 
@@ -188,66 +256,34 @@
             this.cmsTaiKhoan.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmsTaiKhoan.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.cmsTaiKhoan.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.itemInfo,
             this.itemDoiMK,
             this.toolStripSeparator1,
             this.itemDangXuat});
             this.cmsTaiKhoan.Name = "cmsTaiKhoan";
-            this.cmsTaiKhoan.Size = new System.Drawing.Size(190, 124);
-            // 
-            // itemInfo
-            // 
-            this.itemInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
-            this.itemInfo.Name = "itemInfo";
-            this.itemInfo.Padding = new System.Windows.Forms.Padding(8);
-            this.itemInfo.Size = new System.Drawing.Size(205, 38);
-            this.itemInfo.Text = "Thông tin cá nhân";
-            this.itemInfo.Click += new System.EventHandler(this.itemInfo_Click);
+            this.cmsTaiKhoan.Size = new System.Drawing.Size(162, 86);
             // 
             // itemDoiMK
             // 
             this.itemDoiMK.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
             this.itemDoiMK.Name = "itemDoiMK";
             this.itemDoiMK.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDoiMK.Size = new System.Drawing.Size(205, 38);
+            this.itemDoiMK.Size = new System.Drawing.Size(177, 38);
             this.itemDoiMK.Text = "Đổi mật khẩu";
             this.itemDoiMK.Click += new System.EventHandler(this.itemDoiMK_Click);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(186, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(158, 6);
             // 
             // itemDangXuat
             // 
             this.itemDangXuat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(57)))), ((int)(((byte)(43)))));
             this.itemDangXuat.Name = "itemDangXuat";
             this.itemDangXuat.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDangXuat.Size = new System.Drawing.Size(205, 38);
+            this.itemDangXuat.Size = new System.Drawing.Size(177, 38);
             this.itemDangXuat.Text = "Đăng xuất";
             this.itemDangXuat.Click += new System.EventHandler(this.itemDangXuat_Click);
-            // 
-            // btnQLPhieuMuon
-            // 
-            this.btnQLPhieuMuon.BackColor = System.Drawing.Color.AliceBlue;
-            this.btnQLPhieuMuon.FlatAppearance.BorderSize = 0;
-            this.btnQLPhieuMuon.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
-            this.btnQLPhieuMuon.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnQLPhieuMuon.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.btnQLPhieuMuon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
-            this.btnQLPhieuMuon.Image = ((System.Drawing.Image)(resources.GetObject("btnQLPhieuMuon.Image")));
-            this.btnQLPhieuMuon.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnQLPhieuMuon.Location = new System.Drawing.Point(0, 94);
-            this.btnQLPhieuMuon.Margin = new System.Windows.Forms.Padding(0, 0, 0, 5);
-            this.btnQLPhieuMuon.Name = "btnQLPhieuMuon";
-            this.btnQLPhieuMuon.Padding = new System.Windows.Forms.Padding(18, 0, 0, 0);
-            this.btnQLPhieuMuon.Size = new System.Drawing.Size(250, 52);
-            this.btnQLPhieuMuon.TabIndex = 12;
-            this.btnQLPhieuMuon.Text = "  Quản lý Phiếu Mượn/Trả";
-            this.btnQLPhieuMuon.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnQLPhieuMuon.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnQLPhieuMuon.UseVisualStyleBackColor = false;
-            this.btnQLPhieuMuon.Click += new System.EventHandler(this.btnQLPhieuMuon_Click);
             // 
             // FrmAdmin
             // 
@@ -273,16 +309,18 @@
         private System.Windows.Forms.Panel pnl_Content;
         private System.Windows.Forms.FlowLayoutPanel Pnl_Sidebar;
         private System.Windows.Forms.Button btnQLAccount;
+        private System.Windows.Forms.Button btnTrangChu;
         private System.Windows.Forms.Button btn_qlsach;
         private System.Windows.Forms.Panel pnl_Top;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Button btn_TaiKhoan;
         private System.Windows.Forms.ContextMenuStrip cmsTaiKhoan;
-        private System.Windows.Forms.ToolStripMenuItem itemInfo;
         private System.Windows.Forms.ToolStripMenuItem itemDoiMK;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
         private System.Windows.Forms.ToolStripMenuItem itemDangXuat;
         private System.Windows.Forms.Button btnQLPhieuMuon;
+        private System.Windows.Forms.Button btnQuaHan;
     }
 }
+

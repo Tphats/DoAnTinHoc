@@ -33,7 +33,6 @@ namespace QuanLyThuVien
             this.label3 = new System.Windows.Forms.Label();
             this.btn_TaiKhoan = new System.Windows.Forms.Button();
             this.cmsTaiKhoan = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.itemInfo = new System.Windows.Forms.ToolStripMenuItem();
             this.itemDoiMK = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.itemDangXuat = new System.Windows.Forms.ToolStripMenuItem();
@@ -248,7 +247,7 @@ namespace QuanLyThuVien
             this.label3.ForeColor = System.Drawing.Color.White;
             this.label3.Location = new System.Drawing.Point(272, 15);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(409, 52);
+            this.label3.Size = new System.Drawing.Size(327, 42);
             this.label3.TabIndex = 12;
             this.label3.Text = "GIAO DIỆN THỦ THƯ";
             // 
@@ -276,42 +275,32 @@ namespace QuanLyThuVien
             this.cmsTaiKhoan.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmsTaiKhoan.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.cmsTaiKhoan.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.itemInfo,
             this.itemDoiMK,
             this.toolStripSeparator1,
             this.itemDangXuat});
             this.cmsTaiKhoan.Name = "cmsTaiKhoan";
-            this.cmsTaiKhoan.Size = new System.Drawing.Size(221, 136);
-            // 
-            // itemInfo
-            // 
-            this.itemInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
-            this.itemInfo.Name = "itemInfo";
-            this.itemInfo.Padding = new System.Windows.Forms.Padding(8);
-            this.itemInfo.Size = new System.Drawing.Size(236, 42);
-            this.itemInfo.Text = "Thông tin cá nhân";
-            this.itemInfo.Click += new System.EventHandler(this.itemInfo_Click);
+            this.cmsTaiKhoan.Size = new System.Drawing.Size(162, 86);
             // 
             // itemDoiMK
             // 
             this.itemDoiMK.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
             this.itemDoiMK.Name = "itemDoiMK";
             this.itemDoiMK.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDoiMK.Size = new System.Drawing.Size(236, 42);
+            this.itemDoiMK.Size = new System.Drawing.Size(177, 38);
             this.itemDoiMK.Text = "Đổi mật khẩu";
             this.itemDoiMK.Click += new System.EventHandler(this.itemDoiMK_Click);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(217, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(158, 6);
             // 
             // itemDangXuat
             // 
             this.itemDangXuat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(57)))), ((int)(((byte)(43)))));
             this.itemDangXuat.Name = "itemDangXuat";
             this.itemDangXuat.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDangXuat.Size = new System.Drawing.Size(236, 42);
+            this.itemDangXuat.Size = new System.Drawing.Size(177, 38);
             this.itemDangXuat.Text = "Đăng xuất";
             this.itemDangXuat.Click += new System.EventHandler(this.itemDangXuat_Click);
             // 
@@ -350,7 +339,6 @@ namespace QuanLyThuVien
         private System.Windows.Forms.Panel pnl_Content;
         private System.Windows.Forms.Button btnLapPhieu;
         private System.Windows.Forms.ContextMenuStrip cmsTaiKhoan;
-        private System.Windows.Forms.ToolStripMenuItem itemInfo;
         private System.Windows.Forms.ToolStripMenuItem itemDoiMK;
         private System.Windows.Forms.ToolStripMenuItem itemDangXuat;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
