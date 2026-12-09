@@ -29,9 +29,9 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucTacGia));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
@@ -95,9 +95,9 @@
             this.bntThem.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThem.ForeColor = System.Drawing.Color.White;
             this.bntThem.Image = ((System.Drawing.Image)(resources.GetObject("bntThem.Image")));
-            this.bntThem.Location = new System.Drawing.Point(536, 16);
+            this.bntThem.Location = new System.Drawing.Point(558, 6);
             this.bntThem.Name = "bntThem";
-            this.bntThem.Size = new System.Drawing.Size(83, 35);
+            this.bntThem.Size = new System.Drawing.Size(83, 54);
             this.bntThem.TabIndex = 3;
             this.bntThem.Text = "Thêm";
             this.bntThem.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -111,9 +111,9 @@
             this.bntXoa.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntXoa.ForeColor = System.Drawing.Color.White;
             this.bntXoa.Image = ((System.Drawing.Image)(resources.GetObject("bntXoa.Image")));
-            this.bntXoa.Location = new System.Drawing.Point(536, 69);
+            this.bntXoa.Location = new System.Drawing.Point(558, 75);
             this.bntXoa.Name = "bntXoa";
-            this.bntXoa.Size = new System.Drawing.Size(87, 35);
+            this.bntXoa.Size = new System.Drawing.Size(87, 52);
             this.bntXoa.TabIndex = 4;
             this.bntXoa.Text = "Xóa";
             this.bntXoa.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -127,9 +127,9 @@
             this.bntSua.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntSua.ForeColor = System.Drawing.Color.White;
             this.bntSua.Image = ((System.Drawing.Image)(resources.GetObject("bntSua.Image")));
-            this.bntSua.Location = new System.Drawing.Point(651, 16);
+            this.bntSua.Location = new System.Drawing.Point(672, 6);
             this.bntSua.Name = "bntSua";
-            this.bntSua.Size = new System.Drawing.Size(90, 35);
+            this.bntSua.Size = new System.Drawing.Size(90, 54);
             this.bntSua.TabIndex = 14;
             this.bntSua.Text = " Sửa";
             this.bntSua.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -143,9 +143,9 @@
             this.bntThoat.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThoat.ForeColor = System.Drawing.Color.Black;
             this.bntThoat.Image = global::QuanLyThuVien.Properties.Resources.icon_thoat_24;
-            this.bntThoat.Location = new System.Drawing.Point(651, 68);
+            this.bntThoat.Location = new System.Drawing.Point(675, 75);
             this.bntThoat.Name = "bntThoat";
-            this.bntThoat.Size = new System.Drawing.Size(87, 35);
+            this.bntThoat.Size = new System.Drawing.Size(87, 52);
             this.bntThoat.TabIndex = 15;
             this.bntThoat.Text = "Thoát";
             this.bntThoat.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -154,6 +154,9 @@
             // 
             // groupBox3
             // 
+            this.groupBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.groupBox3.BackColor = System.Drawing.Color.White;
             this.groupBox3.Controls.Add(this.dgvTacGia);
             this.groupBox3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
@@ -167,28 +170,31 @@
             // dgvTacGia
             // 
             this.dgvTacGia.AllowUserToAddRows = false;
-            dataGridViewCellStyle10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            this.dgvTacGia.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            this.dgvTacGia.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            this.dgvTacGia.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvTacGia.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvTacGia.BackgroundColor = System.Drawing.Color.White;
             this.dgvTacGia.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
-            dataGridViewCellStyle11.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle11.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle11.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle11.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle11.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvTacGia.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvTacGia.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             this.dgvTacGia.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle12.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle12.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
-            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvTacGia.DefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvTacGia.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgvTacGia.EnableHeadersVisualStyles = false;
             this.dgvTacGia.Location = new System.Drawing.Point(0, 23);
             this.dgvTacGia.Name = "dgvTacGia";
@@ -218,14 +224,15 @@
             // 
             this.txtTenTacGia.Location = new System.Drawing.Point(143, 64);
             this.txtTenTacGia.Name = "txtTenTacGia";
-            this.txtTenTacGia.Size = new System.Drawing.Size(243, 25);
+            this.txtTenTacGia.Size = new System.Drawing.Size(375, 25);
             this.txtTenTacGia.TabIndex = 3;
             // 
             // txtMaTacGia
             // 
             this.txtMaTacGia.Location = new System.Drawing.Point(143, 23);
             this.txtMaTacGia.Name = "txtMaTacGia";
-            this.txtMaTacGia.Size = new System.Drawing.Size(243, 25);
+            this.txtMaTacGia.ReadOnly = true;
+            this.txtMaTacGia.Size = new System.Drawing.Size(375, 25);
             this.txtMaTacGia.TabIndex = 2;
             // 
             // label4

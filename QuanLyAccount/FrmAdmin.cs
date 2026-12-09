@@ -85,7 +85,7 @@ namespace QuanLyThuVien
         private void btnQLPhieuMuon_Click(object sender, EventArgs e)
         {
             DoiTrangThaiButton(btnQLPhieuMuon);
-            HienthiUserControl(new ucLapPhieu_Chung());
+            HienthiUserControl(new ucQLPhieu_Chung());
         }
 
         private void btnQuaHan_Click(object sender, EventArgs e)
