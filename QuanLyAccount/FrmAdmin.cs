@@ -93,5 +93,11 @@ namespace QuanLyThuVien
             DoiTrangThaiButton(btnQuaHan);
             HienthiUserControl(new ucDSQuaHan());
         }
+
+        private void btnThongKe_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnThongKe);
+            HienthiUserControl(new ucThongKe());
+        }
     }
 }
