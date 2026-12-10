@@ -25,8 +25,9 @@ namespace QuanLyThuVien
                     try
                     {
                         conn.Open();
-                        string sql = @"select * from PhieuMuon PM
+                        string sql = @"select PM.MaPM, NgayMuon, HanTra, TrangThai, TenSach, CTPM.SoLuong from PhieuMuon PM
                                         join ChiTietPhieuMuon CTPM on PM.MaPM=CTPM.MaPM
+                                        join Sach S on S.MaSach = CTPM.MaSach
                                         where PM.MaDocGia = @MaDG and PM.MaPM = @MaPM";
                         using(SqlCommand cmd = new SqlCommand(sql, conn))
                         {

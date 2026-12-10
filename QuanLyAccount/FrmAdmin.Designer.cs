@@ -62,7 +62,7 @@
             this.pnl_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_Main.Location = new System.Drawing.Point(0, 0);
             this.pnl_Main.Name = "pnl_Main";
-            this.pnl_Main.Size = new System.Drawing.Size(1028, 590);
+            this.pnl_Main.Size = new System.Drawing.Size(1328, 590);
             this.pnl_Main.TabIndex = 8;
             // 
             // pnl_Content
@@ -70,7 +70,7 @@
             this.pnl_Content.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_Content.Location = new System.Drawing.Point(254, 76);
             this.pnl_Content.Name = "pnl_Content";
-            this.pnl_Content.Size = new System.Drawing.Size(774, 514);
+            this.pnl_Content.Size = new System.Drawing.Size(1074, 514);
             this.pnl_Content.TabIndex = 2;
             // 
             // Pnl_Sidebar
@@ -205,7 +205,7 @@
             this.pnl_Top.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(74)))), ((int)(((byte)(120)))));
             this.pnl_Top.Location = new System.Drawing.Point(0, 0);
             this.pnl_Top.Name = "pnl_Top";
-            this.pnl_Top.Size = new System.Drawing.Size(1028, 76);
+            this.pnl_Top.Size = new System.Drawing.Size(1328, 76);
             this.pnl_Top.TabIndex = 0;
             // 
             // pictureBox1
@@ -239,7 +239,7 @@
             this.btn_TaiKhoan.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.btn_TaiKhoan.ForeColor = System.Drawing.Color.White;
             this.btn_TaiKhoan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btn_TaiKhoan.Location = new System.Drawing.Point(875, 20);
+            this.btn_TaiKhoan.Location = new System.Drawing.Point(1175, 20);
             this.btn_TaiKhoan.Margin = new System.Windows.Forms.Padding(0);
             this.btn_TaiKhoan.Name = "btn_TaiKhoan";
             this.btn_TaiKhoan.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
@@ -289,7 +289,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1028, 590);
+            this.ClientSize = new System.Drawing.Size(1328, 590);
             this.Controls.Add(this.pnl_Main);
             this.Name = "FrmAdmin";
             this.Text = "FrmAdmin";

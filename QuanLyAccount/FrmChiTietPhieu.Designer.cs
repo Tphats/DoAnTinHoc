@@ -16,12 +16,10 @@ namespace QuanLyThuVien
 
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmChiTietPhieu));
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.picLogo = new System.Windows.Forms.PictureBox();
             this.label3 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.txtMaPM = new System.Windows.Forms.TextBox();
@@ -36,7 +34,6 @@ namespace QuanLyThuVien
             this.lblMoTa = new System.Windows.Forms.Label();
             this.pnlThongTin = new System.Windows.Forms.Panel();
             this.panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picLogo)).BeginInit();
             this.pnl_Content.SuspendLayout();
             this.pnlBang.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvChiTietP)).BeginInit();
@@ -45,7 +42,6 @@ namespace QuanLyThuVien
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.White;
-            this.panel1.Controls.Add(this.picLogo);
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.label5);
             this.panel1.Controls.Add(this.txtMaPM);
@@ -60,23 +56,12 @@ namespace QuanLyThuVien
             this.panel1.Size = new System.Drawing.Size(1000, 160);
             this.panel1.TabIndex = 1;
             // 
-            // picLogo
-            // 
-            this.picLogo.BackColor = System.Drawing.Color.White;
-            this.picLogo.Image = ((System.Drawing.Image)(resources.GetObject("picLogo.Image")));
-            this.picLogo.Location = new System.Drawing.Point(20, 20);
-            this.picLogo.Name = "picLogo";
-            this.picLogo.Size = new System.Drawing.Size(150, 110);
-            this.picLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picLogo.TabIndex = 0;
-            this.picLogo.TabStop = false;
-            // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 19F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(78)))), ((int)(((byte)(121)))));
-            this.label3.Location = new System.Drawing.Point(195, 12);
+            this.label3.Location = new System.Drawing.Point(56, 15);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(202, 36);
             this.label3.TabIndex = 1;
@@ -87,7 +72,7 @@ namespace QuanLyThuVien
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(79)))), ((int)(((byte)(98)))));
-            this.label5.Location = new System.Drawing.Point(200, 65);
+            this.label5.Location = new System.Drawing.Point(61, 68);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(70, 17);
             this.label5.TabIndex = 2;
@@ -98,7 +83,7 @@ namespace QuanLyThuVien
             this.txtMaPM.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(247)))), ((int)(((byte)(252)))));
             this.txtMaPM.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtMaPM.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtMaPM.Location = new System.Drawing.Point(318, 62);
+            this.txtMaPM.Location = new System.Drawing.Point(179, 65);
             this.txtMaPM.Name = "txtMaPM";
             this.txtMaPM.ReadOnly = true;
             this.txtMaPM.Size = new System.Drawing.Size(130, 25);
@@ -109,7 +94,7 @@ namespace QuanLyThuVien
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(79)))), ((int)(((byte)(98)))));
-            this.label4.Location = new System.Drawing.Point(478, 65);
+            this.label4.Location = new System.Drawing.Point(339, 68);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(80, 17);
             this.label4.TabIndex = 26;
@@ -120,7 +105,7 @@ namespace QuanLyThuVien
             this.txtMaDG.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(247)))), ((int)(((byte)(252)))));
             this.txtMaDG.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtMaDG.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtMaDG.Location = new System.Drawing.Point(594, 62);
+            this.txtMaDG.Location = new System.Drawing.Point(455, 65);
             this.txtMaDG.Name = "txtMaDG";
             this.txtMaDG.ReadOnly = true;
             this.txtMaDG.Size = new System.Drawing.Size(130, 25);
@@ -131,7 +116,7 @@ namespace QuanLyThuVien
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(79)))), ((int)(((byte)(98)))));
-            this.label1.Location = new System.Drawing.Point(200, 105);
+            this.label1.Location = new System.Drawing.Point(61, 108);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(83, 17);
             this.label1.TabIndex = 27;
@@ -142,7 +127,7 @@ namespace QuanLyThuVien
             this.txtTenDG.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(247)))), ((int)(((byte)(252)))));
             this.txtTenDG.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtTenDG.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtTenDG.Location = new System.Drawing.Point(318, 102);
+            this.txtTenDG.Location = new System.Drawing.Point(179, 105);
             this.txtTenDG.Name = "txtTenDG";
             this.txtTenDG.ReadOnly = true;
             this.txtTenDG.Size = new System.Drawing.Size(406, 25);
@@ -258,7 +243,6 @@ namespace QuanLyThuVien
             this.Load += new System.EventHandler(this.FrmChiTietPhieu_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picLogo)).EndInit();
             this.pnl_Content.ResumeLayout(false);
             this.pnlBang.ResumeLayout(false);
             this.pnlBang.PerformLayout();
@@ -271,7 +255,6 @@ namespace QuanLyThuVien
 
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.PictureBox picLogo;
         private System.Windows.Forms.Panel pnl_Content;
         private System.Windows.Forms.DataGridView dgvChiTietP;
         private System.Windows.Forms.TextBox txtMaDG;

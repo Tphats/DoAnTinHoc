@@ -10,8 +10,8 @@ namespace QuanLyThuVien
     internal class DBConnection
     {
         private string connectionString =
-             @"Server=localhost\SQLEXPRESS;
-              Database=QuanLyThuVien;
+             @"Server=.\SQLEXPRESS;
+              Database=QuanLyThuVien_1;
               Trusted_Connection=True;
               TrustServerCertificate=True";
 
