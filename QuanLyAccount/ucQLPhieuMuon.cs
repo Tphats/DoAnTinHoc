@@ -95,6 +95,8 @@ namespace QuanLyThuVien
             txtMaDG.Text = row.Cells["Mã Độc giả"].Value?.ToString();
             cboTrangThai.Text = row.Cells["Trạng Thái"].Value?.ToString();
             txtMaSach.Text = row.Cells["Mã Sách"].Value?.ToString();
+            dtNgayMuon.Value = Convert.ToDateTime(row.Cells["Ngày mượn"].Value);
+            dtHanTra.Value = Convert.ToDateTime(row.Cells["Hạn trả"].Value);
         }
         private void LoadMaPM()
         {
@@ -233,9 +235,10 @@ namespace QuanLyThuVien
                         txtSoLuongPM.Text = cmd.ExecuteScalar().ToString();
                     }
                     //Đếm Đang mượn
-                    string sql_DM = @"SELECT COUNT(TrangThai)
-                                        from PhieuMuon
-                                        where TrangThai = N'Đang Mượn'";
+                    string sql_DM = @"SELECT COUNT(*)
+                                    FROM PhieuMuon PM
+                                    left join PhieuTra PT on PM.MaPM=PT.MaPM
+                                    where PT.MaPT is null";
 
                     using (SqlCommand cmd = new SqlCommand(sql_DM, conn))
                     {
@@ -319,29 +322,29 @@ namespace QuanLyThuVien
                     try
                     {
                         //Kiểm tra trạng thái phiếu mượn
-                        //string sql_KiemTra = @"
-                        //                        SELECT TrangThai
-                        //                        FROM PhieuMuon
-                        //                        WHERE MaPM = @MaPM";
+                        string sql_KiemTra = @"
+                                                SELECT TrangThai
+                                                FROM PhieuMuon
+                                                WHERE MaPM = @MaPM";
 
-                        //string trangThai;
+                        string trangThai;
                         int maPM = Convert.ToInt32(cboMaPM.Text);
 
-                        //using (SqlCommand cmd = new SqlCommand(sql_KiemTra, conn, tran))
-                        //{
-                        //    cmd.Parameters.AddWithValue("@MaPM", maPM);
+                        using (SqlCommand cmd = new SqlCommand(sql_KiemTra, conn, tran))
+                        {
+                            cmd.Parameters.AddWithValue("@MaPM", maPM);
 
-                        //    object kq = cmd.ExecuteScalar();
+                            object kq = cmd.ExecuteScalar();
 
-                        //    if (kq == null)
-                        //        throw new Exception("Không tìm thấy phiếu mượn!");
+                            if (kq == null)
+                                throw new Exception("Không tìm thấy phiếu mượn!");
 
-                        //    trangThai = kq.ToString();
-                        //}
+                            trangThai = kq.ToString();
+                        }
 
                         ////Chỉ cho xóa phiếu đang mượn để tránh cộng kho hai lần
-                        //if (trangThai != "Đang Mượn")
-                        //    throw new Exception("Chỉ được xóa phiếu đang mượn!");
+                        if (trangThai != "Đang Mượn")
+                            throw new Exception("Chỉ được xóa phiếu đang mượn!");
 
                         //Cập nhật số lượng của sách
                         string sql_UpdateSL = @"update Sach
@@ -396,5 +399,87 @@ namespace QuanLyThuVien
             XuLyDuLieu.CapNhatTrangThaiQuaHan();
         }
 
+        private void btnSua_Click(object sender, EventArgs e)
+        {
+            // Kiểm tra mã phiếu
+            if (string.IsNullOrWhiteSpace(cboMaPM.Text))
+            {
+                MessageBox.Show("Vui lòng chọn phiếu mượn cần sửa!");
+                return;
+            }
+
+            // Kiểm tra trạng thái
+            if (string.IsNullOrWhiteSpace(cboTrangThai.Text))
+            {
+                MessageBox.Show("Vui lòng chọn trạng thái!");
+                return;
+            }
+
+            // Kiểm tra ngày mượn và hạn trả
+            if (dtHanTra.Value.Date <= dtNgayMuon.Value.Date)
+            {
+                MessageBox.Show("Hạn trả phải lớn hơn ngày mượn!");
+                dtHanTra.Focus();
+                return;
+            }
+
+            DialogResult result = MessageBox.Show(
+                "Bạn có chắc chắn muốn cập nhật phiếu mượn này?",
+                "Xác nhận sửa",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+
+            if (result != DialogResult.Yes)
+                return;
+
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+
+                    string sql = @"
+                UPDATE PhieuMuon
+                SET TrangThai = @TrangThai,
+                    NgayMuon = @NgayMuon,
+                    HanTra = @HanTra
+                WHERE MaPM = @MaPM";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.Add("@MaPM", SqlDbType.Int).Value =
+                            Convert.ToInt32(cboMaPM.Text);
+
+                        cmd.Parameters.Add("@TrangThai", SqlDbType.NVarChar).Value =
+                            cboTrangThai.Text;
+
+                        cmd.Parameters.Add("@NgayMuon", SqlDbType.Date).Value =
+                            dtNgayMuon.Value.Date;
+
+                        cmd.Parameters.Add("@HanTra", SqlDbType.Date).Value =
+                            dtHanTra.Value.Date;
+
+                        int kq = cmd.ExecuteNonQuery();
+
+                        if (kq > 0)
+                        {
+                            MessageBox.Show("Cập nhật phiếu mượn thành công!");
+
+                            LoadDgv();
+                            LoadMaPM();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Không tìm thấy phiếu mượn cần sửa!");
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
+        }
     }
 }
