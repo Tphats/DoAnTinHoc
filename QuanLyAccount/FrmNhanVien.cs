@@ -17,7 +17,7 @@ namespace QuanLyThuVien
         public FrmNhanVien()
         {
             InitializeComponent();
-            
+            hienThiTrangChu();
         }
         public void HienthiUserControl(UserControl uc)
         {
@@ -114,10 +114,14 @@ namespace QuanLyThuVien
         {
 
         }
-
-        private void button1_Click(object sender, EventArgs e)
+        private void hienThiTrangChu()
         {
-
+            DoiTrangThaiButton(btnTrangChu);
+            HienthiUserControl(new ucTrangchu());
+        }
+        private void btnTrangChu_Click(object sender, EventArgs e)
+        {
+            hienThiTrangChu();
         }
     }
 }

@@ -96,6 +96,12 @@ namespace QuanLyThuVien
         {
             if (cboMaDG.Text == "")
                 return;
+            if (dtHanTra.Value.Date <= dtNgayMuon.Value.Date)
+            {
+                MessageBox.Show("Hạn trả phải lớn hơn ngày mượn!");
+                dtHanTra.Focus();
+                return;
+            }
             using (SqlConnection conn = Connect.GetConnection())
             {
                 //Kiểm tra dữ liệu
