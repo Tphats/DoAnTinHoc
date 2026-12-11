@@ -118,3 +118,56 @@ CREATE TABLE PhieuTra
     FOREIGN KEY (MaPM)
         REFERENCES PhieuMuon(MaPM)
 );
+CREATE TABLE CaiDat
+(
+    MaCaiDat INT IDENTITY(1,1)
+    PRIMARY KEY,
+
+    TenThuVien NVARCHAR(200),
+
+    Email NVARCHAR(100),
+
+    Hotline NVARCHAR(20),
+
+    DiaChi NVARCHAR(300),
+
+    SoSachToiDa INT,
+
+    SoNgayMuon INT,
+
+    TienPhatMoiNgay DECIMAL(18,0),
+
+    SoLanGiaHan INT
+);
+INSERT INTO CaiDat
+(
+    TenThuVien,
+    Email,
+    Hotline,
+    DiaChi,
+
+    SoSachToiDa,
+    SoNgayMuon,
+
+    TienPhatMoiNgay,
+
+    SoLanGiaHan
+)
+VALUES
+(
+    N'Thư viện Đại học',
+
+    'admin@gmail.com',
+
+    '09090000',
+
+    N'TP Hồ Chí Minh',
+
+    5,
+
+    14,
+
+    5000,
+
+    2
+);
