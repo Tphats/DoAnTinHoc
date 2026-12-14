@@ -22,6 +22,7 @@ namespace QuanLyThuVien
             this.pnl_Main = new System.Windows.Forms.Panel();
             this.pnl_Content = new System.Windows.Forms.Panel();
             this.Pnl_Sidebar = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnTrangChu = new System.Windows.Forms.Button();
             this.btnCreatUser = new System.Windows.Forms.Button();
             this.btnQLDocGia = new System.Windows.Forms.Button();
             this.btnQLSach = new System.Windows.Forms.Button();
@@ -34,9 +35,9 @@ namespace QuanLyThuVien
             this.btn_TaiKhoan = new System.Windows.Forms.Button();
             this.cmsTaiKhoan = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.itemDoiMK = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.itemDangXuat = new System.Windows.Forms.ToolStripMenuItem();
-            this.btnTrangChu = new System.Windows.Forms.Button();
+            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
+            this.thoatToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pnl_Main.SuspendLayout();
             this.Pnl_Sidebar.SuspendLayout();
             this.pnl_Top.SuspendLayout();
@@ -86,6 +87,27 @@ namespace QuanLyThuVien
             this.Pnl_Sidebar.TabIndex = 6;
             this.Pnl_Sidebar.WrapContents = false;
             this.Pnl_Sidebar.Paint += new System.Windows.Forms.PaintEventHandler(this.Pnl_Sidebar_Paint);
+            // 
+            // btnTrangChu
+            // 
+            this.btnTrangChu.BackColor = System.Drawing.Color.AliceBlue;
+            this.btnTrangChu.FlatAppearance.BorderColor = System.Drawing.Color.White;
+            this.btnTrangChu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTrangChu.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnTrangChu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
+            this.btnTrangChu.Image = ((System.Drawing.Image)(resources.GetObject("btnTrangChu.Image")));
+            this.btnTrangChu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTrangChu.Location = new System.Drawing.Point(0, 18);
+            this.btnTrangChu.Margin = new System.Windows.Forms.Padding(0);
+            this.btnTrangChu.Name = "btnTrangChu";
+            this.btnTrangChu.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
+            this.btnTrangChu.Size = new System.Drawing.Size(254, 47);
+            this.btnTrangChu.TabIndex = 15;
+            this.btnTrangChu.Text = "Trang chủ";
+            this.btnTrangChu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTrangChu.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnTrangChu.UseVisualStyleBackColor = false;
+            this.btnTrangChu.Click += new System.EventHandler(this.btnTrangChu_Click);
             // 
             // btnCreatUser
             // 
@@ -278,54 +300,42 @@ namespace QuanLyThuVien
             this.cmsTaiKhoan.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.cmsTaiKhoan.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.itemDoiMK,
+            this.itemDangXuat,
             this.toolStripSeparator1,
-            this.itemDangXuat});
+            this.thoatToolStripMenuItem});
             this.cmsTaiKhoan.Name = "cmsTaiKhoan";
-            this.cmsTaiKhoan.Size = new System.Drawing.Size(162, 86);
+            this.cmsTaiKhoan.Size = new System.Drawing.Size(181, 132);
             // 
             // itemDoiMK
             // 
-            this.itemDoiMK.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
+            this.itemDoiMK.ForeColor = System.Drawing.SystemColors.ControlText;
             this.itemDoiMK.Name = "itemDoiMK";
             this.itemDoiMK.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDoiMK.Size = new System.Drawing.Size(177, 38);
+            this.itemDoiMK.Size = new System.Drawing.Size(196, 38);
             this.itemDoiMK.Text = "Đổi mật khẩu";
-            this.itemDoiMK.Click += new System.EventHandler(this.itemDoiMK_Click);
+            this.itemDoiMK.Click += new System.EventHandler(this.itemDoiMK_Click_1);
+            // 
+            // itemDangXuat
+            // 
+            this.itemDangXuat.ForeColor = System.Drawing.Color.Blue;
+            this.itemDangXuat.Name = "itemDangXuat";
+            this.itemDangXuat.Padding = new System.Windows.Forms.Padding(8);
+            this.itemDangXuat.Size = new System.Drawing.Size(196, 38);
+            this.itemDangXuat.Text = "Đăng xuất";
+            this.itemDangXuat.Click += new System.EventHandler(this.itemDangXuat_Click_1);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
             this.toolStripSeparator1.Size = new System.Drawing.Size(158, 6);
             // 
-            // itemDangXuat
+            // thoatToolStripMenuItem
             // 
-            this.itemDangXuat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(57)))), ((int)(((byte)(43)))));
-            this.itemDangXuat.Name = "itemDangXuat";
-            this.itemDangXuat.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDangXuat.Size = new System.Drawing.Size(177, 38);
-            this.itemDangXuat.Text = "Đăng xuất";
-            this.itemDangXuat.Click += new System.EventHandler(this.itemDangXuat_Click);
-            // 
-            // btnTrangChu
-            // 
-            this.btnTrangChu.BackColor = System.Drawing.Color.AliceBlue;
-            this.btnTrangChu.FlatAppearance.BorderColor = System.Drawing.Color.White;
-            this.btnTrangChu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnTrangChu.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.btnTrangChu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(71)))), ((int)(((byte)(79)))));
-            this.btnTrangChu.Image = ((System.Drawing.Image)(resources.GetObject("btnTrangChu.Image")));
-            this.btnTrangChu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnTrangChu.Location = new System.Drawing.Point(0, 18);
-            this.btnTrangChu.Margin = new System.Windows.Forms.Padding(0);
-            this.btnTrangChu.Name = "btnTrangChu";
-            this.btnTrangChu.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.btnTrangChu.Size = new System.Drawing.Size(254, 47);
-            this.btnTrangChu.TabIndex = 15;
-            this.btnTrangChu.Text = "Trang chủ";
-            this.btnTrangChu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnTrangChu.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnTrangChu.UseVisualStyleBackColor = false;
-            this.btnTrangChu.Click += new System.EventHandler(this.btnTrangChu_Click);
+            this.thoatToolStripMenuItem.ForeColor = System.Drawing.Color.Red;
+            this.thoatToolStripMenuItem.Name = "thoatToolStripMenuItem";
+            this.thoatToolStripMenuItem.Size = new System.Drawing.Size(180, 24);
+            this.thoatToolStripMenuItem.Text = "Thoát";
+            this.thoatToolStripMenuItem.Click += new System.EventHandler(this.thoatToolStripMenuItem_Click);
             // 
             // FrmNhanVien
             // 
@@ -361,12 +371,13 @@ namespace QuanLyThuVien
         private System.Windows.Forms.Button btnQuaHan;
         private System.Windows.Forms.Panel pnl_Content;
         private System.Windows.Forms.Button btnLapPhieu;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Button btnTrangChu;
         private System.Windows.Forms.ContextMenuStrip cmsTaiKhoan;
         private System.Windows.Forms.ToolStripMenuItem itemDoiMK;
         private System.Windows.Forms.ToolStripMenuItem itemDangXuat;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Button btnTrangChu;
+        private System.Windows.Forms.ToolStripMenuItem thoatToolStripMenuItem;
     }
 }

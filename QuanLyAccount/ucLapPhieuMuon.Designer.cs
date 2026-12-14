@@ -23,7 +23,7 @@ namespace QuanLyThuVien
             this.txtSLSachCon = new System.Windows.Forms.TextBox();
             this.label_SL = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.cboMaDG = new System.Windows.Forms.ComboBox();
+            this.cboTenDG = new System.Windows.Forms.ComboBox();
             this.txtSoCuon = new System.Windows.Forms.TextBox();
             this.labelSoCuon = new System.Windows.Forms.Label();
             this.labelMaSach = new System.Windows.Forms.Label();
@@ -48,6 +48,10 @@ namespace QuanLyThuVien
             this.lblLoc = new System.Windows.Forms.Label();
             this.btnLoc = new System.Windows.Forms.Button();
             this.btnXemAll = new System.Windows.Forms.Button();
+            this.txtSearch = new System.Windows.Forms.TextBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.btnSearch = new System.Windows.Forms.Button();
+            this.btnSearch_DG = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvDSSach)).BeginInit();
             this.pnlThongTin.SuspendLayout();
             this.pnlChonSach.SuspendLayout();
@@ -98,7 +102,7 @@ namespace QuanLyThuVien
             this.dgvDSSach.ReadOnly = true;
             this.dgvDSSach.RowHeadersWidth = 45;
             this.dgvDSSach.RowTemplate.Height = 30;
-            this.dgvDSSach.Size = new System.Drawing.Size(775, 159);
+            this.dgvDSSach.Size = new System.Drawing.Size(1077, 159);
             this.dgvDSSach.TabIndex = 38;
             this.dgvDSSach.RowEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvDSSach_RowEnter);
             // 
@@ -133,20 +137,19 @@ namespace QuanLyThuVien
             this.label1.Location = new System.Drawing.Point(15, 45);
             this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(56, 15);
+            this.label1.Size = new System.Drawing.Size(82, 15);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Độc giả";
+            this.label1.Text = "Tên độc giả";
             // 
-            // cboMaDG
+            // cboTenDG
             // 
-            this.cboMaDG.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboMaDG.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.cboMaDG.Location = new System.Drawing.Point(15, 67);
-            this.cboMaDG.Margin = new System.Windows.Forms.Padding(2);
-            this.cboMaDG.Name = "cboMaDG";
-            this.cboMaDG.Size = new System.Drawing.Size(218, 24);
-            this.cboMaDG.TabIndex = 34;
-            this.cboMaDG.SelectionChangeCommitted += new System.EventHandler(this.cboMaDG_SelectionChangeCommitted);
+            this.cboTenDG.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.cboTenDG.Location = new System.Drawing.Point(15, 67);
+            this.cboTenDG.Margin = new System.Windows.Forms.Padding(2);
+            this.cboTenDG.Name = "cboTenDG";
+            this.cboTenDG.Size = new System.Drawing.Size(224, 24);
+            this.cboTenDG.TabIndex = 34;
+            this.cboTenDG.SelectionChangeCommitted += new System.EventHandler(this.cboMaDG_SelectionChangeCommitted);
             // 
             // txtSoCuon
             // 
@@ -205,7 +208,7 @@ namespace QuanLyThuVien
             this.btnLapPM.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLapPM.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
             this.btnLapPM.ForeColor = System.Drawing.Color.White;
-            this.btnLapPM.Location = new System.Drawing.Point(301, 544);
+            this.btnLapPM.Location = new System.Drawing.Point(452, 544);
             this.btnLapPM.Margin = new System.Windows.Forms.Padding(2);
             this.btnLapPM.Name = "btnLapPM";
             this.btnLapPM.Size = new System.Drawing.Size(210, 35);
@@ -218,7 +221,7 @@ namespace QuanLyThuVien
             // 
             this.dtHanTra.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.dtHanTra.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtHanTra.Location = new System.Drawing.Point(476, 67);
+            this.dtHanTra.Location = new System.Drawing.Point(633, 67);
             this.dtHanTra.Margin = new System.Windows.Forms.Padding(2);
             this.dtHanTra.Name = "dtHanTra";
             this.dtHanTra.Size = new System.Drawing.Size(174, 23);
@@ -228,7 +231,7 @@ namespace QuanLyThuVien
             // 
             this.dtNgayMuon.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.dtNgayMuon.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtNgayMuon.Location = new System.Drawing.Point(266, 67);
+            this.dtNgayMuon.Location = new System.Drawing.Point(423, 67);
             this.dtNgayMuon.Margin = new System.Windows.Forms.Padding(2);
             this.dtNgayMuon.Name = "dtNgayMuon";
             this.dtNgayMuon.Size = new System.Drawing.Size(174, 23);
@@ -240,7 +243,7 @@ namespace QuanLyThuVien
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
-            this.label5.Location = new System.Drawing.Point(476, 45);
+            this.label5.Location = new System.Drawing.Point(633, 45);
             this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(54, 15);
@@ -252,7 +255,7 @@ namespace QuanLyThuVien
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
-            this.label4.Location = new System.Drawing.Point(266, 45);
+            this.label4.Location = new System.Drawing.Point(423, 45);
             this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(79, 15);
@@ -285,9 +288,10 @@ namespace QuanLyThuVien
             // 
             this.pnlThongTin.BackColor = System.Drawing.Color.White;
             this.pnlThongTin.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlThongTin.Controls.Add(this.btnSearch_DG);
             this.pnlThongTin.Controls.Add(this.lblThongTin);
             this.pnlThongTin.Controls.Add(this.label1);
-            this.pnlThongTin.Controls.Add(this.cboMaDG);
+            this.pnlThongTin.Controls.Add(this.cboTenDG);
             this.pnlThongTin.Controls.Add(this.label4);
             this.pnlThongTin.Controls.Add(this.dtNgayMuon);
             this.pnlThongTin.Controls.Add(this.label5);
@@ -295,7 +299,7 @@ namespace QuanLyThuVien
             this.pnlThongTin.Location = new System.Drawing.Point(8, 8);
             this.pnlThongTin.Margin = new System.Windows.Forms.Padding(2);
             this.pnlThongTin.Name = "pnlThongTin";
-            this.pnlThongTin.Size = new System.Drawing.Size(778, 118);
+            this.pnlThongTin.Size = new System.Drawing.Size(1099, 118);
             this.pnlThongTin.TabIndex = 0;
             // 
             // lblThongTin
@@ -327,7 +331,7 @@ namespace QuanLyThuVien
             this.pnlChonSach.Location = new System.Drawing.Point(8, 134);
             this.pnlChonSach.Margin = new System.Windows.Forms.Padding(2);
             this.pnlChonSach.Name = "pnlChonSach";
-            this.pnlChonSach.Size = new System.Drawing.Size(778, 122);
+            this.pnlChonSach.Size = new System.Drawing.Size(1099, 122);
             this.pnlChonSach.TabIndex = 1;
             // 
             // lblChonSach
@@ -354,7 +358,7 @@ namespace QuanLyThuVien
             this.pnlDanhSach.Location = new System.Drawing.Point(8, 332);
             this.pnlDanhSach.Margin = new System.Windows.Forms.Padding(2);
             this.pnlDanhSach.Name = "pnlDanhSach";
-            this.pnlDanhSach.Size = new System.Drawing.Size(797, 204);
+            this.pnlDanhSach.Size = new System.Drawing.Size(1099, 204);
             this.pnlDanhSach.TabIndex = 2;
             // 
             // lblDanhSach
@@ -375,11 +379,10 @@ namespace QuanLyThuVien
             this.cboLoaiLoc.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.cboLoaiLoc.FormattingEnabled = true;
             this.cboLoaiLoc.Items.AddRange(new object[] {
-            "Tên sách",
             "Thể loại",
             "Tác giả",
             "Nhà xuất bản"});
-            this.cboLoaiLoc.Location = new System.Drawing.Point(91, 279);
+            this.cboLoaiLoc.Location = new System.Drawing.Point(409, 287);
             this.cboLoaiLoc.Margin = new System.Windows.Forms.Padding(2);
             this.cboLoaiLoc.Name = "cboLoaiLoc";
             this.cboLoaiLoc.Size = new System.Drawing.Size(155, 24);
@@ -391,7 +394,7 @@ namespace QuanLyThuVien
             this.cboLoc.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboLoc.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.cboLoc.FormattingEnabled = true;
-            this.cboLoc.Location = new System.Drawing.Point(278, 278);
+            this.cboLoc.Location = new System.Drawing.Point(574, 287);
             this.cboLoc.Margin = new System.Windows.Forms.Padding(2);
             this.cboLoc.Name = "cboLoc";
             this.cboLoc.Size = new System.Drawing.Size(242, 24);
@@ -402,7 +405,7 @@ namespace QuanLyThuVien
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
-            this.label3.Location = new System.Drawing.Point(13, 283);
+            this.label3.Location = new System.Drawing.Point(406, 266);
             this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(62, 15);
@@ -414,7 +417,7 @@ namespace QuanLyThuVien
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
-            this.label6.Location = new System.Drawing.Point(275, 258);
+            this.label6.Location = new System.Drawing.Point(571, 267);
             this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(40, 15);
@@ -426,7 +429,7 @@ namespace QuanLyThuVien
             this.lblLoc.AutoSize = true;
             this.lblLoc.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.lblLoc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
-            this.lblLoc.Location = new System.Drawing.Point(327, 258);
+            this.lblLoc.Location = new System.Drawing.Point(623, 267);
             this.lblLoc.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblLoc.Name = "lblLoc";
             this.lblLoc.Size = new System.Drawing.Size(11, 15);
@@ -440,7 +443,7 @@ namespace QuanLyThuVien
             this.btnLoc.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLoc.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.btnLoc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
-            this.btnLoc.Location = new System.Drawing.Point(540, 276);
+            this.btnLoc.Location = new System.Drawing.Point(836, 285);
             this.btnLoc.Margin = new System.Windows.Forms.Padding(2);
             this.btnLoc.Name = "btnLoc";
             this.btnLoc.Size = new System.Drawing.Size(93, 32);
@@ -456,7 +459,7 @@ namespace QuanLyThuVien
             this.btnXemAll.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnXemAll.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.btnXemAll.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
-            this.btnXemAll.Location = new System.Drawing.Point(664, 275);
+            this.btnXemAll.Location = new System.Drawing.Point(960, 284);
             this.btnXemAll.Margin = new System.Windows.Forms.Padding(2);
             this.btnXemAll.Name = "btnXemAll";
             this.btnXemAll.Size = new System.Drawing.Size(122, 32);
@@ -465,11 +468,67 @@ namespace QuanLyThuVien
             this.btnXemAll.UseVisualStyleBackColor = false;
             this.btnXemAll.Click += new System.EventHandler(this.btnXemAll_Click);
             // 
+            // txtSearch
+            // 
+            this.txtSearch.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.txtSearch.Location = new System.Drawing.Point(30, 287);
+            this.txtSearch.Multiline = true;
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(255, 25);
+            this.txtSearch.TabIndex = 51;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
+            this.label7.Location = new System.Drawing.Point(27, 269);
+            this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(100, 15);
+            this.label7.TabIndex = 52;
+            this.label7.Text = "Tìm kiếm sách";
+            // 
+            // btnSearch
+            // 
+            this.btnSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(245)))), ((int)(((byte)(253)))));
+            this.btnSearch.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(190)))));
+            this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSearch.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.btnSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
+            this.btnSearch.Location = new System.Drawing.Point(299, 282);
+            this.btnSearch.Margin = new System.Windows.Forms.Padding(2);
+            this.btnSearch.Name = "btnSearch";
+            this.btnSearch.Size = new System.Drawing.Size(93, 31);
+            this.btnSearch.TabIndex = 53;
+            this.btnSearch.Text = "Tìm kiếm";
+            this.btnSearch.UseVisualStyleBackColor = false;
+            this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
+            // 
+            // btnSearch_DG
+            // 
+            this.btnSearch_DG.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(245)))), ((int)(((byte)(253)))));
+            this.btnSearch_DG.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(190)))));
+            this.btnSearch_DG.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSearch_DG.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.btnSearch_DG.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
+            this.btnSearch_DG.Location = new System.Drawing.Point(263, 65);
+            this.btnSearch_DG.Margin = new System.Windows.Forms.Padding(2);
+            this.btnSearch_DG.Name = "btnSearch_DG";
+            this.btnSearch_DG.Size = new System.Drawing.Size(95, 26);
+            this.btnSearch_DG.TabIndex = 45;
+            this.btnSearch_DG.Text = "Tìm kiếm";
+            this.btnSearch_DG.UseVisualStyleBackColor = false;
+            this.btnSearch_DG.Click += new System.EventHandler(this.btnSearch_DG_Click);
+            // 
             // ucLapPhieuMuon
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(248)))), ((int)(((byte)(253)))));
+            this.Controls.Add(this.btnSearch);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.txtSearch);
             this.Controls.Add(this.btnXemAll);
             this.Controls.Add(this.btnLoc);
             this.Controls.Add(this.lblLoc);
@@ -483,7 +542,7 @@ namespace QuanLyThuVien
             this.Controls.Add(this.btnLapPM);
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "ucLapPhieuMuon";
-            this.Size = new System.Drawing.Size(811, 590);
+            this.Size = new System.Drawing.Size(1113, 590);
             this.Load += new System.EventHandler(this.FrmLapPhieuMuon_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvDSSach)).EndInit();
             this.pnlThongTin.ResumeLayout(false);
@@ -504,7 +563,7 @@ namespace QuanLyThuVien
         private System.Windows.Forms.TextBox txtSLSachCon;
         private System.Windows.Forms.Label label_SL;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.ComboBox cboMaDG;
+        private System.Windows.Forms.ComboBox cboTenDG;
         private System.Windows.Forms.TextBox txtSoCuon;
         private System.Windows.Forms.Label labelSoCuon;
         private System.Windows.Forms.Label labelMaSach;
@@ -530,5 +589,9 @@ namespace QuanLyThuVien
         private System.Windows.Forms.Label lblLoc;
         private System.Windows.Forms.Button btnLoc;
         private System.Windows.Forms.Button btnXemAll;
+        private System.Windows.Forms.TextBox txtSearch;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Button btnSearch;
+        private System.Windows.Forms.Button btnSearch_DG;
     }
 }

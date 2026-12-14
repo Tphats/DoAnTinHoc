@@ -123,5 +123,30 @@ namespace QuanLyThuVien
         {
             hienThiTrangChu();
         }
+
+        private void thoatToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            DialogResult rs = MessageBox.Show("Bạn có muốn thoát chương trình ", "Thông báo", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (rs == DialogResult.Yes)
+            {
+                Application.Exit();
+            }
+        }
+
+        private void itemDangXuat_Click_1(object sender, EventArgs e)
+        {
+            DialogResult kq = MessageBox.Show("Bạn có chắc chắn muốn đăng xuất?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (kq == DialogResult.Yes)
+            {
+                this.Close();
+                FrmDangNhap frm = new FrmDangNhap();
+                frm.Show();
+            }
+        }
+
+        private void itemDoiMK_Click_1(object sender, EventArgs e)
+        {
+            HienthiUserControl(new ucDoiMatKhau());
+        }
     }
 }

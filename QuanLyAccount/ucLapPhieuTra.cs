@@ -122,16 +122,18 @@ namespace QuanLyThuVien
             {
                 try
                 {
+                    string search = cboDG.Text.Trim();
                     conn.Open();
                     string sql = @"select PM.MaPM, PM.MaDocGia, HoTen, NgayMuon
-                                    , HanTra, TrangThai, CT.SoLuong as 'Số sách mượn' 
-                                    from PhieuMuon PM 
-                                    join ChiTietPhieuMuon CT on PM.MaPM=CT.MaPM
-                                    join DocGia DG on PM.MaDocGia=DG.MaDocGia
-                                    where PM.MaDocGia = @MaDG";
+                            , HanTra, TrangThai, CT.SoLuong as 'Số sách mượn' 
+                            from PhieuMuon PM 
+                            join ChiTietPhieuMuon CT on PM.MaPM=CT.MaPM
+                            join DocGia DG on PM.MaDocGia=DG.MaDocGia
+                            where CAST(PM.MaDocGia AS VARCHAR(20)) = @MaDG OR DG.HoTen like @HoTen";
                     using (SqlCommand cmd = new SqlCommand(sql, conn))
                     {
-                        cmd.Parameters.AddWithValue("@MaDG", Convert.ToInt32(cboDG.SelectedValue));
+                        cmd.Parameters.AddWithValue("@MaDG", search);
+                        cmd.Parameters.AddWithValue("@HoTen", "%" + search + "%");
                         SqlDataAdapter adapter = new SqlDataAdapter(cmd);
                         DataTable dt = new DataTable();
                         adapter.Fill(dt);
@@ -179,6 +181,33 @@ namespace QuanLyThuVien
             DataGridViewRow row = dgvDSPM.Rows[e.RowIndex];
             txtMaPM.Text = row.Cells["MaPM"].Value?.ToString();
             //dtHanTra.Value = Convert.ToDateTime(row.Cells["HanTra"].Value);
+        }
+
+        private void btnSearch_Click(object sender, EventArgs e)
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"select HoTen, MaDocGia from DocGia
+                                    where HoTen like @maDG";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@maDG","%" + cboDG.Text.Trim() + "%");
+                        SqlDataAdapter ap = new SqlDataAdapter(cmd);
+                        DataTable dt = new DataTable();
+                        ap.Fill(dt);
+                        cboDG.DataSource = dt;
+                        cboDG.DisplayMember = "HoTen";
+                        cboDG.ValueMember = "MaDocGia";
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                }
+            }
         }
     }
 }

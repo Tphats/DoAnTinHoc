@@ -63,7 +63,7 @@ namespace QuanLyThuVien
             string gioiTinh = row.Cells["GioiTinh"].Value?.ToString();
 
             rNam.Checked = gioiTinh == "Nam";
-            rNu.Checked = gioiTinh == "Nu";
+            rNu.Checked = gioiTinh == "Nữ";
 
             txtDiachi.Text = row.Cells["DiaChi"].Value?.ToString() ?? "";
             txtSDT.Text = row.Cells["SDT"].Value?.ToString() ?? "";
@@ -78,14 +78,18 @@ namespace QuanLyThuVien
                     conn.Open();
                     string sql = @"DELETE FROM TaiKhoan WHERE MaTK = @MaAccount
                                    DELETE FROM DocGia WHERE MaDocGia = @MaUser";
-                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    DialogResult rs = MessageBox.Show("Bạn có chắc chắn xóa Độc giả này không?", "Thông báo", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    if (rs == DialogResult.Yes)
                     {
-                        cmd.Parameters.Add("@MaAccount", SqlDbType.Int).Value = txtMaUser.Text.Trim();
-                        cmd.Parameters.Add("@MaUser", SqlDbType.Int).Value = txtMaUser.Text.Trim();
-                        if (cmd.ExecuteNonQuery() > 0)
+                        using (SqlCommand cmd = new SqlCommand(sql, conn))
                         {
-                            hienthidanhsach();
-                            MessageBox.Show("Xóa thành công");
+                            cmd.Parameters.Add("@MaAccount", SqlDbType.Int).Value = txtMaUser.Text.Trim();
+                            cmd.Parameters.Add("@MaUser", SqlDbType.Int).Value = txtMaUser.Text.Trim();
+                            if (cmd.ExecuteNonQuery() > 0)
+                            {
+                                hienthidanhsach();
+                                MessageBox.Show("Xóa thành công");
+                            }
                         }
                     }
 
@@ -120,7 +124,7 @@ namespace QuanLyThuVien
                         if (rNam.Checked)
                             cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nam";
                         else
-                            cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nu";
+                            cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nữ";
                         cmd.Parameters.Add("@DiaChi", SqlDbType.NVarChar, 200).Value = txtDiachi.Text.Trim();
                         cmd.Parameters.Add("@SDT", SqlDbType.VarChar, 15).Value = txtSDT.Text.Trim();
                         cmd.Parameters.Add("@Email", SqlDbType.VarChar, 100).Value = txtEmail.Text.Trim();
@@ -143,6 +147,40 @@ namespace QuanLyThuVien
         {
             FrmChiTietDocGia frm = new FrmChiTietDocGia(txtMaUser.Text);
             frm.Show();
+        }
+
+        private void btnTimKiem_Click(object sender, EventArgs e)
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string Search = txtTimKiem.Text.Trim();
+                    string sql = @"select * from DocGia where HoTen like @TenDG OR SDT like @SDT";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+
+
+                        cmd.Parameters.AddWithValue("@TenDG", "%" + Search + "%");
+                        cmd.Parameters.AddWithValue("@SDT", "%" + Search + "%");
+                        SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+                        DataTable dt = new DataTable();
+                        adapter.Fill(dt);
+                        if (dt.Rows.Count == 0)
+                        {
+                            MessageBox.Show("Độc giả không tồn tại");
+                            dgvDsUser.DataSource = null;
+                            return;
+                        }
+                        dgvDsUser.DataSource = dt;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
+            }
         }
     }
 }

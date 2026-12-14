@@ -32,7 +32,6 @@ namespace QuanLyThuVien
             this.label1 = new System.Windows.Forms.Label();
             this.btnDangKy = new System.Windows.Forms.Button();
             this.panelMain = new System.Windows.Forms.Panel();
-            this.btnClose = new System.Windows.Forms.Button();
             this.label2 = new System.Windows.Forms.Label();
             this.lblTitle = new System.Windows.Forms.Label();
             this.lblSubtitle = new System.Windows.Forms.Label();
@@ -51,7 +50,7 @@ namespace QuanLyThuVien
             this.dtNgaySinh.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dtNgaySinh.Location = new System.Drawing.Point(135, 202);
             this.dtNgaySinh.Name = "dtNgaySinh";
-            this.dtNgaySinh.Size = new System.Drawing.Size(317, 26);
+            this.dtNgaySinh.Size = new System.Drawing.Size(317, 23);
             this.dtNgaySinh.TabIndex = 11;
             // 
             // txtDC
@@ -68,7 +67,7 @@ namespace QuanLyThuVien
             this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             this.txtEmail.Location = new System.Drawing.Point(164, 205);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(265, 25);
+            this.txtEmail.Size = new System.Drawing.Size(265, 22);
             this.txtEmail.TabIndex = 6;
             // 
             // txtSDT
@@ -76,7 +75,7 @@ namespace QuanLyThuVien
             this.txtSDT.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             this.txtSDT.Location = new System.Drawing.Point(164, 127);
             this.txtSDT.Name = "txtSDT";
-            this.txtSDT.Size = new System.Drawing.Size(265, 25);
+            this.txtSDT.Size = new System.Drawing.Size(265, 22);
             this.txtSDT.TabIndex = 4;
             // 
             // txtTen
@@ -84,7 +83,7 @@ namespace QuanLyThuVien
             this.txtTen.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             this.txtTen.Location = new System.Drawing.Point(164, 62);
             this.txtTen.Name = "txtTen";
-            this.txtTen.Size = new System.Drawing.Size(265, 25);
+            this.txtTen.Size = new System.Drawing.Size(265, 22);
             this.txtTen.TabIndex = 2;
             // 
             // grGTinh
@@ -105,7 +104,7 @@ namespace QuanLyThuVien
             this.rbtnNam.AutoSize = true;
             this.rbtnNam.Location = new System.Drawing.Point(105, 13);
             this.rbtnNam.Name = "rbtnNam";
-            this.rbtnNam.Size = new System.Drawing.Size(65, 24);
+            this.rbtnNam.Size = new System.Drawing.Size(55, 21);
             this.rbtnNam.TabIndex = 0;
             this.rbtnNam.Text = "Nam";
             this.rbtnNam.UseVisualStyleBackColor = true;
@@ -115,7 +114,7 @@ namespace QuanLyThuVien
             this.rbtnNu.AutoSize = true;
             this.rbtnNu.Location = new System.Drawing.Point(190, 13);
             this.rbtnNu.Name = "rbtnNu";
-            this.rbtnNu.Size = new System.Drawing.Size(51, 24);
+            this.rbtnNu.Size = new System.Drawing.Size(44, 21);
             this.rbtnNu.TabIndex = 1;
             this.rbtnNu.Text = "Nữ";
             this.rbtnNu.UseVisualStyleBackColor = true;
@@ -127,7 +126,7 @@ namespace QuanLyThuVien
             this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
             this.label7.Location = new System.Drawing.Point(36, 205);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(83, 20);
+            this.label7.Size = new System.Drawing.Size(71, 17);
             this.label7.TabIndex = 10;
             this.label7.Text = "Ngày sinh";
             // 
@@ -138,7 +137,7 @@ namespace QuanLyThuVien
             this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
             this.label6.Location = new System.Drawing.Point(36, 116);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(61, 20);
+            this.label6.Size = new System.Drawing.Size(51, 17);
             this.label6.TabIndex = 8;
             this.label6.Text = "Địa chỉ";
             // 
@@ -149,7 +148,7 @@ namespace QuanLyThuVien
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
             this.label4.Location = new System.Drawing.Point(19, 208);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(51, 20);
+            this.label4.Size = new System.Drawing.Size(42, 17);
             this.label4.TabIndex = 5;
             this.label4.Text = "Email";
             // 
@@ -160,7 +159,7 @@ namespace QuanLyThuVien
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
             this.label3.Location = new System.Drawing.Point(19, 130);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(106, 20);
+            this.label3.Size = new System.Drawing.Size(91, 17);
             this.label3.TabIndex = 3;
             this.label3.Text = "Số điện thoại";
             // 
@@ -171,7 +170,7 @@ namespace QuanLyThuVien
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
             this.label1.Location = new System.Drawing.Point(19, 65);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(81, 20);
+            this.label1.Size = new System.Drawing.Size(69, 17);
             this.label1.TabIndex = 1;
             this.label1.Text = "Họ và tên";
             // 
@@ -198,7 +197,6 @@ namespace QuanLyThuVien
             | System.Windows.Forms.AnchorStyles.Right)));
             this.panelMain.BackColor = System.Drawing.Color.White;
             this.panelMain.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panelMain.Controls.Add(this.btnClose);
             this.panelMain.Controls.Add(this.label2);
             this.panelMain.Controls.Add(this.lblTitle);
             this.panelMain.Controls.Add(this.lblSubtitle);
@@ -210,22 +208,6 @@ namespace QuanLyThuVien
             this.panelMain.Size = new System.Drawing.Size(1053, 500);
             this.panelMain.TabIndex = 0;
             // 
-            // btnClose
-            // 
-            this.btnClose.BackColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnClose.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnClose.FlatAppearance.BorderSize = 0;
-            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClose.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
-            this.btnClose.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(190)))));
-            this.btnClose.Location = new System.Drawing.Point(831, 410);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(86, 37);
-            this.btnClose.TabIndex = 6;
-            this.btnClose.Text = "Thoát";
-            this.btnClose.UseVisualStyleBackColor = false;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
-            // 
             // label2
             // 
             this.label2.AutoSize = true;
@@ -233,7 +215,7 @@ namespace QuanLyThuVien
             this.label2.ForeColor = System.Drawing.Color.Gray;
             this.label2.Location = new System.Drawing.Point(530, 379);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(246, 18);
+            this.label2.Size = new System.Drawing.Size(206, 15);
             this.label2.TabIndex = 5;
             this.label2.Text = "Vui lòng kiểm tra thông tin chính xác!";
             // 
@@ -244,7 +226,7 @@ namespace QuanLyThuVien
             this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
             this.lblTitle.Location = new System.Drawing.Point(24, 18);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(375, 39);
+            this.lblTitle.Size = new System.Drawing.Size(303, 31);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "TẠO HỒ SƠ ĐỘC GIẢ";
             // 
@@ -255,7 +237,7 @@ namespace QuanLyThuVien
             this.lblSubtitle.ForeColor = System.Drawing.Color.Gray;
             this.lblSubtitle.Location = new System.Drawing.Point(27, 55);
             this.lblSubtitle.Name = "lblSubtitle";
-            this.lblSubtitle.Size = new System.Drawing.Size(307, 18);
+            this.lblSubtitle.Size = new System.Drawing.Size(257, 15);
             this.lblSubtitle.TabIndex = 1;
             this.lblSubtitle.Text = "Vui lòng điền đầy đủ thông tin để tạo tài khoản";
             // 
@@ -282,7 +264,7 @@ namespace QuanLyThuVien
             this.lblThongTin.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
             this.lblThongTin.Location = new System.Drawing.Point(17, 12);
             this.lblThongTin.Name = "lblThongTin";
-            this.lblThongTin.Size = new System.Drawing.Size(179, 25);
+            this.lblThongTin.Size = new System.Drawing.Size(147, 20);
             this.lblThongTin.TabIndex = 0;
             this.lblThongTin.Text = "Thông tin độc giả";
             // 
@@ -344,6 +326,5 @@ namespace QuanLyThuVien
         private System.Windows.Forms.Label lblThongTin;
         private System.Windows.Forms.Panel panelTaiKhoan;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Button btnClose;
     }
 }

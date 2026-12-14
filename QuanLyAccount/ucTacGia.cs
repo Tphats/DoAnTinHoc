@@ -202,7 +202,9 @@ namespace QuanLyThuVien
             }
         }
 
-
-
+        private void bntLamMoi_Click(object sender, EventArgs e)
+        {
+            LoadTacGia();
+        }
     }
 }

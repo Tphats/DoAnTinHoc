@@ -165,31 +165,22 @@ namespace QuanLyThuVien
                 try
                 {
                     conn.Open();
-                    string TenDangNhap=txtTimKiem.Text.Trim();
-                    string sqlkiemtra= @"select count(*) from TaiKhoan
-                                        where TenDangNhap = @TenDN ";
-                    using (SqlCommand cmd = new SqlCommand(sqlkiemtra,conn))
-                    {
-                        cmd.Parameters.AddWithValue("@TenDN", TenDangNhap);
-                        object kq = cmd.ExecuteScalar();
-                        if(kq != null && kq != DBNull.Value)
-                        {
-                            if(Convert.ToInt32(kq) == 0)
-                            {
-                                MessageBox.Show("Tên đăng nhập không tồn tại!");
-                                return;
-                            }   
-                        }    
-                    }    
-                    string sql = @"select * from TaiKhoan where TenDangNhap = @TenDN";
+                    string TenDangNhap = txtTimKiem.Text.Trim();
+                    string sql = @"select * from TaiKhoan where TenDangNhap like @TenDN";
                     using (SqlCommand cmd = new SqlCommand(sql, conn))
                     {
 
 
-                        cmd.Parameters.AddWithValue("@TenDN", TenDangNhap);
-                        SqlDataAdapter adapter= new SqlDataAdapter(cmd);
+                        cmd.Parameters.AddWithValue("@TenDN", "%" + TenDangNhap + "%");
+                        SqlDataAdapter adapter = new SqlDataAdapter(cmd);
                         DataTable dt = new DataTable();
                         adapter.Fill(dt);
+                        if (dt.Rows.Count == 0)
+                        {
+                            MessageBox.Show("Tên đăng nhập không tồn tại");
+                            dgvDsUser.DataSource = null;
+                            return;
+                        }
                         dgvDsUser.DataSource = dt;
                     }
                 }

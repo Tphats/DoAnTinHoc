@@ -34,7 +34,7 @@ namespace QuanLyThuVien
 
         private void btnThemSach_Click(object sender, EventArgs e)
         {
-            if (cboMaDG.Text == "")
+            if (cboTenDG.Text == "")
                 return;
             using (SqlConnection conn = Connect.GetConnection())
             {
@@ -94,7 +94,7 @@ namespace QuanLyThuVien
 
         private void btnLapPM_Click(object sender, EventArgs e)
         {
-            if (cboMaDG.Text == "")
+            if (cboTenDG.Text == "")
                 return;
             if (dtHanTra.Value.Date <= dtNgayMuon.Value.Date)
             {
@@ -120,7 +120,7 @@ namespace QuanLyThuVien
                                     SELECT CAST(SCOPE_IDENTITY() AS INT);";//ép kiểu MãPM thành int
                     using (SqlCommand cmd = new SqlCommand(sql, conn, tran))
                     {
-                        cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = Convert.ToInt32(cboMaDG.SelectedValue);
+                        cmd.Parameters.Add("@MaDocGia", SqlDbType.Int).Value = Convert.ToInt32(cboTenDG.SelectedValue);
                         cmd.Parameters.Add("@NgayMuon", SqlDbType.Date).Value = dtNgayMuon.Value;
                         cmd.Parameters.Add("@HanTra", SqlDbType.Date).Value = dtHanTra.Value;
                         cmd.Parameters.Add("@TrangThai", SqlDbType.NVarChar, 30).Value = "Đang Mượn";
@@ -195,10 +195,10 @@ namespace QuanLyThuVien
                         DataTable dt = new DataTable();
                         da.Fill(dt);
 
-                        cboMaDG.DataSource = dt;
-                        cboMaDG.DisplayMember = "HoTen";
-                        cboMaDG.ValueMember = "MaDocGia";
-                        cboMaDG.SelectedIndex = -1;
+                        cboTenDG.DataSource = dt;
+                        cboTenDG.DisplayMember = "HoTen";
+                        cboTenDG.ValueMember = "MaDocGia";
+                        cboTenDG.SelectedIndex = -1;
                     }
                 }
                 catch (Exception ex)
@@ -493,6 +493,85 @@ namespace QuanLyThuVien
             {
                 lblLoc.Text = "Tên nhà xuất bản:";
                 LoadNXB();
+            }
+        }
+
+        private void btnSearch_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                DBConnection db = new DBConnection();
+
+                using (SqlConnection conn = db.GetConnection())
+                {
+                    conn.Open();
+
+                    string sql = @"
+            SELECT
+                s.MaSach,
+                s.TenSach,
+                tg.TenTacGia,
+                nxb.TenNXB,
+                tl.TenTheLoai,
+                s.SoLuong,s.SoLuongCon,
+                s.NamXuatBan
+            FROM Sach s
+            INNER JOIN TacGia tg
+                ON s.MaTacGia = tg.MaTacGia
+            INNER JOIN NhaXuatBan nxb
+                ON s.MaNXB = nxb.MaNXB
+            INNER JOIN TheLoai tl
+                ON s.MaTheLoai = tl.MaTheLoai
+            WHERE
+                s.TenSach LIKE @TuKhoa
+                OR tg.TenTacGia LIKE @TuKhoa
+                OR nxb.TenNXB LIKE @TuKhoa
+                OR tl.TenTheLoai LIKE @TuKhoa";
+
+                    SqlDataAdapter da =
+                        new SqlDataAdapter(sql, conn);
+
+                    da.SelectCommand.Parameters.AddWithValue(
+                        "@TuKhoa",
+                        "%" + txtSearch.Text.Trim() + "%");
+
+                    DataTable dt = new DataTable();
+
+                    da.Fill(dt);
+
+                    dgvDSSach.DataSource = dt;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        private void btnSearch_DG_Click(object sender, EventArgs e)
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"select HoTen, MaDocGia from DocGia
+                                    where HoTen like @maDG";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@maDG", "%" + cboTenDG.Text.Trim() + "%");
+                        SqlDataAdapter ap = new SqlDataAdapter(cmd);
+                        DataTable dt = new DataTable();
+                        ap.Fill(dt);
+                        cboTenDG.DataSource = dt;
+                        cboTenDG.DisplayMember = "HoTen";
+                        cboTenDG.ValueMember = "MaDocGia";
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                }
             }
         }
     }

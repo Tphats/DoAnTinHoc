@@ -29,6 +29,12 @@ namespace QuanLyThuVien
                     string tenDN = TaiKhoanDangNhap.TenDangNhap; // Lấy tên đăng nhập từ lớp TaiKhoanDangNhap
                     string matKhauCu = txtMatKhauCu.Text;
                     string matKhauMoi = txtMatKhauMoi.Text;
+                    //Kiểm tra xem mật khẩu mới có trùng với mật khẩu cũ không
+                    if(matKhauCu == matKhauMoi)
+                    {
+                        MessageBox.Show("Mật khẩu mới không được trùng với mật khẩu cũ");
+                        return;
+                    }    
                     //Kiểm tra xem mật khẩu cũ có đúng không
                     if(matKhauCu != TaiKhoanDangNhap.MatKhau)
                     {
@@ -49,6 +55,11 @@ namespace QuanLyThuVien
                         cmd.Parameters.AddWithValue("@TenDN", tenDN);
                         cmd.ExecuteNonQuery();
                         MessageBox.Show("Đổi mật khẩu thành công!");
+                        TaiKhoanDangNhap.MatKhau = matKhauMoi;
+
+                        txtMatKhauCu.Clear();
+                        txtMatKhauMoi.Clear();
+                        txtXacNhanMatKhau.Clear();
                     }
                 }
                 catch (Exception ex)
