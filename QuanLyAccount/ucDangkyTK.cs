@@ -79,7 +79,7 @@ namespace QuanLyThuVien
                             if (rbtnNam.Checked)
                                 cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nam";
                             else
-                                cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nu";
+                                cmd.Parameters.Add("@GioiTinh", SqlDbType.NVarChar, 10).Value = "Nữ";
                             cmd.Parameters.Add("@DiaChi", SqlDbType.NVarChar, 200).Value = txtDC.Text;
                             
                             cmd.Parameters.Add("@SDT", SqlDbType.VarChar, 15).Value = txtSDT.Text;

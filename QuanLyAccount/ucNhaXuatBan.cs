@@ -199,5 +199,10 @@ WHERE MaNXB = @MaNXB";
                 Application.Exit(); 
             }
         }
+
+        private void bntLamMoi_Click(object sender, EventArgs e)
+        {
+            LoadNXB();
+        }
     }
 }

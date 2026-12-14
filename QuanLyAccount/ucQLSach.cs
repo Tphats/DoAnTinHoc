@@ -30,7 +30,7 @@ namespace QuanLyThuVien
             {
                 conn.Open();
 
-                string sql = @"SELECT s.MaSach,s.TenSach,tg.TenTacGia,nxb.TenNXB, tl.TenTheLoai,s.SoLuong,
+                string sql = @"SELECT s.MaSach,s.TenSach,tg.TenTacGia,nxb.TenNXB, tl.TenTheLoai,s.SoLuong,s.SoLuongCon,
     s.NamXuatBan
 FROM Sach s
 INNER JOIN TacGia tg
@@ -58,6 +58,7 @@ INNER JOIN TheLoai tl
                 dgvSach.Columns["TenNXB"].HeaderText = "Nhà xuất bản";
                 dgvSach.Columns["TenTheLoai"].HeaderText = "Thể loại";
                 dgvSach.Columns["SoLuong"].HeaderText = "Số lượng";
+                dgvSach.Columns["SoLuongCon"].HeaderText = "Số lượng còn trong kho";
                 dgvSach.Columns["NamXuatBan"].HeaderText = "Năm xuất bản";
 
             }
@@ -258,10 +259,7 @@ INNER JOIN TheLoai tl
                     row.Cells["NamXuatBan"].Value != DBNull.Value
                 )
                 {
-                    dtpNamXB.Value =
-                        Convert.ToDateTime(
-                            row.Cells["NamXuatBan"].Value
-                        );
+                    dtpNamXB.Value = new DateTime(Convert.ToInt32(row.Cells["NamXuatBan"].Value), 1, 1);
                 }
             }
         }
@@ -425,7 +423,7 @@ INNER JOIN TheLoai tl
                 tg.TenTacGia,
                 nxb.TenNXB,
                 tl.TenTheLoai,
-                s.SoLuong,
+                s.SoLuong,s.SoLuongCon,
                 s.NamXuatBan
             FROM Sach s
             INNER JOIN TacGia tg

@@ -20,33 +20,7 @@ namespace QuanLyThuVien
             InitializeComponent();
             
         }
-        private void LoadMaPM()
-        {
-            using (SqlConnection conn = Connect.GetConnection())
-            {
-                try
-                {
-                    conn.Open();
-
-                    string sql = "SELECT MaPM FROM PhieuMuon";
-
-                    using (SqlDataAdapter da = new SqlDataAdapter(sql, conn))
-                    {
-                        DataTable dt = new DataTable();
-                        da.Fill(dt);
-
-                        cboMaPM.DataSource = dt;
-                        cboMaPM.DisplayMember = "MaPM";
-                        cboMaPM.ValueMember = "MaPM";
-                        cboMaPM.SelectedIndex = -1;
-                    }
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("Lỗi: " + ex.Message);
-                }
-            }
-        }
+        
         private void LoadTongQuan()
         {
             using (SqlConnection conn = Connect.GetConnection())
@@ -111,7 +85,7 @@ namespace QuanLyThuVien
         }
         private void btnThem_Click(object sender, EventArgs e)
         {
-            FrmChiTietPhieu frm = new FrmChiTietPhieu(txtMaPT.Text,cboMaPM.Text, "PT");
+            FrmChiTietPhieu frm = new FrmChiTietPhieu(txtMaPT.Text,txtMaPM.Text, "PT");
             frm.Show();
         }
 
@@ -122,7 +96,7 @@ namespace QuanLyThuVien
                 MessageBox.Show("Vui lòng nhập mã phiếu trả hoặc mã độc giả", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            FrmChiTietPhieu frm = new FrmChiTietPhieu(txtMaPT.Text, cboMaPM.Text , "PT");
+            FrmChiTietPhieu frm = new FrmChiTietPhieu(txtMaPT.Text, txtMaPM.Text , "PT");
             frm.Show();
         }
         private void LoadDgv()
@@ -133,22 +107,19 @@ namespace QuanLyThuVien
                 {
                     conn.Open();
                     string sql_DGV = @"SELECT 
-                                        PM.MaPM, PT.MaPT,
+                                        PM.MaPM, PT.MaPT, HoTen,
                                         NgayMuon,
                                         HanTra,
                                         PT.NgayTra,
                                         TrangThai,
                                         TenSach,
                                         CTPM.SoLuong,
-                                        CASE 
-                                            WHEN PT.NgayTra > PM.HanTra 
-                                            THEN DATEDIFF(DAY, PM.HanTra, PT.NgayTra) * 2000
-                                            ELSE 0
-                                        END AS 'Tiền Phạt'
+                                        TienPhat
                                         FROM PhieuTra PT
                                         JOIN PhieuMuon PM ON PM.MaPM = PT.MaPM
                                         JOIN ChiTietPhieuMuon CTPM ON PM.MaPM = CTPM.MaPM
-                                        JOIN Sach S ON S.MaSach = CTPM.MaSach;";
+                                        join DocGia DG on PM.MaDocGia=DG.MaDocGia
+                                        JOIN Sach S ON S.MaSach = CTPM.MaSach";
                     SqlDataAdapter adapter = new SqlDataAdapter(sql_DGV, conn);
                     DataTable dt = new DataTable();
                     adapter.Fill(dt);
@@ -174,7 +145,7 @@ namespace QuanLyThuVien
 
             DataGridViewRow row = dgvPT.Rows[e.RowIndex];
 
-            cboMaPM.Text = row.Cells["MaPM"].Value?.ToString();
+            txtMaPM.Text = row.Cells["MaPM"].Value?.ToString();
             txtMaPT.Text = row.Cells["MaPT"].Value?.ToString();
             cboTrangThai.Text =row.Cells["TrangThai"].Value?.ToString();
             dtNgayTra.Value = Convert.ToDateTime(row.Cells["NgayTra"].Value);
@@ -234,14 +205,13 @@ namespace QuanLyThuVien
         private void ucQLPhieuTra_Load(object sender, EventArgs e)
         {
             LoadTongQuan();
-            LoadMaPM();
             LoadDgv();
             LoadTen_Search();
         }
 
         private void btnSua_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(cboMaPM.Text))
+            if (string.IsNullOrWhiteSpace(txtMaPM.Text))
             {
                 MessageBox.Show("Vui lòng chọn phiếu trả cần sửa!");
                 return;
@@ -265,7 +235,7 @@ namespace QuanLyThuVien
                 using (SqlCommand cmd = new SqlCommand(sql, conn))
                 {
                     cmd.Parameters.AddWithValue("@NgayTra", dtNgayTra.Value.Date);
-                    cmd.Parameters.AddWithValue("@MaPM", cboMaPM.Text);
+                    cmd.Parameters.AddWithValue("@MaPM", txtMaPM.Text);
 
                     int kq = cmd.ExecuteNonQuery();
 
@@ -278,6 +248,48 @@ namespace QuanLyThuVien
                     {
                         MessageBox.Show("Không tìm thấy phiếu trả!");
                     }
+                }
+            }
+        }
+
+        private void btnTimKiem_Click(object sender, EventArgs e)
+        {
+            string maDG = cboTenDG.Text.Trim();
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"SELECT 
+                PM.MaPM, PT.MaPT,
+                Hoten,PM.NgayMuon,
+                PM.HanTra,
+                PT.NgayTra,
+                PM.TrangThai,
+                S.TenSach,
+                CTPM.SoLuong,
+                PT.TienPhat
+               FROM PhieuTra PT
+               JOIN PhieuMuon PM ON PM.MaPM = PT.MaPM
+               JOIN DocGia DG ON DG.MaDocGia = PM.MaDocGia
+               JOIN ChiTietPhieuMuon CTPM ON PM.MaPM = CTPM.MaPM
+               JOIN Sach S ON S.MaSach = CTPM.MaSach
+
+                                WHERE CAST(DG.MaDocGia AS VARCHAR(20)) = @MaDG
+                                OR DG.HoTen LIKE @HoTen";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.Add("@MaDG", SqlDbType.VarChar).Value = maDG;
+                        cmd.Parameters.Add("@HoTen", SqlDbType.NVarChar).Value = "%" + maDG + "%";
+                        SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+                        DataTable dt = new DataTable();
+                        adapter.Fill(dt);
+                        dgvPT.DataSource = dt;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
                 }
             }
         }

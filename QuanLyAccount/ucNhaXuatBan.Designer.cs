@@ -28,13 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucNhaXuatBan));
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.dgvNhaXuatBan = new System.Windows.Forms.DataGridView();
-            this.bntThoat = new System.Windows.Forms.Button();
             this.bntSua = new System.Windows.Forms.Button();
             this.bntXoa = new System.Windows.Forms.Button();
             this.bntThem = new System.Windows.Forms.Button();
@@ -49,6 +48,7 @@
             this.panel1 = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.bntLamMoi = new System.Windows.Forms.Button();
             this.groupBox3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvNhaXuatBan)).BeginInit();
             this.groupBox1.SuspendLayout();
@@ -74,57 +74,42 @@
             // dgvNhaXuatBan
             // 
             this.dgvNhaXuatBan.AllowUserToAddRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            this.dgvNhaXuatBan.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            this.dgvNhaXuatBan.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
             this.dgvNhaXuatBan.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvNhaXuatBan.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvNhaXuatBan.BackgroundColor = System.Drawing.Color.White;
             this.dgvNhaXuatBan.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvNhaXuatBan.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
+            dataGridViewCellStyle8.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle8.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvNhaXuatBan.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
             this.dgvNhaXuatBan.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvNhaXuatBan.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle9.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle9.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
+            dataGridViewCellStyle9.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvNhaXuatBan.DefaultCellStyle = dataGridViewCellStyle9;
             this.dgvNhaXuatBan.EnableHeadersVisualStyles = false;
             this.dgvNhaXuatBan.Location = new System.Drawing.Point(6, 26);
             this.dgvNhaXuatBan.Name = "dgvNhaXuatBan";
             this.dgvNhaXuatBan.ReadOnly = true;
             this.dgvNhaXuatBan.RowHeadersVisible = false;
             this.dgvNhaXuatBan.RowHeadersWidth = 51;
+            this.dgvNhaXuatBan.RowTemplate.Height = 32;
             this.dgvNhaXuatBan.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvNhaXuatBan.Size = new System.Drawing.Size(786, 204);
             this.dgvNhaXuatBan.TabIndex = 7;
             this.dgvNhaXuatBan.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvNhaXuatBan_CellClick);
-            // 
-            // bntThoat
-            // 
-            this.bntThoat.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.bntThoat.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.bntThoat.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
-            this.bntThoat.ForeColor = System.Drawing.Color.Black;
-            this.bntThoat.Image = ((System.Drawing.Image)(resources.GetObject("bntThoat.Image")));
-            this.bntThoat.Location = new System.Drawing.Point(693, 67);
-            this.bntThoat.Name = "bntThoat";
-            this.bntThoat.Size = new System.Drawing.Size(87, 51);
-            this.bntThoat.TabIndex = 29;
-            this.bntThoat.Text = "Thoát";
-            this.bntThoat.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.bntThoat.UseVisualStyleBackColor = false;
-            this.bntThoat.Click += new System.EventHandler(this.bntThoat_Click);
             // 
             // bntSua
             // 
@@ -200,7 +185,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(321, 31);
+            this.label5.Location = new System.Drawing.Point(330, 29);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(55, 19);
             this.label5.TabIndex = 4;
@@ -276,8 +261,8 @@
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.panel2.Controls.Add(this.bntLamMoi);
             this.panel2.Controls.Add(this.groupBox1);
-            this.panel2.Controls.Add(this.bntThoat);
             this.panel2.Controls.Add(this.bntThem);
             this.panel2.Controls.Add(this.bntSua);
             this.panel2.Controls.Add(this.bntXoa);
@@ -286,6 +271,22 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(792, 127);
             this.panel2.TabIndex = 31;
+            // 
+            // bntLamMoi
+            // 
+            this.bntLamMoi.BackColor = System.Drawing.Color.Tan;
+            this.bntLamMoi.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.bntLamMoi.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.bntLamMoi.ForeColor = System.Drawing.SystemColors.Control;
+            this.bntLamMoi.Image = global::QuanLyThuVien.Properties.Resources.icon_xemdanhsach;
+            this.bntLamMoi.Location = new System.Drawing.Point(690, 67);
+            this.bntLamMoi.Name = "bntLamMoi";
+            this.bntLamMoi.Size = new System.Drawing.Size(90, 51);
+            this.bntLamMoi.TabIndex = 37;
+            this.bntLamMoi.Text = "Làm mới";
+            this.bntLamMoi.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.bntLamMoi.UseVisualStyleBackColor = false;
+            this.bntLamMoi.Click += new System.EventHandler(this.bntLamMoi_Click);
             // 
             // ucNhaXuatBan
             // 
@@ -312,7 +313,6 @@
 
         private System.Windows.Forms.GroupBox groupBox3;
         private System.Windows.Forms.DataGridView dgvNhaXuatBan;
-        private System.Windows.Forms.Button bntThoat;
         private System.Windows.Forms.Button bntSua;
         private System.Windows.Forms.Button bntXoa;
         private System.Windows.Forms.Button bntThem;
@@ -327,5 +327,6 @@
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Button bntLamMoi;
     }
 }

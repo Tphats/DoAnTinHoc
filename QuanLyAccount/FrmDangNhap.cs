@@ -104,5 +104,14 @@ namespace QuanLyThuVien
         {
             txtMK.UseSystemPasswordChar = !checkMK.Checked;
         }
+
+        private void btnThoat_Click(object sender, EventArgs e)
+        {
+            DialogResult rs = MessageBox.Show("Bạn có muốn thoát chương trình ", "Thông báo", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (rs == DialogResult.Yes)
+            {
+                Application.Exit();
+            }
+        }
     }
 }

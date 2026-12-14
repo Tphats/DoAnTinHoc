@@ -46,6 +46,7 @@
             this.itemDoiMK = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.itemDangXuat = new System.Windows.Forms.ToolStripMenuItem();
+            this.thoatToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pnl_Main.SuspendLayout();
             this.Pnl_Sidebar.SuspendLayout();
             this.pnl_Top.SuspendLayout();
@@ -257,33 +258,42 @@
             this.cmsTaiKhoan.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.cmsTaiKhoan.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.itemDoiMK,
+            this.itemDangXuat,
             this.toolStripSeparator1,
-            this.itemDangXuat});
+            this.thoatToolStripMenuItem});
             this.cmsTaiKhoan.Name = "cmsTaiKhoan";
-            this.cmsTaiKhoan.Size = new System.Drawing.Size(162, 86);
+            this.cmsTaiKhoan.Size = new System.Drawing.Size(181, 132);
             // 
             // itemDoiMK
             // 
-            this.itemDoiMK.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
+            this.itemDoiMK.ForeColor = System.Drawing.SystemColors.ControlText;
             this.itemDoiMK.Name = "itemDoiMK";
             this.itemDoiMK.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDoiMK.Size = new System.Drawing.Size(177, 38);
+            this.itemDoiMK.Size = new System.Drawing.Size(196, 38);
             this.itemDoiMK.Text = "Đổi mật khẩu";
             this.itemDoiMK.Click += new System.EventHandler(this.itemDoiMK_Click);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(158, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(177, 6);
             // 
             // itemDangXuat
             // 
-            this.itemDangXuat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(57)))), ((int)(((byte)(43)))));
+            this.itemDangXuat.ForeColor = System.Drawing.Color.Blue;
             this.itemDangXuat.Name = "itemDangXuat";
             this.itemDangXuat.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDangXuat.Size = new System.Drawing.Size(177, 38);
+            this.itemDangXuat.Size = new System.Drawing.Size(196, 38);
             this.itemDangXuat.Text = "Đăng xuất";
             this.itemDangXuat.Click += new System.EventHandler(this.itemDangXuat_Click);
+            // 
+            // thoatToolStripMenuItem
+            // 
+            this.thoatToolStripMenuItem.ForeColor = System.Drawing.Color.Red;
+            this.thoatToolStripMenuItem.Name = "thoatToolStripMenuItem";
+            this.thoatToolStripMenuItem.Size = new System.Drawing.Size(180, 24);
+            this.thoatToolStripMenuItem.Text = "Thoát";
+            this.thoatToolStripMenuItem.Click += new System.EventHandler(this.thoatToolStripMenuItem_Click);
             // 
             // FrmAdmin
             // 
@@ -321,6 +331,7 @@
         private System.Windows.Forms.ToolStripMenuItem itemDangXuat;
         private System.Windows.Forms.Button btnQLPhieuMuon;
         private System.Windows.Forms.Button btnQuaHan;
+        private System.Windows.Forms.ToolStripMenuItem thoatToolStripMenuItem;
     }
 }
 

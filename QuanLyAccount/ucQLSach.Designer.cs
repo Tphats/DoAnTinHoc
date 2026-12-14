@@ -29,9 +29,9 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ucQLSach));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dtpNamXB = new System.Windows.Forms.DateTimePicker();
             this.txtSoLuong = new System.Windows.Forms.TextBox();
             this.label9 = new System.Windows.Forms.Label();
@@ -44,7 +44,6 @@
             this.label4 = new System.Windows.Forms.Label();
             this.bntSua = new System.Windows.Forms.Button();
             this.bntLamMoi = new System.Windows.Forms.Button();
-            this.bntThoat = new System.Windows.Forms.Button();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.dgvSach = new System.Windows.Forms.DataGridView();
             this.bntThem = new System.Windows.Forms.Button();
@@ -69,95 +68,98 @@
             // dtpNamXB
             // 
             this.dtpNamXB.CustomFormat = "yyyy";
-            this.dtpNamXB.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
+            this.dtpNamXB.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.dtpNamXB.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
-            this.dtpNamXB.Location = new System.Drawing.Point(445, 29);
+            this.dtpNamXB.Location = new System.Drawing.Point(491, 25);
             this.dtpNamXB.Name = "dtpNamXB";
-            this.dtpNamXB.Size = new System.Drawing.Size(221, 23);
+            this.dtpNamXB.Size = new System.Drawing.Size(221, 25);
             this.dtpNamXB.TabIndex = 16;
             // 
             // txtSoLuong
             // 
-            this.txtSoLuong.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
-            this.txtSoLuong.Location = new System.Drawing.Point(445, 97);
+            this.txtSoLuong.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.txtSoLuong.Location = new System.Drawing.Point(491, 94);
+            this.txtSoLuong.Multiline = true;
             this.txtSoLuong.Name = "txtSoLuong";
-            this.txtSoLuong.Size = new System.Drawing.Size(221, 23);
+            this.txtSoLuong.Size = new System.Drawing.Size(221, 28);
             this.txtSoLuong.TabIndex = 15;
             // 
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label9.Location = new System.Drawing.Point(339, 98);
+            this.label9.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.label9.Location = new System.Drawing.Point(379, 95);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(87, 15);
+            this.label9.Size = new System.Drawing.Size(102, 19);
             this.label9.TabIndex = 9;
             this.label9.Text = "Số Lượng Tổng";
             // 
             // txtTenSach
             // 
-            this.txtTenSach.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
-            this.txtTenSach.Location = new System.Drawing.Point(79, 59);
+            this.txtTenSach.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.txtTenSach.Location = new System.Drawing.Point(98, 61);
+            this.txtTenSach.Multiline = true;
             this.txtTenSach.Name = "txtTenSach";
-            this.txtTenSach.Size = new System.Drawing.Size(237, 23);
+            this.txtTenSach.Size = new System.Drawing.Size(232, 28);
             this.txtTenSach.TabIndex = 8;
             // 
             // txtMaSach
             // 
-            this.txtMaSach.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
-            this.txtMaSach.Location = new System.Drawing.Point(79, 26);
+            this.txtMaSach.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.txtMaSach.Location = new System.Drawing.Point(98, 28);
+            this.txtMaSach.Multiline = true;
             this.txtMaSach.Name = "txtMaSach";
             this.txtMaSach.ReadOnly = true;
-            this.txtMaSach.Size = new System.Drawing.Size(237, 23);
+            this.txtMaSach.Size = new System.Drawing.Size(232, 26);
             this.txtMaSach.TabIndex = 7;
             // 
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label8.Location = new System.Drawing.Point(371, 65);
+            this.label8.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.label8.Location = new System.Drawing.Point(410, 62);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(51, 15);
+            this.label8.Size = new System.Drawing.Size(60, 19);
             this.label8.TabIndex = 6;
             this.label8.Text = "Thể Loại";
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label7.Location = new System.Drawing.Point(339, 34);
+            this.label7.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.label7.Location = new System.Drawing.Point(379, 30);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(83, 15);
+            this.label7.Size = new System.Drawing.Size(97, 19);
             this.label7.TabIndex = 3;
             this.label7.Text = "Năm Xuất Bản";
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.label6.Location = new System.Drawing.Point(0, 136);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(79, 15);
+            this.label6.Size = new System.Drawing.Size(93, 19);
             this.label6.TabIndex = 5;
             this.label6.Text = "Nhà Xuất Bản";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label5.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.label5.Location = new System.Drawing.Point(9, 97);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(44, 15);
+            this.label5.Size = new System.Drawing.Size(51, 19);
             this.label5.TabIndex = 4;
             this.label5.Text = "Tác Giả";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.label4.Location = new System.Drawing.Point(9, 66);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(53, 15);
+            this.label4.Size = new System.Drawing.Size(62, 19);
             this.label4.TabIndex = 3;
             this.label4.Text = "Tên Sách";
             // 
@@ -168,7 +170,7 @@
             this.bntSua.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntSua.ForeColor = System.Drawing.Color.White;
             this.bntSua.Image = ((System.Drawing.Image)(resources.GetObject("bntSua.Image")));
-            this.bntSua.Location = new System.Drawing.Point(718, 47);
+            this.bntSua.Location = new System.Drawing.Point(762, 68);
             this.bntSua.Name = "bntSua";
             this.bntSua.Size = new System.Drawing.Size(88, 39);
             this.bntSua.TabIndex = 22;
@@ -184,30 +186,14 @@
             this.bntLamMoi.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntLamMoi.ForeColor = System.Drawing.SystemColors.Control;
             this.bntLamMoi.Image = global::QuanLyThuVien.Properties.Resources.icon_xemdanhsach;
-            this.bntLamMoi.Location = new System.Drawing.Point(816, 92);
+            this.bntLamMoi.Location = new System.Drawing.Point(860, 67);
             this.bntLamMoi.Name = "bntLamMoi";
-            this.bntLamMoi.Size = new System.Drawing.Size(96, 69);
+            this.bntLamMoi.Size = new System.Drawing.Size(93, 41);
             this.bntLamMoi.TabIndex = 21;
-            this.bntLamMoi.Text = " Xem Danh Sách";
+            this.bntLamMoi.Text = "Làm mới";
             this.bntLamMoi.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.bntLamMoi.UseVisualStyleBackColor = false;
             this.bntLamMoi.Click += new System.EventHandler(this.btnLamMoi_Click);
-            // 
-            // bntThoat
-            // 
-            this.bntThoat.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.bntThoat.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.bntThoat.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
-            this.bntThoat.ForeColor = System.Drawing.Color.Black;
-            this.bntThoat.Image = ((System.Drawing.Image)(resources.GetObject("bntThoat.Image")));
-            this.bntThoat.Location = new System.Drawing.Point(816, 47);
-            this.bntThoat.Name = "bntThoat";
-            this.bntThoat.Size = new System.Drawing.Size(90, 40);
-            this.bntThoat.TabIndex = 19;
-            this.bntThoat.Text = "Thoát";
-            this.bntThoat.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.bntThoat.UseVisualStyleBackColor = false;
-            this.bntThoat.Click += new System.EventHandler(this.btnThoat_Click);
             // 
             // groupBox3
             // 
@@ -219,7 +205,7 @@
             this.groupBox3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
             this.groupBox3.Location = new System.Drawing.Point(3, 251);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(946, 195);
+            this.groupBox3.Size = new System.Drawing.Size(1326, 321);
             this.groupBox3.TabIndex = 20;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "DANH SÁCH SÁCH";
@@ -227,39 +213,40 @@
             // dgvSach
             // 
             this.dgvSach.AllowUserToAddRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            this.dgvSach.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            this.dgvSach.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvSach.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvSach.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvSach.BackgroundColor = System.Drawing.Color.White;
             this.dgvSach.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvSach.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(58)))), ((int)(((byte)(107)))));
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvSach.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             this.dgvSach.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvSach.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            dataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(249)))), ((int)(((byte)(253)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(42)))), ((int)(((byte)(85)))));
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvSach.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgvSach.EnableHeadersVisualStyles = false;
             this.dgvSach.Location = new System.Drawing.Point(-2, 26);
             this.dgvSach.Name = "dgvSach";
             this.dgvSach.ReadOnly = true;
             this.dgvSach.RowHeadersVisible = false;
             this.dgvSach.RowHeadersWidth = 51;
+            this.dgvSach.RowTemplate.Height = 32;
             this.dgvSach.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvSach.Size = new System.Drawing.Size(949, 169);
+            this.dgvSach.Size = new System.Drawing.Size(1329, 289);
             this.dgvSach.TabIndex = 7;
             this.dgvSach.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvSach_CellClick);
             // 
@@ -270,7 +257,7 @@
             this.bntThem.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntThem.ForeColor = System.Drawing.Color.White;
             this.bntThem.Image = ((System.Drawing.Image)(resources.GetObject("bntThem.Image")));
-            this.bntThem.Location = new System.Drawing.Point(716, 2);
+            this.bntThem.Location = new System.Drawing.Point(760, 23);
             this.bntThem.Name = "bntThem";
             this.bntThem.Size = new System.Drawing.Size(90, 39);
             this.bntThem.TabIndex = 16;
@@ -282,10 +269,10 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.label3.Location = new System.Drawing.Point(9, 34);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(52, 15);
+            this.label3.Size = new System.Drawing.Size(61, 19);
             this.label3.TabIndex = 2;
             this.label3.Text = "Mã Sách";
             // 
@@ -296,9 +283,9 @@
             this.bntTim.Font = new System.Drawing.Font("Segoe UI Semibold", 9.5F);
             this.bntTim.ForeColor = System.Drawing.Color.White;
             this.bntTim.Image = ((System.Drawing.Image)(resources.GetObject("bntTim.Image")));
-            this.bntTim.Location = new System.Drawing.Point(718, 90);
+            this.bntTim.Location = new System.Drawing.Point(1189, 72);
             this.bntTim.Name = "bntTim";
-            this.bntTim.Size = new System.Drawing.Size(88, 68);
+            this.bntTim.Size = new System.Drawing.Size(122, 33);
             this.bntTim.TabIndex = 7;
             this.bntTim.Text = "Tìm Kiếm";
             this.bntTim.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -312,9 +299,9 @@
             this.bntXoa.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.bntXoa.ForeColor = System.Drawing.Color.White;
             this.bntXoa.Image = ((System.Drawing.Image)(resources.GetObject("bntXoa.Image")));
-            this.bntXoa.Location = new System.Drawing.Point(816, 2);
+            this.bntXoa.Location = new System.Drawing.Point(860, 23);
             this.bntXoa.Name = "bntXoa";
-            this.bntXoa.Size = new System.Drawing.Size(90, 39);
+            this.bntXoa.Size = new System.Drawing.Size(93, 39);
             this.bntXoa.TabIndex = 17;
             this.bntXoa.Text = "Xóa";
             this.bntXoa.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -333,7 +320,6 @@
             this.groupBox1.Controls.Add(this.bntTim);
             this.groupBox1.Controls.Add(this.bntSua);
             this.groupBox1.Controls.Add(this.dtpNamXB);
-            this.groupBox1.Controls.Add(this.bntThoat);
             this.groupBox1.Controls.Add(this.txtSoLuong);
             this.groupBox1.Controls.Add(this.bntThem);
             this.groupBox1.Controls.Add(this.bntXoa);
@@ -350,56 +336,58 @@
             this.groupBox1.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
             this.groupBox1.Location = new System.Drawing.Point(0, 66);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(949, 163);
+            this.groupBox1.Size = new System.Drawing.Size(1329, 163);
             this.groupBox1.TabIndex = 15;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Thông Tin Sách";
             // 
             // cmbTheLoai
             // 
+            this.cmbTheLoai.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.cmbTheLoai.FormattingEnabled = true;
-            this.cmbTheLoai.Location = new System.Drawing.Point(445, 60);
+            this.cmbTheLoai.Location = new System.Drawing.Point(491, 57);
             this.cmbTheLoai.Margin = new System.Windows.Forms.Padding(2);
             this.cmbTheLoai.Name = "cmbTheLoai";
-            this.cmbTheLoai.Size = new System.Drawing.Size(221, 28);
+            this.cmbTheLoai.Size = new System.Drawing.Size(221, 25);
             this.cmbTheLoai.TabIndex = 27;
             // 
             // cmbNXB
             // 
+            this.cmbNXB.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.cmbNXB.FormattingEnabled = true;
-            this.cmbNXB.Location = new System.Drawing.Point(79, 128);
+            this.cmbNXB.Location = new System.Drawing.Point(98, 130);
             this.cmbNXB.Margin = new System.Windows.Forms.Padding(2);
             this.cmbNXB.Name = "cmbNXB";
-            this.cmbNXB.Size = new System.Drawing.Size(237, 28);
+            this.cmbNXB.Size = new System.Drawing.Size(232, 25);
             this.cmbNXB.TabIndex = 26;
             // 
             // cmbTacGia
             // 
+            this.cmbTacGia.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
             this.cmbTacGia.FormattingEnabled = true;
-            this.cmbTacGia.Location = new System.Drawing.Point(79, 92);
+            this.cmbTacGia.Location = new System.Drawing.Point(98, 94);
             this.cmbTacGia.Margin = new System.Windows.Forms.Padding(2);
             this.cmbTacGia.Name = "cmbTacGia";
-            this.cmbTacGia.Size = new System.Drawing.Size(237, 28);
+            this.cmbTacGia.Size = new System.Drawing.Size(232, 25);
             this.cmbTacGia.TabIndex = 25;
             // 
             // txtTimKiem
             // 
             this.txtTimKiem.Font = new System.Drawing.Font("Segoe UI Semibold", 9F);
-            this.txtTimKiem.Location = new System.Drawing.Point(445, 128);
+            this.txtTimKiem.Location = new System.Drawing.Point(962, 76);
             this.txtTimKiem.Name = "txtTimKiem";
             this.txtTimKiem.Size = new System.Drawing.Size(221, 23);
             this.txtTimKiem.TabIndex = 24;
-            this.txtTimKiem.Text = "Nhập tên tác giả";
             // 
             // label10
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.label10.Location = new System.Drawing.Point(369, 132);
+            this.label10.Location = new System.Drawing.Point(959, 53);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(59, 15);
+            this.label10.Size = new System.Drawing.Size(130, 15);
             this.label10.TabIndex = 23;
-            this.label10.Text = "Tìm kiếm ";
+            this.label10.Text = "Nhập nội dung cần tìm";
             // 
             // label1
             // 
@@ -432,7 +420,7 @@
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(949, 66);
+            this.panel1.Size = new System.Drawing.Size(1329, 66);
             this.panel1.TabIndex = 14;
             // 
             // ucQLSach
@@ -443,7 +431,7 @@
             this.Controls.Add(this.groupBox3);
             this.Controls.Add(this.panel1);
             this.Name = "ucQLSach";
-            this.Size = new System.Drawing.Size(949, 446);
+            this.Size = new System.Drawing.Size(1329, 575);
             this.groupBox3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvSach)).EndInit();
             this.groupBox1.ResumeLayout(false);
@@ -467,7 +455,6 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Button bntSua;
         private System.Windows.Forms.Button bntLamMoi;
-        private System.Windows.Forms.Button bntThoat;
         private System.Windows.Forms.GroupBox groupBox3;
         private System.Windows.Forms.DataGridView dgvSach;
         private System.Windows.Forms.Button bntThem;
