@@ -58,6 +58,7 @@ namespace QuanLyThuVien
             this.pnl_Main.Controls.Add(this.pnl_bottom);
             this.pnl_Main.Controls.Add(this.Pnl_Sidebar);
             this.pnl_Main.Controls.Add(this.pnl_Top);
+            this.pnl_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_Main.Location = new System.Drawing.Point(0, 0);
             this.pnl_Main.Name = "pnl_Main";
             this.pnl_Main.Size = new System.Drawing.Size(1328, 861);
