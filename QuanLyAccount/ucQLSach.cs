@@ -138,8 +138,8 @@ INNER JOIN TheLoai tl
                     );
 
                     cmd.Parameters.AddWithValue(
-                        "@NamXuatBan",
-                        dtpNamXB.Value.Year
+                  "@NamXuatBan",
+                  dtpNamXB.Value.Date
                     );
 
                     cmd.Parameters.AddWithValue(
@@ -259,7 +259,9 @@ INNER JOIN TheLoai tl
                     row.Cells["NamXuatBan"].Value != DBNull.Value
                 )
                 {
-                    dtpNamXB.Value = new DateTime(Convert.ToInt32(row.Cells["NamXuatBan"].Value), 1, 1);
+                    dtpNamXB.Value =
+                        Convert.ToDateTime(
+                            row.Cells["NamXuatBan"].Value);
                 }
             }
         }
@@ -325,10 +327,10 @@ INNER JOIN TheLoai tl
                         "@MaTheLoai",
                         cmbTheLoai.SelectedValue
                     );
-
                     cmd.Parameters.AddWithValue(
                         "@NamXuatBan",
-                        Convert.ToInt32(dtpNamXB.Value.ToString("yyyy"))
+                        dtpNamXB.Value.Date
+                    
                     );
                     
 
