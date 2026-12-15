@@ -21,13 +21,37 @@ namespace QuanLyThuVien
             XuLyDuLieu.CapNhatTrangThaiQuaHan();
             LoadTenDG();
         }
+        private decimal getTienPhat()
+        {
+            decimal TP = 0;
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"select TienPhatMoiNgay from CaiDat
+                                    where MaCaiDat = 1 ";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        if (cmd.ExecuteScalar() != null || cmd.ExecuteScalar() != DBNull.Value)
+                            TP = Convert.ToDecimal(cmd.ExecuteScalar());
+                    }
+                    return TP;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                    return TP;
+                }
+            }
+        }
         private Decimal TienPhat(DateTime NgayTra, DateTime HanTra)
         {
             decimal tienphat = 0;
             if (NgayTra > HanTra)
             {
                 int songay = (NgayTra.Date - HanTra.Date).Days;
-                tienphat = 2000 * songay;
+                tienphat = getTienPhat() * songay;
             }
             return tienphat;
 

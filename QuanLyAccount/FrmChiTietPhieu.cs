@@ -54,7 +54,18 @@ namespace QuanLyThuVien
                     try
                     {
                         conn.Open();
-                        string sql = @"select * from PhieuTra PT
+                        string sql = @"select PM.MaPM, PT.MaPT, HoTen,
+                                        NgayMuon,
+                                        HanTra,
+                                        PT.NgayTra,
+                                        TrangThai,
+                                        TenSach,
+                                        CTPM.SoLuong,
+                                        TienPhat from PhieuTra PT
+                                        join PhieuMuon PM on PT.MaPM=PM.MaPM
+                                        join ChiTietPhieuMuon CTPM on PM.MaPM=CTPM.MaPM
+                                        join Sach S on S.MaSach = CTPM.MaSach
+                                        join DocGia DG on DG.MaDocGia=PM.MaDocGia 
                                         where PT.MaPM = @MaPM and PT.MaPT = @MaPT";
                         using (SqlCommand cmd = new SqlCommand(sql, conn))
                         {
@@ -75,17 +86,57 @@ namespace QuanLyThuVien
                 }
             }
         }
-
+        private string getTenDG(int ma)
+        {
+            string tenDG = "";
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"select HoTen from PhieuMuon PM
+                                    join DocGia DG on DG.MaDocGia=PM.MaDocGia
+                                    where PM.MaPM = @MaPM ";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@MaPM", ma);
+                        if (cmd.ExecuteScalar() != null || cmd.ExecuteScalar() != DBNull.Value)
+                            tenDG = (cmd.ExecuteScalar()).ToString();
+                    }
+                    return tenDG;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                    return tenDG;
+                }
+            }
+        }
         public FrmChiTietPhieu(string MaPhieu,string MaDocGia, string LoaiPhieu)
         {
             InitializeComponent();
-            maPh = MaPhieu;
-            loaiPh = LoaiPhieu;
-            maDG = MaDocGia;
-            TenDG = XuLyDuLieu.LayTenTheoMa("DocGia", "MaDocGia", "HoTen",Convert.ToInt32(maDG));
-            txtMaPM.Text = maPh;
-            txtMaDG.Text = maDG;
-            txtTenDG.Text = TenDG;
+            if(LoaiPhieu == "PM")
+            {
+                maPh = MaPhieu;
+                loaiPh = LoaiPhieu;
+                maDG = MaDocGia;
+                TenDG = getTenDG(Convert.ToInt32(maPh));
+                txtMaPM.Text = maPh;
+                txtMaDG.Text = maDG;
+                txtTenDG.Text = TenDG;
+                lbl_LoaiPhieu.Text = "MƯỢN";
+            }
+            else
+            {
+                maPh = MaPhieu;
+                loaiPh = LoaiPhieu;
+                maDG = MaDocGia;
+                TenDG = getTenDG(Convert.ToInt32(maDG));
+                txtMaPM.Text = maPh;
+                txtMaDG.Text = maDG;
+                txtTenDG.Text = TenDG;
+                lbl_LoaiPhieu.Text = "TRẢ";
+            }
         }
     }
 }

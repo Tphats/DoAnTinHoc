@@ -328,8 +328,9 @@ INNER JOIN TheLoai tl
 
                     cmd.Parameters.AddWithValue(
                         "@NamXuatBan",
-                        dtpNamXB.Value.Date
+                        Convert.ToInt32(dtpNamXB.Value.ToString("yyyy"))
                     );
+                    
 
                     cmd.Parameters.AddWithValue(
                         "@SoLuong",

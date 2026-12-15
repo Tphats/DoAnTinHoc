@@ -3,9 +3,10 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
-using System.Drawing;
 using System.Data.SqlClient;
+using System.Drawing;
 using System.Linq;
+using System.Runtime.Remoting.Contexts;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -14,10 +15,46 @@ namespace QuanLyThuVien
 {
     public partial class FrmNhanVien : Form
     {
+        DBConnection Connect = new DBConnection();
         public FrmNhanVien()
         {
             InitializeComponent();
             hienThiTrangChu();
+            LoadSetting();
+        }
+        public void LoadSetting()
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+
+                    string sql = @"SELECT TenThuVien, Email, Hotline, DiaChi
+                           FROM CaiDat
+                           WHERE MaCaiDat = 1";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    using (SqlDataReader reader = cmd.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            lblTenTV.Text = reader["TenThuVien"].ToString();
+                            lblEmail.Text = reader["Email"].ToString();
+                            lblHotline.Text = reader["Hotline"].ToString();
+                            lblDiaChi.Text = reader["DiaChi"].ToString();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Không tìm thấy dữ liệu cài đặt!");
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi tải cài đặt: " + ex.Message);
+                }
+            }
         }
         public void HienthiUserControl(UserControl uc)
         {

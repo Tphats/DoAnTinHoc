@@ -4,8 +4,10 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.Remoting.Contexts;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -14,10 +16,12 @@ namespace QuanLyThuVien
 {
     public partial class FrmAdmin : Form
     {
+        DBConnection Connect = new DBConnection();
         public FrmAdmin()
         {
             InitializeComponent();
             HienThiTrangChu();
+            LoadSetting();
         }
         private void HienThiTrangChu()
         {
@@ -100,6 +104,48 @@ namespace QuanLyThuVien
             if (rs == DialogResult.Yes)
             {
                 Application.Exit();
+            }
+        }
+
+        private void btnCaiDat_Click(object sender, EventArgs e)
+        {
+            DoiTrangThaiButton(btnCaiDat);
+            UCAdminSettings uc = new UCAdminSettings();
+            uc.frmCha = this;
+            HienthiUserControl(uc);
+        }
+        public void LoadSetting()
+        {
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+
+                    string sql = @"SELECT TenThuVien, Email, Hotline, DiaChi
+                           FROM CaiDat
+                           WHERE MaCaiDat = 1";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    using (SqlDataReader reader = cmd.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            lblTenTV.Text = reader["TenThuVien"].ToString();
+                            lblEmail.Text = reader["Email"].ToString();
+                            lblHotline.Text = reader["Hotline"].ToString();
+                            lblDiaChi.Text = reader["DiaChi"].ToString();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Không tìm thấy dữ liệu cài đặt!");
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi tải cài đặt: " + ex.Message);
+                }
             }
         }
     }

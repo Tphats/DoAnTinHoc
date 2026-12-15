@@ -33,6 +33,7 @@ namespace QuanLyThuVien
             this.lblDanhSach = new System.Windows.Forms.Label();
             this.lblMoTa = new System.Windows.Forms.Label();
             this.pnlThongTin = new System.Windows.Forms.Panel();
+            this.lbl_LoaiPhieu = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.pnl_Content.SuspendLayout();
             this.pnlBang.SuspendLayout();
@@ -42,6 +43,7 @@ namespace QuanLyThuVien
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.White;
+            this.panel1.Controls.Add(this.lbl_LoaiPhieu);
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.label5);
             this.panel1.Controls.Add(this.txtMaPM);
@@ -227,6 +229,17 @@ namespace QuanLyThuVien
             this.pnlThongTin.Size = new System.Drawing.Size(200, 100);
             this.pnlThongTin.TabIndex = 0;
             // 
+            // lbl_LoaiPhieu
+            // 
+            this.lbl_LoaiPhieu.AutoSize = true;
+            this.lbl_LoaiPhieu.Font = new System.Drawing.Font("Segoe UI", 19F, System.Drawing.FontStyle.Bold);
+            this.lbl_LoaiPhieu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(78)))), ((int)(((byte)(121)))));
+            this.lbl_LoaiPhieu.Location = new System.Drawing.Point(254, 15);
+            this.lbl_LoaiPhieu.Name = "lbl_LoaiPhieu";
+            this.lbl_LoaiPhieu.Size = new System.Drawing.Size(65, 36);
+            this.lbl_LoaiPhieu.TabIndex = 28;
+            this.lbl_LoaiPhieu.Text = "TRẢ";
+            // 
             // FrmChiTietPhieu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -268,5 +281,6 @@ namespace QuanLyThuVien
         private System.Windows.Forms.Label lblDanhSach;
         private System.Windows.Forms.Panel pnlThongTin;
         private System.Windows.Forms.Panel pnlBang;
+        private System.Windows.Forms.Label lbl_LoaiPhieu;
     }
 }

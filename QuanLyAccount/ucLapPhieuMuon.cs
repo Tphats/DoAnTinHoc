@@ -26,12 +26,35 @@ namespace QuanLyThuVien
             dtSachMuon.Columns.Add("TenSach", typeof(string));
             dtSachMuon.Columns.Add("SoLuong", typeof(int));
         }
-
         private void hienthids()
         {
             LoadDgv();
         }
 
+        private int getSoSachMax()
+        {
+            int sach = 1;
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"select SoSachToiDa from CaiDat
+                                    where MaCaiDat = 1 ";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        if(cmd.ExecuteScalar() != null || cmd.ExecuteScalar() != DBNull.Value)
+                            sach = Convert.ToInt32(cmd.ExecuteScalar());
+                    }
+                    return sach;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                    return sach;
+                }
+            }
+        }
         private void btnThemSach_Click(object sender, EventArgs e)
         {
             if (cboTenDG.Text == "")
@@ -49,6 +72,7 @@ namespace QuanLyThuVien
                     string tenSach = cboTenSach.Text;
                     int slMuon = Convert.ToInt32(txtSoCuon.Text);
                     int slCon;
+                    int slMax = getSoSachMax();
                     //Kiểm tra SL sách còn lại
                     string sql_SLCon = @"select SoLuongCon from Sach where MaSach = @MaSach";
                     using (SqlCommand cmd = new SqlCommand(sql_SLCon, conn))
@@ -64,6 +88,8 @@ namespace QuanLyThuVien
                         throw new Exception("Số mượn phải lớn hơn 0");
                     if (slCon < slMuon)
                         throw new Exception("Số lượng sách không đủ");
+                    if (slMuon > slMax)
+                        throw new Exception("Bạn chỉ mượn được tối đa " + slMax + " sách!");
                     DataRow[] rows = dtSachMuon.Select("MaSach =" + maSach); //lấy những dòng đk thỏa mã MaSach =" + maSach
                     int sLDachon = 0;
                     if(rows.Length > 0) // MaSach tồn tại
@@ -207,10 +233,33 @@ namespace QuanLyThuVien
                 }
             }
         }
-
+        private int getNgayMuonMax()
+        {
+            int ngaymuon = 1;
+            using (SqlConnection conn = Connect.GetConnection())
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"select SoNgayMuon from CaiDat
+                                    where MaCaiDat = 1 ";
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        if (cmd.ExecuteScalar() != null || cmd.ExecuteScalar() != DBNull.Value)
+                            ngaymuon = Convert.ToInt32(cmd.ExecuteScalar());
+                    }
+                    return ngaymuon;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                    return ngaymuon;
+                }
+            }
+        }
         private void FrmLapPhieuMuon_Load(object sender, EventArgs e)
         {
-            dtHanTra.Value = dtNgayMuon.Value.AddDays(120);
+            dtHanTra.Value = dtNgayMuon.Value.AddDays(getNgayMuonMax());
             btnLapPM.Enabled = false;
             btnThemSach.Enabled = true;
             LoadMaDG();
@@ -444,7 +493,7 @@ namespace QuanLyThuVien
 
         private void dtNgayMuon_ValueChanged(object sender, EventArgs e)
         {
-            dtHanTra.Value = dtNgayMuon.Value.AddDays(120);
+            dtHanTra.Value = dtNgayMuon.Value.AddDays(getNgayMuonMax());
         }
 
         private void cboLoaiLoc_TextChanged(object sender, EventArgs e)

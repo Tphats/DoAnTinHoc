@@ -38,33 +38,40 @@ namespace QuanLyThuVien
             this.itemDangXuat = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.thoatToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.lblDiaChi = new System.Windows.Forms.Label();
+            this.lblEmail = new System.Windows.Forms.Label();
+            this.lblHotline = new System.Windows.Forms.Label();
+            this.lblTenTV = new System.Windows.Forms.Label();
             this.pnl_Main.SuspendLayout();
             this.Pnl_Sidebar.SuspendLayout();
             this.pnl_Top.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.cmsTaiKhoan.SuspendLayout();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnl_Main
             // 
             this.pnl_Main.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(247)))), ((int)(((byte)(252)))));
+            this.pnl_Main.Controls.Add(this.panel1);
             this.pnl_Main.Controls.Add(this.pnl_Content);
             this.pnl_Main.Controls.Add(this.Pnl_Sidebar);
             this.pnl_Main.Controls.Add(this.pnl_Top);
             this.pnl_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_Main.Location = new System.Drawing.Point(0, 0);
             this.pnl_Main.Name = "pnl_Main";
-            this.pnl_Main.Size = new System.Drawing.Size(1500, 720);
+            this.pnl_Main.Size = new System.Drawing.Size(1328, 861);
             this.pnl_Main.TabIndex = 7;
             // 
             // pnl_Content
             // 
             this.pnl_Content.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(247)))), ((int)(((byte)(252)))));
             this.pnl_Content.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_Content.Location = new System.Drawing.Point(250, 80);
+            this.pnl_Content.Location = new System.Drawing.Point(259, 80);
             this.pnl_Content.Name = "pnl_Content";
             this.pnl_Content.Padding = new System.Windows.Forms.Padding(18);
-            this.pnl_Content.Size = new System.Drawing.Size(1250, 640);
+            this.pnl_Content.Size = new System.Drawing.Size(1069, 781);
             this.pnl_Content.TabIndex = 2;
             // 
             // Pnl_Sidebar
@@ -83,7 +90,7 @@ namespace QuanLyThuVien
             this.Pnl_Sidebar.Location = new System.Drawing.Point(0, 80);
             this.Pnl_Sidebar.Name = "Pnl_Sidebar";
             this.Pnl_Sidebar.Padding = new System.Windows.Forms.Padding(0, 18, 0, 0);
-            this.Pnl_Sidebar.Size = new System.Drawing.Size(250, 640);
+            this.Pnl_Sidebar.Size = new System.Drawing.Size(259, 781);
             this.Pnl_Sidebar.TabIndex = 6;
             this.Pnl_Sidebar.WrapContents = false;
             this.Pnl_Sidebar.Paint += new System.Windows.Forms.PaintEventHandler(this.Pnl_Sidebar_Paint);
@@ -101,7 +108,7 @@ namespace QuanLyThuVien
             this.btnTrangChu.Margin = new System.Windows.Forms.Padding(0);
             this.btnTrangChu.Name = "btnTrangChu";
             this.btnTrangChu.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.btnTrangChu.Size = new System.Drawing.Size(254, 47);
+            this.btnTrangChu.Size = new System.Drawing.Size(250, 47);
             this.btnTrangChu.TabIndex = 15;
             this.btnTrangChu.Text = "Trang chủ";
             this.btnTrangChu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -250,7 +257,7 @@ namespace QuanLyThuVien
             this.pnl_Top.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnl_Top.Location = new System.Drawing.Point(0, 0);
             this.pnl_Top.Name = "pnl_Top";
-            this.pnl_Top.Size = new System.Drawing.Size(1500, 80);
+            this.pnl_Top.Size = new System.Drawing.Size(1328, 80);
             this.pnl_Top.TabIndex = 0;
             // 
             // pictureBox1
@@ -269,7 +276,7 @@ namespace QuanLyThuVien
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 23F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(422, 15);
+            this.label3.Location = new System.Drawing.Point(336, 15);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(327, 42);
             this.label3.TabIndex = 12;
@@ -284,7 +291,7 @@ namespace QuanLyThuVien
             this.btn_TaiKhoan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_TaiKhoan.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.btn_TaiKhoan.ForeColor = System.Drawing.Color.White;
-            this.btn_TaiKhoan.Location = new System.Drawing.Point(1343, 26);
+            this.btn_TaiKhoan.Location = new System.Drawing.Point(1171, 26);
             this.btn_TaiKhoan.Margin = new System.Windows.Forms.Padding(0);
             this.btn_TaiKhoan.Name = "btn_TaiKhoan";
             this.btn_TaiKhoan.Size = new System.Drawing.Size(135, 31);
@@ -304,14 +311,14 @@ namespace QuanLyThuVien
             this.toolStripSeparator1,
             this.thoatToolStripMenuItem});
             this.cmsTaiKhoan.Name = "cmsTaiKhoan";
-            this.cmsTaiKhoan.Size = new System.Drawing.Size(181, 132);
+            this.cmsTaiKhoan.Size = new System.Drawing.Size(162, 110);
             // 
             // itemDoiMK
             // 
             this.itemDoiMK.ForeColor = System.Drawing.SystemColors.ControlText;
             this.itemDoiMK.Name = "itemDoiMK";
             this.itemDoiMK.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDoiMK.Size = new System.Drawing.Size(196, 38);
+            this.itemDoiMK.Size = new System.Drawing.Size(177, 38);
             this.itemDoiMK.Text = "Đổi mật khẩu";
             this.itemDoiMK.Click += new System.EventHandler(this.itemDoiMK_Click_1);
             // 
@@ -320,7 +327,7 @@ namespace QuanLyThuVien
             this.itemDangXuat.ForeColor = System.Drawing.Color.Blue;
             this.itemDangXuat.Name = "itemDangXuat";
             this.itemDangXuat.Padding = new System.Windows.Forms.Padding(8);
-            this.itemDangXuat.Size = new System.Drawing.Size(196, 38);
+            this.itemDangXuat.Size = new System.Drawing.Size(177, 38);
             this.itemDangXuat.Text = "Đăng xuất";
             this.itemDangXuat.Click += new System.EventHandler(this.itemDangXuat_Click_1);
             // 
@@ -333,20 +340,74 @@ namespace QuanLyThuVien
             // 
             this.thoatToolStripMenuItem.ForeColor = System.Drawing.Color.Red;
             this.thoatToolStripMenuItem.Name = "thoatToolStripMenuItem";
-            this.thoatToolStripMenuItem.Size = new System.Drawing.Size(180, 24);
+            this.thoatToolStripMenuItem.Size = new System.Drawing.Size(161, 24);
             this.thoatToolStripMenuItem.Text = "Thoát";
             this.thoatToolStripMenuItem.Click += new System.EventHandler(this.thoatToolStripMenuItem_Click);
+            // 
+            // panel1
+            // 
+            this.panel1.Controls.Add(this.lblDiaChi);
+            this.panel1.Controls.Add(this.lblEmail);
+            this.panel1.Controls.Add(this.lblHotline);
+            this.panel1.Controls.Add(this.lblTenTV);
+            this.panel1.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panel1.Location = new System.Drawing.Point(259, 813);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(1069, 48);
+            this.panel1.TabIndex = 7;
+            // 
+            // lblDiaChi
+            // 
+            this.lblDiaChi.AutoSize = true;
+            this.lblDiaChi.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.lblDiaChi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
+            this.lblDiaChi.Location = new System.Drawing.Point(770, 15);
+            this.lblDiaChi.Name = "lblDiaChi";
+            this.lblDiaChi.Size = new System.Drawing.Size(46, 17);
+            this.lblDiaChi.TabIndex = 3;
+            this.lblDiaChi.Text = "label1";
+            // 
+            // lblEmail
+            // 
+            this.lblEmail.AutoSize = true;
+            this.lblEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.lblEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
+            this.lblEmail.Location = new System.Drawing.Point(361, 15);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.Size = new System.Drawing.Size(46, 17);
+            this.lblEmail.TabIndex = 2;
+            this.lblEmail.Text = "label1";
+            // 
+            // lblHotline
+            // 
+            this.lblHotline.AutoSize = true;
+            this.lblHotline.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.lblHotline.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
+            this.lblHotline.Location = new System.Drawing.Point(573, 15);
+            this.lblHotline.Name = "lblHotline";
+            this.lblHotline.Size = new System.Drawing.Size(46, 17);
+            this.lblHotline.TabIndex = 1;
+            this.lblHotline.Text = "label1";
+            // 
+            // lblTenTV
+            // 
+            this.lblTenTV.AutoSize = true;
+            this.lblTenTV.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.lblTenTV.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
+            this.lblTenTV.Location = new System.Drawing.Point(44, 15);
+            this.lblTenTV.Name = "lblTenTV";
+            this.lblTenTV.Size = new System.Drawing.Size(46, 17);
+            this.lblTenTV.TabIndex = 0;
+            this.lblTenTV.Text = "label1";
             // 
             // FrmNhanVien
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(247)))), ((int)(((byte)(252)))));
-            this.ClientSize = new System.Drawing.Size(1500, 720);
+            this.ClientSize = new System.Drawing.Size(1328, 861);
             this.Controls.Add(this.pnl_Main);
-            this.MinimumSize = new System.Drawing.Size(1100, 699);
             this.Name = "FrmNhanVien";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Quản lý thư viện - Giao diện thủ thư";
             this.pnl_Main.ResumeLayout(false);
             this.Pnl_Sidebar.ResumeLayout(false);
@@ -354,6 +415,8 @@ namespace QuanLyThuVien
             this.pnl_Top.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.cmsTaiKhoan.ResumeLayout(false);
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -379,5 +442,10 @@ namespace QuanLyThuVien
         private System.Windows.Forms.ToolStripMenuItem itemDangXuat;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
         private System.Windows.Forms.ToolStripMenuItem thoatToolStripMenuItem;
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Label lblDiaChi;
+        private System.Windows.Forms.Label lblEmail;
+        private System.Windows.Forms.Label lblHotline;
+        private System.Windows.Forms.Label lblTenTV;
     }
 }
