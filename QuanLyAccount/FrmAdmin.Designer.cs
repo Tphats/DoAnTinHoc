@@ -37,11 +37,6 @@
             this.lblHotline = new System.Windows.Forms.Label();
             this.lblTenTV = new System.Windows.Forms.Label();
             this.pnl_Content = new System.Windows.Forms.Panel();
-            this.pnl_bottom = new System.Windows.Forms.Panel();
-            this.lblDiaChi = new System.Windows.Forms.Label();
-            this.lblEmail = new System.Windows.Forms.Label();
-            this.lblHotline = new System.Windows.Forms.Label();
-            this.lblTenTV = new System.Windows.Forms.Label();
             this.Pnl_Sidebar = new System.Windows.Forms.FlowLayoutPanel();
             this.btnTrangChu = new System.Windows.Forms.Button();
             this.btnQLAccount = new System.Windows.Forms.Button();
@@ -59,7 +54,7 @@
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.thoatToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pnl_Main.SuspendLayout();
-            this.pnl_bottom.SuspendLayout();
+            this.panel1.SuspendLayout();
             this.Pnl_Sidebar.SuspendLayout();
             this.pnl_Top.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -69,8 +64,8 @@
             // pnl_Main
             // 
             this.pnl_Main.BackColor = System.Drawing.SystemColors.HighlightText;
+            this.pnl_Main.Controls.Add(this.panel1);
             this.pnl_Main.Controls.Add(this.pnl_Content);
-            this.pnl_Main.Controls.Add(this.pnl_bottom);
             this.pnl_Main.Controls.Add(this.Pnl_Sidebar);
             this.pnl_Main.Controls.Add(this.pnl_Top);
             this.pnl_Main.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -147,64 +142,8 @@
             this.pnl_Content.Location = new System.Drawing.Point(381, 117);
             this.pnl_Content.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pnl_Content.Name = "pnl_Content";
-            this.pnl_Content.Size = new System.Drawing.Size(1074, 740);
+            this.pnl_Content.Size = new System.Drawing.Size(1611, 1208);
             this.pnl_Content.TabIndex = 2;
-            // 
-            // pnl_bottom
-            // 
-            this.pnl_bottom.Controls.Add(this.lblDiaChi);
-            this.pnl_bottom.Controls.Add(this.lblEmail);
-            this.pnl_bottom.Controls.Add(this.lblHotline);
-            this.pnl_bottom.Controls.Add(this.lblTenTV);
-            this.pnl_bottom.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.pnl_bottom.Location = new System.Drawing.Point(254, 816);
-            this.pnl_bottom.Name = "pnl_bottom";
-            this.pnl_bottom.Size = new System.Drawing.Size(1074, 45);
-            this.pnl_bottom.TabIndex = 0;
-            // 
-            // lblDiaChi
-            // 
-            this.lblDiaChi.AutoSize = true;
-            this.lblDiaChi.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblDiaChi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
-            this.lblDiaChi.Location = new System.Drawing.Point(770, 15);
-            this.lblDiaChi.Name = "lblDiaChi";
-            this.lblDiaChi.Size = new System.Drawing.Size(46, 17);
-            this.lblDiaChi.TabIndex = 3;
-            this.lblDiaChi.Text = "label1";
-            // 
-            // lblEmail
-            // 
-            this.lblEmail.AutoSize = true;
-            this.lblEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
-            this.lblEmail.Location = new System.Drawing.Point(361, 15);
-            this.lblEmail.Name = "lblEmail";
-            this.lblEmail.Size = new System.Drawing.Size(46, 17);
-            this.lblEmail.TabIndex = 2;
-            this.lblEmail.Text = "label1";
-            // 
-            // lblHotline
-            // 
-            this.lblHotline.AutoSize = true;
-            this.lblHotline.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblHotline.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
-            this.lblHotline.Location = new System.Drawing.Point(573, 15);
-            this.lblHotline.Name = "lblHotline";
-            this.lblHotline.Size = new System.Drawing.Size(46, 17);
-            this.lblHotline.TabIndex = 1;
-            this.lblHotline.Text = "label1";
-            // 
-            // lblTenTV
-            // 
-            this.lblTenTV.AutoSize = true;
-            this.lblTenTV.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblTenTV.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(120)))));
-            this.lblTenTV.Location = new System.Drawing.Point(44, 15);
-            this.lblTenTV.Name = "lblTenTV";
-            this.lblTenTV.Size = new System.Drawing.Size(46, 17);
-            this.lblTenTV.TabIndex = 0;
-            this.lblTenTV.Text = "label1";
             // 
             // Pnl_Sidebar
             // 
@@ -340,11 +279,11 @@
             this.btnCaiDat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(66)))), ((int)(((byte)(88)))));
             this.btnCaiDat.Image = ((System.Drawing.Image)(resources.GetObject("btnCaiDat.Image")));
             this.btnCaiDat.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnCaiDat.Location = new System.Drawing.Point(0, 255);
-            this.btnCaiDat.Margin = new System.Windows.Forms.Padding(0, 0, 0, 5);
+            this.btnCaiDat.Location = new System.Drawing.Point(0, 392);
+            this.btnCaiDat.Margin = new System.Windows.Forms.Padding(0, 0, 0, 8);
             this.btnCaiDat.Name = "btnCaiDat";
-            this.btnCaiDat.Padding = new System.Windows.Forms.Padding(18, 0, 0, 0);
-            this.btnCaiDat.Size = new System.Drawing.Size(250, 52);
+            this.btnCaiDat.Padding = new System.Windows.Forms.Padding(27, 0, 0, 0);
+            this.btnCaiDat.Size = new System.Drawing.Size(375, 80);
             this.btnCaiDat.TabIndex = 15;
             this.btnCaiDat.Text = "Cài đặt";
             this.btnCaiDat.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -466,8 +405,8 @@
             this.Name = "FrmAdmin";
             this.Text = "FrmAdmin";
             this.pnl_Main.ResumeLayout(false);
-            this.pnl_bottom.ResumeLayout(false);
-            this.pnl_bottom.PerformLayout();
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.Pnl_Sidebar.ResumeLayout(false);
             this.pnl_Top.ResumeLayout(false);
             this.pnl_Top.PerformLayout();
@@ -497,7 +436,7 @@
         private System.Windows.Forms.Button btnQuaHan;
         private System.Windows.Forms.ToolStripMenuItem thoatToolStripMenuItem;
         private System.Windows.Forms.Button btnCaiDat;
-        private System.Windows.Forms.Panel pnl_bottom;
+        private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label lblEmail;
         private System.Windows.Forms.Label lblHotline;
         private System.Windows.Forms.Label lblTenTV;
