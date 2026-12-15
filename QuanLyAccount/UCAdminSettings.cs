@@ -105,13 +105,8 @@ namespace QuanLyThuVien
             txtSDT.Text = "09090000";
             txtDiaChi.Text = "TP. Hồ Chí Minh";
             upDateDL();
-            FrmAdmin frm =
-    this.FindForm() as FrmAdmin;
-
-            if (frm != null)
-            {
-                frm.LoadSetting();
-            }
+            FrmAdmin frm = this.Parent as FrmAdmin;
+            frm.LoadSetting();
         }
 
         private void bntLuu_Click(object sender, EventArgs e)
