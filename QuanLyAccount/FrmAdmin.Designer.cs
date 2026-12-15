@@ -31,12 +31,12 @@
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmAdmin));
             this.pnl_Main = new System.Windows.Forms.Panel();
+            this.pnl_Content = new System.Windows.Forms.Panel();
             this.pnl_bottom = new System.Windows.Forms.Panel();
             this.lblDiaChi = new System.Windows.Forms.Label();
             this.lblEmail = new System.Windows.Forms.Label();
             this.lblHotline = new System.Windows.Forms.Label();
             this.lblTenTV = new System.Windows.Forms.Label();
-            this.pnl_Content = new System.Windows.Forms.Panel();
             this.Pnl_Sidebar = new System.Windows.Forms.FlowLayoutPanel();
             this.btnTrangChu = new System.Windows.Forms.Button();
             this.btnQLAccount = new System.Windows.Forms.Button();
@@ -74,6 +74,14 @@
             this.pnl_Main.Size = new System.Drawing.Size(1328, 861);
             this.pnl_Main.TabIndex = 8;
             // 
+            // pnl_Content
+            // 
+            this.pnl_Content.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_Content.Location = new System.Drawing.Point(254, 76);
+            this.pnl_Content.Name = "pnl_Content";
+            this.pnl_Content.Size = new System.Drawing.Size(1074, 737);
+            this.pnl_Content.TabIndex = 2;
+            // 
             // pnl_bottom
             // 
             this.pnl_bottom.Controls.Add(this.lblDiaChi);
@@ -81,7 +89,6 @@
             this.pnl_bottom.Controls.Add(this.lblHotline);
             this.pnl_bottom.Controls.Add(this.lblTenTV);
             this.pnl_bottom.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.pnl_bottom.Height = 45;
             this.pnl_bottom.Location = new System.Drawing.Point(254, 813);
             this.pnl_bottom.Name = "pnl_bottom";
             this.pnl_bottom.Size = new System.Drawing.Size(1074, 48);
@@ -131,14 +138,6 @@
             this.lblTenTV.TabIndex = 0;
             this.lblTenTV.Text = "label1";
             // 
-            // pnl_Content
-            // 
-            this.pnl_Content.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_Content.Location = new System.Drawing.Point(254, 76);
-            this.pnl_Content.Name = "pnl_Content";
-            this.pnl_Content.Size = new System.Drawing.Size(1074, 785);
-            this.pnl_Content.TabIndex = 2;
-            // 
             // Pnl_Sidebar
             // 
             this.Pnl_Sidebar.BackColor = System.Drawing.SystemColors.HighlightText;
@@ -149,7 +148,6 @@
             this.Pnl_Sidebar.Controls.Add(this.btnQuaHan);
             this.Pnl_Sidebar.Controls.Add(this.btnCaiDat);
             this.Pnl_Sidebar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.Pnl_Sidebar.Width = 254;
             this.Pnl_Sidebar.Location = new System.Drawing.Point(0, 76);
             this.Pnl_Sidebar.Name = "Pnl_Sidebar";
             this.Pnl_Sidebar.Size = new System.Drawing.Size(254, 785);
@@ -292,7 +290,6 @@
             this.pnl_Top.Controls.Add(this.label3);
             this.pnl_Top.Controls.Add(this.btn_TaiKhoan);
             this.pnl_Top.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnl_Top.Height = 76;
             this.pnl_Top.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(74)))), ((int)(((byte)(120)))));
             this.pnl_Top.Location = new System.Drawing.Point(0, 0);
             this.pnl_Top.Name = "pnl_Top";
