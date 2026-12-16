@@ -129,6 +129,23 @@ namespace QuanLyThuVien
                 try
                 {
                     conn.Open();
+                    //Không được xóa Admin
+                    string vaiTro = "";
+                    string sql_KiemTraAdmin = @"
+                        SELECT VaiTro
+                        FROM TaiKhoan
+                        WHERE MaTK = @MaTK";
+                    using (SqlCommand cmd = new SqlCommand(sql_KiemTraAdmin, conn))
+                    {
+                        cmd.Parameters.Add("@MaTK", SqlDbType.Int).Value = Convert.ToInt32(txtMaUser.Text.Trim());
+
+                        object result = cmd.ExecuteScalar();
+
+                        if (result != DBNull.Value && result != null)
+                        {
+                            vaiTro = result.ToString();
+                        }
+                    }
                     string sql = @"UPDATE TaiKhoan
                                     SET TenDangNhap = @TenDN,
                                          MatKhau = @MK,
@@ -139,10 +156,8 @@ namespace QuanLyThuVien
                         cmd.Parameters.Add("@MaUser", SqlDbType.Int).Value = Convert.ToInt32(txtMaUser.Text.Trim());
                         cmd.Parameters.Add("@TenDN", SqlDbType.VarChar, 50).Value = txtTenDangNhap.Text.Trim();
                         cmd.Parameters.Add("@MK", SqlDbType.VarChar, 100).Value = txtMatKhau.Text.Trim();
-                        if (rBtnAdmin.Checked)
-                            cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "Admin";
-                        else
-                            cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = "Librarian";
+                        cmd.Parameters.Add("@VaiTro", SqlDbType.NVarChar, 20).Value = vaiTro;
+                       
                         
                         //Kiểm tra số dòng thực hiện thành công
                         if (cmd.ExecuteNonQuery() > 0)
